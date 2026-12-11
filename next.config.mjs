@@ -1,10 +1,9 @@
-import type { NextConfig } from "next";
-
 const YEAR = "public, max-age=31536000, immutable";
 const MONTH = "public, max-age=2592000, stale-while-revalidate=604800";
 const DAY = "public, max-age=86400, stale-while-revalidate=604800";
 
-const nextConfig: NextConfig = {
+/** @type {import("next").NextConfig} */
+const nextConfig = {
   // The scroll/animation engines (GSAP timelines, WebGL, canvas) are ported 1:1 from the
   // original site and attach to the DOM imperatively once. Strict Mode's dev-only double
   // mount would run them twice, so it is switched off to keep behaviour identical.
