@@ -1,8 +1,8 @@
 export default function TeamGrid() {
   return (
     <>
-      <div className="team" id="team" role="list">
-        <figure className="tm on" role="listitem" tabIndex={0}>
+      <div className="team" id="team">
+        <figure className="tm on" tabIndex={0}>
           <img
             src="/about-images/team-rashmi-raj.webp"
             alt="Rashmi Raj, Founder of SkillSync Infinity"
@@ -16,7 +16,7 @@ export default function TeamGrid() {
             <span>Founder</span>
           </figcaption>
         </figure>
-        <figure className="tm" role="listitem" tabIndex={0}>
+        <figure className="tm" tabIndex={0}>
           <img
             src="/about-images/team-abhishek-prakash.webp"
             alt="Abhishek Prakash, Chief Executive Officer of SkillSync Infinity"
@@ -30,7 +30,7 @@ export default function TeamGrid() {
             <span>Chief Executive Officer</span>
           </figcaption>
         </figure>
-        <figure className="tm" role="listitem" tabIndex={0}>
+        <figure className="tm" tabIndex={0}>
           <img
             src="/about-images/team-abhay-prakash.webp"
             alt="Abhay Prakash, Chief Operating Officer of SkillSync Infinity"
@@ -44,7 +44,7 @@ export default function TeamGrid() {
             <span>Chief Operating Officer</span>
           </figcaption>
         </figure>
-        <figure className="tm" role="listitem" tabIndex={0}>
+        <figure className="tm" tabIndex={0}>
           <img
             src="/about-images/team-ananya-mayekar.webp"
             alt="Ananya Mayekar, Chief Marketing Officer of SkillSync Infinity"
@@ -58,7 +58,7 @@ export default function TeamGrid() {
             <span>Chief Marketing Officer</span>
           </figcaption>
         </figure>
-        <figure className="tm" role="listitem" tabIndex={0}>
+        <figure className="tm" tabIndex={0}>
           <img
             src="/about-images/team-arvind-kumar.webp"
             alt="Arvind Kumar, Chief Human Resources Officer of SkillSync Infinity"
@@ -72,7 +72,7 @@ export default function TeamGrid() {
             <span>Chief Human Resources Officer</span>
           </figcaption>
         </figure>
-        <figure className="tm" role="listitem" tabIndex={0}>
+        <figure className="tm" tabIndex={0}>
           <img
             src="/about-images/team-alok-prakash.webp"
             alt="Alok Prakash, Sales Head at SkillSync Infinity"
@@ -86,7 +86,7 @@ export default function TeamGrid() {
             <span>Sales Head</span>
           </figcaption>
         </figure>
-        <figure className="tm" role="listitem" tabIndex={0}>
+        <figure className="tm" tabIndex={0}>
           <img
             src="/about-images/team-prithwis-karmakar.webp"
             alt="Prithwis Karmakar, Tech Lead at SkillSync Infinity"

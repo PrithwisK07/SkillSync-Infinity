@@ -10,7 +10,12 @@ import { initMotion } from "@/lib/shared/motion";
 export default function CoursesEngine() {
   useEffect(() => {
     const stops = [initCourses(), initDropdowns(), initMotion()];
-    return () => stops.forEach((stop) => stop());
+    // the engine has drawn the page: show the footer (hidden until now so it does not jump down as the page fills in)
+    document.documentElement.classList.add("ready");
+    return () => {
+      document.documentElement.classList.remove("ready");
+      stops.forEach((stop) => stop());
+    };
   }, []);
   return null;
 }

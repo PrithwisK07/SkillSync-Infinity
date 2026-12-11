@@ -342,3 +342,6 @@ img.art.ld{opacity:1}
 .motion .mod::details-content,.motion .faq details::details-content,.motion .prose details::details-content{block-size:0;overflow:hidden;transition:block-size .45s cubic-bezier(.22,1,.36,1),content-visibility .45s allow-discrete}
 .motion .mod[open]::details-content,.motion .faq details[open]::details-content,.motion .prose details[open]::details-content{block-size:auto}
 
+
+/* The footer waits for the page content (drawn by script) so it never jumps down as the page fills in. */
+html:not(.ready) #footer{visibility:hidden}

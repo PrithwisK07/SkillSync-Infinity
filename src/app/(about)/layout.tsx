@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/about.css";
 import { buildMetadata, baseViewport } from "@/lib/seo";
+import { preloadFonts } from "@/lib/preload-fonts";
 
 export const metadata: Metadata = buildMetadata({
   title: "About",
@@ -15,6 +16,7 @@ export const metadata: Metadata = buildMetadata({
 export const viewport: Viewport = baseViewport;
 
 export default function AboutLayout({ children }: { children: React.ReactNode }) {
+  preloadFonts(["um-sans-500", "um-sans-600", "anton-400"]);
   return (
     <html lang="en-IN">
       <body>{children}</body>

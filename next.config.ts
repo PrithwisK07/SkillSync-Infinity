@@ -1,11 +1,41 @@
 import type { NextConfig } from "next";
 
+const YEAR = "public, max-age=31536000, immutable";
+const MONTH = "public, max-age=2592000, stale-while-revalidate=604800";
+const DAY = "public, max-age=86400, stale-while-revalidate=604800";
+
 const nextConfig: NextConfig = {
   // The scroll/animation engines (GSAP timelines, WebGL, canvas) are ported 1:1 from the
   // original site and attach to the DOM imperatively once. Strict Mode's dev-only double
   // mount would run them twice, so it is switched off to keep behaviour identical.
   reactStrictMode: false,
   images: { unoptimized: true },
+  poweredByHeader: false,
+  // Put the (small) page CSS into the HTML so first paint does not wait for a stylesheet request.
+  experimental: { inlineCss: true },
+  async headers() {
+    return [
+      // Next fingerprints everything under /_next/static itself. These are our own files from /public:
+      { source: "/fonts/:file*", headers: [{ key: "Cache-Control", value: YEAR }] },
+      {
+        source: "/:dir(images|about-images|blog-images|og)/:file*",
+        headers: [{ key: "Cache-Control", value: MONTH }],
+      },
+      {
+        source: "/:file(favicon.ico|icon.svg|icon-192.png|icon-512.png|apple-touch-icon.png)",
+        headers: [{ key: "Cache-Control", value: DAY }],
+      },
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          // The home page embeds /blog, /courses and /about in iframes, so only same-origin framing is allowed.
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
