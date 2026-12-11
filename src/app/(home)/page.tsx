@@ -12,10 +12,13 @@ import Layers from "@/components/home/Layers";
 import TopNav from "@/components/home/TopNav";
 import Menu from "@/components/home/Menu";
 import HomeEngine from "@/components/home/HomeEngine";
+import JsonLd from "@/components/shared/JsonLd";
+import { organization, website } from "@/lib/structured-data";
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={[organization, website]} />
       <Loader />
       <HeroTrack />
       <main data-tone="light" className="after" id="after">
