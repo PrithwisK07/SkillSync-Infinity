@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/blog.css";
 import { buildMetadata, baseViewport } from "@/lib/seo";
+import { preloadFonts } from "@/lib/preload-fonts";
 
 export const metadata: Metadata = buildMetadata({
   title: "Journal: Careers, AI Tools & Performance Marketing",
@@ -15,8 +16,14 @@ export const metadata: Metadata = buildMetadata({
 export const viewport: Viewport = baseViewport;
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
+  preloadFonts(["um-sans-500", "um-sans-600"]);
   return (
     <html lang="en-IN">
+      <head>
+        <noscript>
+          <style>{"html:not(.ready) #footer{visibility:visible!important}"}</style>
+        </noscript>
+      </head>
       <body>{children}</body>
     </html>
   );

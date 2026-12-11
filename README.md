@@ -56,6 +56,31 @@ public/
 - Separate route groups with their own root layouts mean moving between pages is a full page load, like the
   original. On Home, Blog / Courses / About open in overlay layers that load the real routes in iframes.
 
+## SEO
+
+- Every route has its own title, description, canonical URL, robots rules, Open Graph and Twitter card
+  (`src/lib/seo.ts`, used by each route group's `layout.tsx`). Social images are in `public/og`.
+- Structured data (JSON-LD) is rendered on the server: `EducationalOrganization` + `WebSite` on Home,
+  `AboutPage`, a `CollectionPage` of `Course` items, and a `Blog` of `BlogPosting` items (`src/lib/structured-data.ts`).
+- `robots.txt`, `sitemap.xml` and the web app manifest come from `src/app/robots.ts`, `sitemap.ts`, `manifest.ts`.
+- Blog and Courses draw their lists in the browser, so each also ships a plain-HTML `<noscript>` catalogue.
+- The canonical domain is `https://skillsyncinfinity.com`. Set `NEXT_PUBLIC_SITE_URL` to use another one.
+- Articles and courses open through `#slug` links (as in the original). Search engines ignore the part after `#`,
+  so individual articles and courses are not separate indexable URLs yet. Real `/blog/[slug]` and `/courses/[slug]`
+  routes are the next SEO step.
+
+## Performance
+
+- Own static files get long cache lifetimes (`next.config.ts`): fonts for a year, images for 30 days.
+  If you replace a font or image under the same file name, rename it so visitors pick up the new one.
+- Above-the-fold fonts are preloaded per route (`src/lib/preload-fonts.ts`) and page CSS is inlined into the HTML.
+- Home starts the loader, hero and smooth scrolling at once; the other seven engines are separate chunks, started
+  one per task in the original order. The blog, courses and about layers load when a visitor points at or opens
+  the menu, no longer in the background right after load.
+- Blog and Courses keep the footer hidden until the page content is drawn, so nothing jumps.
+- Measured with Lighthouse on a production build, no throttling: performance 100 on every route, layout shift
+  0 to 0.001 (Home was 0.213, Blog and Courses 0.92), Home transfer size 1.4 MB to 0.4 MB.
+
 ## Git workflow
 
 - `main` is never committed to directly.

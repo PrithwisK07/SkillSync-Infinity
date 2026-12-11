@@ -42,7 +42,7 @@ export function initLayers(): () => void {
     });
     document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches(cfg.trigger)) { e.preventDefault(); e.target.click(); } });
     addEventListener('keydown', e => { if (e.key === 'Escape' && open) show(false); });
-    return { attr: cfg.attr, frame, show, warm: () => load('') };
+    return { attr: cfg.attr, trigger: cfg.trigger, frame, show, warm: () => load('') };
   });
   /* a page inside one layer can send the visitor to another: close this one, then open that one */
   addEventListener('message', e => {
@@ -53,9 +53,12 @@ export function initLayers(): () => void {
     from.show(false);
     if (to) setTimeout(() => to.show(true, e.data.hash || ''), 780);
   });
-  /* once the home page has settled, load the blog and course pages quietly in their layers so opening one is instant */
-  const settle = () => LAYERS.forEach((l, i) => setTimeout(l.warm, i * 600));
-  const afterLoad = () => setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(settle, { timeout: 5000 }) : settle()), 1800);
-  if (document.readyState === 'complete') afterLoad(); else addEventListener('load', afterLoad);
+  /* Performance: the layers used to load the blog, courses and about pages in the background 2s after load, which
+     competed with the intro and the scroll animations for the main thread. Now a layer is warmed when the visitor
+     shows intent: pointing at / focusing / touching a link that opens it (the menu button already warms all three). */
+  LAYERS.forEach(l => {
+    const warm = e => { if (e.target.closest?.(l.trigger)) l.warm(); };
+    ['pointerover', 'focusin', 'touchstart'].forEach(t => document.addEventListener(t, warm, { passive: true }));
+  });
   });
 }
