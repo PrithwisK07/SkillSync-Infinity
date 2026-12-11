@@ -1,19 +1,37 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/home.css";
+import { buildMetadata, baseViewport } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "SkillSync Infinity",
+  ...buildMetadata({
+    title: "SkillSync Infinity | Edtech Platform & Digital Marketing Agency",
+    absoluteTitle: true,
+    description:
+      "SkillSync Infinity is an edtech platform and digital marketing agency. Live, project-based programmes in AI performance marketing, data science, cloud and entrepreneurship. Learn. Build. Grow.",
+    path: "/",
+    image: "home.jpg",
+    imageAlt: "SkillSync Infinity: Edtech platform built to grow, shown on a laptop",
+    keywords: [
+      "SkillSync Infinity",
+      "edtech platform",
+      "digital marketing agency",
+      "AI performance marketing course",
+      "digital marketing course",
+      "data science course",
+      "live online courses India",
+    ],
+  }),
   other: {
     "claude:search":
       "Marketing website for SkillSync Infinity, an edtech platform and digital marketing agency. A scroll-driven landing page with animated sections, a courses catalogue and a journal of articles that open as overlays. Also known as a company site or agency landing page.",
   },
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { ...baseViewport, viewportFit: "cover" };
 
 export default function HomeLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <body>{children}</body>
     </html>
   );

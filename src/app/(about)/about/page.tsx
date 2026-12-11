@@ -14,10 +14,13 @@ import Cta from "@/components/about/Cta";
 import Cursor from "@/components/about/Cursor";
 import AboutEngine from "@/components/about/AboutEngine";
 import SiteFooter from "@/components/shared/SiteFooter";
+import JsonLd from "@/components/shared/JsonLd";
+import { aboutPage, breadcrumbs, organization } from "@/lib/structured-data";
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={[organization, aboutPage, breadcrumbs([["Home", "/"], ["About", "/about"]])]} />
       <AboutNav />
       <main id="top">
         <Hero />
