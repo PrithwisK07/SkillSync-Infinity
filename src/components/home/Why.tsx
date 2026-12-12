@@ -1,3 +1,4 @@
+import { PARTNERS } from "@/data/partners";
 export default function Why() {
   return (
     <section className="why">
@@ -43,11 +44,21 @@ export default function Why() {
           <b>Our</b>
           <b>Partners</b>
         </header>
-        <div className="logos">
-          <i>Partner logo</i>
-          <i>Partner logo</i>
-          <i>Partner logo</i>
-          <i>Partner logo</i>
+        <div className="logos" role="list" aria-label="Tools and platforms we teach and work with">
+          <div className="logos-track">
+            {[0, 1].map((copy) => (
+              <div className="logos-set" key={copy} aria-hidden={copy ? "true" : undefined}>
+                {PARTNERS.map((p) => (
+                  <i key={p.name} role={copy ? undefined : "listitem"}>
+                    <svg viewBox={p.v} fill={p.c} aria-hidden="true">
+                      <path d={p.d} />
+                    </svg>
+                    {p.name}
+                  </i>
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
