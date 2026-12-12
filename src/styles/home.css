@@ -38,7 +38,7 @@
 .partners header b{font-weight:500;background:#e1e1e1;padding:.45em .7em;border-radius:3px}
 .partners header b+b{border-radius:99px;margin-left:-.9vw}
 .logos{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;margin-top:2.6vw}
-.logos i{display:grid;place-items:center;height:max(44px,3.6vw);border:1px dashed #bdbdbd;border-radius:8px;color:#8a8a8a;font:500 max(11px,.85vw) var(--sans);font-style:normal}
+.logos i{display:grid;place-items:center;height:max(44px,3.6vw);border:1px dashed #bdbdbd;border-radius:8px;color:#6e6e6e;font:500 max(11px,.85vw) var(--sans);font-style:normal}
 
 .community{display:grid;grid-template-columns:31.2vw 1fr;gap:1.4vw;padding:.6vw 2vw 2vw;height:max(min(100vh,48vw),560px)}
 .globe{position:relative;background:#1f1e1d;border-radius:999px;overflow:hidden;color:#fff;text-align:center}
@@ -68,8 +68,8 @@
 .arrow:hover,.arrow:focus-visible{background:#1f1e1d;color:#fff}
 .arrow.up{top:calc(max(44px,4.4vw)*-.72)}
 .arrow.down{bottom:calc(max(44px,4.4vw)*-.72)}
-.dashes{position:absolute;right:2.6vw;top:50%;translate:0 -50%;display:grid;gap:6px}
-.dashes button{width:24px;height:16px;border:0;background:none;padding:0;cursor:pointer}
+.dashes{position:absolute;right:2.6vw;top:50%;translate:0 -50%;display:grid;gap:0}
+.dashes button{width:24px;height:24px;border:0;background:none;padding:0;cursor:pointer}
 .dashes button::before{content:"";display:block;width:11px;height:2px;margin:auto;background:#bbb;transition:width .3s,background .3s}
 .dashes button[aria-current="true"]::before{width:22px;background:#6840ff}
 
