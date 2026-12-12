@@ -45,7 +45,10 @@
 .logos i svg{width:max(18px,1.5vw);height:max(18px,1.5vw);flex:none}
 @keyframes logos{to{transform:translate3d(-50%,0,0)}}
 
-.community{display:grid;grid-template-columns:31.2vw 1fr;gap:1.4vw;padding:.6vw 2vw 2vw;height:max(min(100vh,48vw),560px)}
+.community{grid-template-columns:1fr}
+.community .globe{display:none}
+.svc-page{visibility:hidden!important}
+.svc-page>.community{display:none!important}  
 .globe{position:relative;background:#1f1e1d;border-radius:999px;overflow:hidden;color:#fff;text-align:center}
 .globe .top{position:absolute;left:0;right:0;top:6%;font-weight:500;font-size:max(15px,1.15vw);line-height:1.3}
 .globe .top em{display:block;font-style:normal;color:#a5f55a}
