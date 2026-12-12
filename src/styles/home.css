@@ -37,8 +37,13 @@
 .partners header::before,.partners header::after{content:"";flex:1;height:1px;background:#dedede}
 .partners header b{font-weight:500;background:#e1e1e1;padding:.45em .7em;border-radius:3px}
 .partners header b+b{border-radius:99px;margin-left:-.9vw}
-.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;margin-top:2.6vw}
-.logos i{display:grid;place-items:center;height:max(44px,3.6vw);border:1px dashed #bdbdbd;border-radius:8px;color:#6e6e6e;font:500 max(11px,.85vw) var(--sans);font-style:normal}
+.logos{margin-top:2.6vw;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.logos-track{display:flex;width:max-content;animation:logos 28s linear infinite;will-change:transform}
+.logos:hover .logos-track{animation-play-state:paused}
+.logos-set{display:flex;flex:none;gap:2vw;padding-right:2vw}
+.logos i{display:flex;align-items:center;gap:.7em;flex:none;white-space:nowrap;height:max(44px,3.6vw);padding:0 max(18px,1.6vw);border:1px dashed #bdbdbd;border-radius:8px;color:#6e6e6e;font:500 max(11px,.85vw) var(--sans);font-style:normal}
+.logos i svg{width:max(18px,1.5vw);height:max(18px,1.5vw);flex:none}
+@keyframes logos{to{transform:translate3d(-50%,0,0)}}
 
 .community{display:grid;grid-template-columns:31.2vw 1fr;gap:1.4vw;padding:.6vw 2vw 2vw;height:max(min(100vh,48vw),560px)}
 .globe{position:relative;background:#1f1e1d;border-radius:999px;overflow:hidden;color:#fff;text-align:center}
@@ -87,7 +92,6 @@
   .rows,.partners{margin:36px 0 0}
   .row2{grid-template-columns:1fr;gap:10px;padding:18px 0 30px}
   .row2 p{max-width:none}
-  .logos{grid-template-columns:1fr 1fr}
   .community{grid-template-columns:1fr;height:auto;padding:3vw;gap:3vw}
   .globe{height:150vw;max-height:640px}
   .panel{height:640px;border-radius:18px}
@@ -96,7 +100,7 @@
   .quote .who{grid-template-columns:1fr;gap:16px;margin-top:22px}
   .dashes{right:0}
 }
-@media (prefers-reduced-motion:reduce){.cube,.quote,.quote::after{transition:none}}
+@media (prefers-reduced-motion:reduce){.logos-track{animation-duration:90s}.cube,.quote,.quote::after{transition:none}}
 .lift{position:relative}
 .screenpage{position:absolute;left:0;top:0;overflow:hidden;transform-origin:0 0;visibility:hidden;background:#f4f4f4;color:#1f1e1d;--green:#3d7a0a;font-family:var(--sans);line-height:normal;letter-spacing:normal;text-align:left}
 .screenhold{position:absolute;top:0}
