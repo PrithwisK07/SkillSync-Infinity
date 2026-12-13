@@ -1,6 +1,7 @@
 import { FAQ } from "@/data/contact";
 
-export default function ContactFaq() {
+/* The dark questions band. Pass another list of [question, answer] pairs to reuse it on a different page. */
+export default function ContactFaq({ items = FAQ }: { items?: [string, string][] }) {
   return (
     <section className="faq pin dark" aria-labelledby="faqTitle">
       <div className="faq-in">
@@ -8,7 +9,7 @@ export default function ContactFaq() {
           Common <span>questions</span>
         </h2>
         <div className="faq-list">
-          {FAQ.map(([q, a], i) => (
+          {items.map(([q, a], i) => (
             <details key={q} className="rv" style={{ "--d": `${i * 0.06}s` } as React.CSSProperties}>
               <summary>
                 <span>{q}</span>

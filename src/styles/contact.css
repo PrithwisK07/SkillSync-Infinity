@@ -43,13 +43,13 @@ address{font-style:normal}
 .hero-top{padding:clamp(120px,21vh,230px) var(--pad) clamp(40px,6vh,90px)}
 .eyebrow{display:inline-flex;align-items:center;height:clamp(30px,2.1vw,40px);padding:0 1.1em;margin-bottom:clamp(18px,2vw,34px);border:1.5px solid currentColor;border-radius:99px;text-transform:uppercase;font:500 clamp(11px,.85vw,15px)/1 var(--sans);letter-spacing:.04em}
 .hero h1{font:400 clamp(54px,8.6vw,190px)/.94 var(--disp);text-transform:uppercase;letter-spacing:-.005em}
-.ln{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 .16em;min-height:.94em}
+.ln{display:block;min-height:.94em}
 .w{display:inline-block;white-space:nowrap}
 .c{opacity:0}
 .c.on,.calm .c{opacity:1}
 .caret{display:inline-block;flex:none;width:.034em;height:.86em;margin:0 -.04em 0 .02em;background:currentColor;vertical-align:baseline;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.dot{display:inline-block;flex:none;width:.15em;height:.15em;margin-left:-.06em;border-radius:50%;background:var(--deep);scale:0;transition:scale .6s cubic-bezier(.34,1.56,.64,1)}
+.dot{display:inline-block;flex:none;width:.15em;height:.15em;margin-left:.08em;border-radius:50%;background:var(--deep);scale:0;transition:scale .6s cubic-bezier(.34,1.56,.64,1)}
 .dot.on,.calm .dot{scale:1}
 .rule{height:1px;border:0;background:var(--line)}
 .info{display:grid;grid-template-columns:repeat(4,1fr);gap:0 24px;padding:clamp(20px,2.3vw,40px) var(--pad) clamp(40px,5vw,90px)}

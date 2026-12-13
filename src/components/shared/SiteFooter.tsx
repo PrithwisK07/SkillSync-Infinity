@@ -131,7 +131,7 @@ export default function SiteFooter({ page }: { page: PageName }) {
                   </a>
                 </li>
                 <li>
-                  <a href="https://skillsyncinfinity.com/careers" target="_blank" rel="noopener">
+                  <a href="/careers" target="_top">
                     Careers
                   </a>
                 </li>

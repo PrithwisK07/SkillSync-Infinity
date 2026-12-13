@@ -103,8 +103,8 @@ export default function TeamGrid() {
       </div>
       <p className="join rv">
         {"Want to join us? "}
-        <a href="https://skillsyncinfinity.com/careers" target="_blank" rel="noopener">
-          See open internships
+        <a href="/careers" target="_top">
+          See careers and internships
         </a>
       </p>
     </>
