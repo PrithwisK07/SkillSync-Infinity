@@ -5,7 +5,8 @@
   "description": "SkillSync Infinity marketing site (Next.js + React)",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
+    "build:turbo": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },
