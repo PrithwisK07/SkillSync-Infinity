@@ -32,11 +32,6 @@ export default function Menu() {
             </a>
           </li>
           <li>
-            <a className="tn-u" href="https://skillsyncinfinity.com/webinars" target="_blank" rel="noopener">
-              Webinars
-            </a>
-          </li>
-          <li>
             <a className="tn-u" href="https://skillsyncinfinity.com/careers" target="_blank" rel="noopener">
               Careers
             </a>
@@ -59,13 +54,8 @@ export default function Menu() {
             </a>
           </li>
           <li>
-            <a className="tn-u" href="https://skillsyncinfinity.com/contact" target="_blank" rel="noopener">
+            <a className="tn-u" href="/contact" target="_top">
               Contact
-            </a>
-          </li>
-          <li>
-            <a className="tn-u" href="https://skillsyncinfinity.com/certificates" target="_blank" rel="noopener">
-              Certified Students
             </a>
           </li>
         </ul>

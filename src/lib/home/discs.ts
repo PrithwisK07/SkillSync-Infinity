@@ -137,7 +137,7 @@ export function initDiscs(): () => void {
       + s(`<dl>${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`)
       + (c.learn.length ? s('<h4>What you work on</h4>') + s(`<ul>${c.learn.map(l => `<li>${l}</li>`).join('')}</ul>`)
                         : s('<p class="dk-plain">The syllabus is on the course page, or ask on a counselling call.</p>'))
-      + s(`<div class="dk-go"><a href="https://skillsyncinfinity.com/contact#enquire" target="_blank" rel="noopener">Book free counselling</a><a role="button" tabindex="0" data-courses="${c.slug}">Open course page</a><small>The call is free and takes 15 minutes.</small></div>`);
+      + s(`<div class="dk-go"><a href="/contact#enquire" target="_top">Book free counselling</a><a role="button" tabindex="0" data-courses="${c.slug}">Open course page</a><small>The call is free and takes 15 minutes.</small></div>`);
     demo.innerHTML = c.video
       ? `<div class="dk-screen"><video src="${c.video}" controls playsinline preload="metadata"></video></div><p><strong>${c.name}</strong> demo</p>`
       : `<div class="dk-screen" role="img" aria-label="Demo video placeholder">${cds[chosen].innerHTML}<span class="dk-play"></span></div><p><strong>Demo video coming soon.</strong><br>This space is ready for the ${c.name.replace('&', '&amp;')} walkthrough.</p>`;

@@ -1,6 +1,8 @@
 const YEAR = "public, max-age=31536000, immutable";
 const MONTH = "public, max-age=2592000, stale-while-revalidate=604800";
 const DAY = "public, max-age=86400, stale-while-revalidate=604800";
+// Pages: Next defaults to s-maxage=1y, which lets a CDN keep an old deploy for a year. Browsers always re-check; a CDN may keep a copy for 10 minutes at most.
+const HTML = "public, max-age=0, s-maxage=600, must-revalidate";
 
 /** @type {import("next").NextConfig} */
 const nextConfig = {
@@ -14,6 +16,7 @@ const nextConfig = {
   experimental: { inlineCss: true },
   async headers() {
     return [
+      { source: "/:page(|about|blog|courses|contact)", headers: [{ key: "Cache-Control", value: HTML }] },
       // Next fingerprints everything under /_next/static itself. These are our own files from /public:
       { source: "/fonts/:file*", headers: [{ key: "Cache-Control", value: YEAR }] },
       {
