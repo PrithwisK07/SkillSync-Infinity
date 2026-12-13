@@ -16,6 +16,7 @@ import {
   type FieldErrors,
 } from "@/lib/careers/schema";
 import { CONTACT } from "@/lib/site";
+import Select from "@/components/shared/Select";
 import ResumeDrop, { type Phase } from "./ResumeDrop";
 
 type Values = {
@@ -102,7 +103,7 @@ function Field({
 }) {
   return (
     <div className={`fld${error ? " bad" : ""}${className ? ` ${className}` : ""}`} data-field={id}>
-      <label htmlFor={`ap-${id}`}>
+      <label htmlFor={`ap-${id}`} id={`ap-${id}-l`}>
         {label}
         {optional && <em>Optional</em>}
       </label>
@@ -169,6 +170,15 @@ export default function CareersForm() {
     onBlur: () => touch(k),
     "aria-invalid": shown(k) ? true : undefined,
     "aria-describedby": shown(k) ? `ap-${k}-err` : undefined,
+  });
+
+  const pick = (k: keyof Values) => ({
+    id: `ap-${k}`,
+    value: v[k] as string,
+    onChange: (val: string) => set(k, val as never),
+    onBlur: () => touch(k),
+    invalid: !!shown(k),
+    describedBy: shown(k) ? `ap-${k}-err` : undefined,
   });
 
   const pickFile = (f: File) => {
@@ -378,12 +388,7 @@ export default function CareersForm() {
               <input {...text("college")} type="text" name="college" autoComplete="organization" placeholder="Where you study" maxLength={120} />
             </Field>
             <Field id="gradYear" label="Graduating in" error={shown("gradYear")}>
-              <select {...text("gradYear")} name="gradYear">
-                <option value="">Select</option>
-                {GRAD_YEARS.map(o => (
-                  <option key={o}>{o}</option>
-                ))}
-              </select>
+              <Select {...pick("gradYear")} options={GRAD_YEARS} />
             </Field>
           </>
         )}
@@ -412,12 +417,7 @@ export default function CareersForm() {
         )}
         {v.area !== "intern" && (
           <Field id="experience" label="Experience" optional error={shown("experience")} className="wide">
-            <select {...text("experience")} name="experience">
-              <option value="">Select</option>
-              {EXPERIENCE.map(o => (
-                <option key={o}>{o}</option>
-              ))}
-            </select>
+            <Select {...pick("experience")} options={EXPERIENCE} />
           </Field>
         )}
         <Field id="link" label="LinkedIn, portfolio or GitHub" optional error={shown("link")} className="wide">
