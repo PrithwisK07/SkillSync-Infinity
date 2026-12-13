@@ -16,6 +16,7 @@ import {
 } from "@/lib/contact/schema";
 import { PROGRAM_GROUPS } from "@/data/contact";
 import { CONTACT } from "@/lib/site";
+import Select from "@/components/shared/Select";
 
 type Values = {
   type: EnquiryType;
@@ -108,7 +109,7 @@ function Field({
 }) {
   return (
     <div className={`fld${error ? " bad" : ""}${className ? ` ${className}` : ""}`} data-field={id}>
-      <label htmlFor={`cf-${id}`}>
+      <label htmlFor={`cf-${id}`} id={`cf-${id}-l`}>
         {label}
         {optional && <em>Optional</em>}
       </label>
@@ -161,6 +162,15 @@ export default function ContactForm() {
     onBlur: () => touch(k),
     "aria-invalid": shown(k) ? true : undefined,
     "aria-describedby": shown(k) ? `cf-${k}-err` : undefined,
+  });
+
+  const pick = (k: keyof Values) => ({
+    id: `cf-${k}`,
+    value: v[k] as string,
+    onChange: (val: string) => set(k, val as never),
+    onBlur: () => touch(k),
+    invalid: !!shown(k),
+    describedBy: shown(k) ? `cf-${k}-err` : undefined,
   });
 
   const copy = COPY[v.type];
@@ -275,34 +285,13 @@ export default function ContactForm() {
         {v.type === "course" && (
           <>
             <Field id="program" label="Programme you are interested in" error={shown("program")} className="wide">
-              <select {...text("program")} name="program">
-                <option value="">Choose a programme</option>
-                {PROGRAM_GROUPS.map(g => (
-                  <optgroup key={g.label} label={g.label}>
-                    {g.items.map(i => (
-                      <option key={i} value={i}>
-                        {i}
-                      </option>
-                    ))}
-                  </optgroup>
-                ))}
-              </select>
+              <Select {...pick("program")} placeholder="Choose a programme" options={PROGRAM_GROUPS} />
             </Field>
             <Field id="who" label="I am a" optional error={shown("who")}>
-              <select {...text("who")} name="who">
-                <option value="">Select</option>
-                {WHO_OPTIONS.map(o => (
-                  <option key={o}>{o}</option>
-                ))}
-              </select>
+              <Select {...pick("who")} options={WHO_OPTIONS} />
             </Field>
             <Field id="callTime" label="Best time to call" optional error={shown("callTime")}>
-              <select {...text("callTime")} name="callTime">
-                <option value="">Select</option>
-                {CALL_TIMES.map(o => (
-                  <option key={o}>{o}</option>
-                ))}
-              </select>
+              <Select {...pick("callTime")} options={CALL_TIMES} />
             </Field>
           </>
         )}
@@ -344,12 +333,7 @@ export default function ContactForm() {
               )}
             </div>
             <Field id="budget" label="Monthly budget" optional error={shown("budget")} className="wide">
-              <select {...text("budget")} name="budget">
-                <option value="">Select</option>
-                {AGENCY_BUDGETS.map(o => (
-                  <option key={o}>{o}</option>
-                ))}
-              </select>
+              <Select {...pick("budget")} options={AGENCY_BUDGETS} />
             </Field>
           </>
         )}
@@ -360,12 +344,7 @@ export default function ContactForm() {
               <input {...text("company")} type="text" name="company" autoComplete="organization" placeholder="College, company or outlet" maxLength={120} />
             </Field>
             <Field id="topic" label="Closest topic" error={shown("topic")}>
-              <select {...text("topic")} name="topic">
-                <option value="">Select</option>
-                {OTHER_TOPICS.map(o => (
-                  <option key={o}>{o}</option>
-                ))}
-              </select>
+              <Select {...pick("topic")} options={OTHER_TOPICS} />
             </Field>
           </>
         )}
