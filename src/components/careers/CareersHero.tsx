@@ -1,5 +1,7 @@
 import { CONTACT } from "@/lib/site";
 import Typed from "@/components/shared/Typed";
+import SpinBadge from "@/components/shared/SpinBadge";
+import { HERO_PHOTOS } from "@/data/careers";
 
 const ARROW = (
   <svg viewBox="0 0 12 12" aria-hidden="true">
@@ -9,7 +11,7 @@ const ARROW = (
 
 export default function CareersHero() {
   return (
-    <section className="hero" aria-labelledby="careersTitle">
+    <section className="hero h-careers" aria-labelledby="careersTitle">
       <noscript>
         <style>{".c{opacity:1!important}.dot{scale:1!important}"}</style>
       </noscript>
@@ -25,10 +27,18 @@ export default function CareersHero() {
           </span>
         </h1>
       </div>
+      <div className="photos" aria-hidden="true">
+        {HERO_PHOTOS.map((p, i) => (
+          <div key={p.src} className={`ph ph${i + 1}`}>
+            <img src={p.src} alt="" width={p.width} height={p.height} decoding="async" />
+          </div>
+        ))}
+      </div>
       <div className="rule" />
       <div className="info">
         <div className="lab rv">
           <span className="tag">Join the team</span>
+          <SpinBadge id="hireRing" text="WE ARE HIRING • APPLY • " href="#apply" label="Apply now" />
         </div>
         <div className="txt rv" style={{ "--d": ".08s" } as React.CSSProperties}>
           <p>

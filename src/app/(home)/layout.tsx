@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/home.css";
+import "@/styles/home-hidden.css";
 import { buildMetadata, baseViewport } from "@/lib/seo";
 import { preloadFonts } from "@/lib/preload-fonts";
 

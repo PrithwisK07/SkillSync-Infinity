@@ -153,3 +153,28 @@
   .scan{display:none}
   .area::before,.opening::before{transition:none}
 }
+
+/* careers hero: white, photos floating on the right, the round badge under "Join the team" */
+.hero.h-careers{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:100svh;background:#fff;isolation:isolate}
+.h-careers .hero-top{position:relative;z-index:2}
+.h-careers h1{font-size:clamp(50px,9.4vw,200px)}
+.h-careers .info .lab{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(14px,1.6vw,26px)}
+.h-careers .info{position:relative;z-index:2;align-items:end}
+.photos{--pw:max(150px,min(23.6vw,calc((100svh - 380px) / 1.382)));position:absolute;z-index:1;top:clamp(96px,13vh,140px);right:calc(var(--pad) * .5);width:var(--pw);aspect-ratio:340/470}
+.ph{position:absolute;overflow:hidden;background:var(--lilac);box-shadow:0 1.3vw 2.8vw rgba(23,22,27,.16);animation:pop .7s var(--ease) both,var(--fl) 7s ease-in-out .8s infinite alternate}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph1{left:8.8%;top:0;width:58.8%;height:53.2%;border-radius:clamp(14px,1.7vw,26px);--fl:fa;animation-delay:.1s,.8s}
+.ph2{left:40%;top:46.4%;width:55.9%;height:51%;border-radius:clamp(14px,1.7vw,26px);background:var(--lime);--fl:fb;animation-duration:.7s,8s;animation-delay:.3s,1s}
+.ph3{left:60.6%;top:3.4%;width:32.9%;aspect-ratio:1;border-radius:50%;border:max(3px,.35vw) solid #fff;background:#ebe6fb;--fl:fc;animation-duration:.7s,6s;animation-delay:.5s,1.2s}
+@keyframes fa{from{transform:rotate(-4deg) translateY(0)}to{transform:rotate(-2deg) translateY(-1.1vw)}}
+@keyframes fb{from{transform:rotate(5deg) translateY(0)}to{transform:rotate(3deg) translateY(1vw)}}
+@keyframes fc{from{transform:rotate(7deg) translateY(0)}to{transform:rotate(10deg) translateY(-.8vw)}}
+@media (max-width:900px){
+  .hero.h-careers{min-height:0;display:block}
+  .photos{position:relative;top:auto;right:auto;width:auto;aspect-ratio:auto;display:flex;align-items:center;gap:3vw;padding:0 var(--pad) clamp(34px,8vw,60px)}
+  .ph{position:relative;left:auto;top:auto}
+  .ph1,.ph2{width:34vw;height:42vw}
+  .ph3{width:22vw}
+  .h-careers .hero-top{padding-bottom:clamp(28px,6vw,48px)}
+}
+@media (prefers-reduced-motion:reduce){.ph{opacity:1;scale:1}}
