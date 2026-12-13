@@ -32,7 +32,7 @@ export default function Menu() {
             </a>
           </li>
           <li>
-            <a className="tn-u" href="https://skillsyncinfinity.com/careers" target="_blank" rel="noopener">
+            <a className="tn-u" href="/careers" target="_top">
               Careers
             </a>
           </li>

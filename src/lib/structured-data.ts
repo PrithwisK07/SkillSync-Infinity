@@ -76,6 +76,17 @@ export const contactPage = {
   inLanguage: "en-IN",
 };
 
+/* A plain page, not JobPosting markup: Google requires a real, current opening for that. */
+export const careersPage = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  url: absoluteUrl("/careers"),
+  name: `Careers at ${SITE_NAME}`,
+  isPartOf: { "@id": SITE_ID },
+  about: organizationRef,
+  inLanguage: "en-IN",
+};
+
 export const courseList = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",

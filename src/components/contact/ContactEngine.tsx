@@ -75,7 +75,7 @@ export default function ContactEngine() {
 
     /* ── what is covered, and the nav ink ── */
     const nav = document.getElementById("nav");
-    const touch = document.getElementById("enquire");
+    const touch = document.querySelector<HTMLElement>(".touch.pin");
     const faq = document.querySelector<HTMLElement>(".faq");
     const foot = document.querySelector<HTMLElement>("main footer.ft");
     let raf = 0;

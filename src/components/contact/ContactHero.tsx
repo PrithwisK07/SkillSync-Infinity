@@ -1,32 +1,11 @@
 import { CONTACT } from "@/lib/site";
+import Typed from "@/components/shared/Typed";
 
 const ARROW = (
   <svg viewBox="0 0 12 12" aria-hidden="true">
     <path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
-
-/* Each letter is its own span so the page script can type the headline out, as on the About page.
-   The letters are in the HTML (hidden until typed) so the heading is real text for search engines and
-   for visitors without JavaScript, who see it at once through the noscript rule below. */
-function Typed({ text }: { text: string }) {
-  return (
-    <span className="t">
-      {text.split(" ").map((word, i) => (
-        <span key={i}>
-          {i > 0 && " "}
-          <span className="w">
-            {[...word.toUpperCase()].map((ch, j) => (
-              <span key={j} className="c">
-                {ch}
-              </span>
-            ))}
-          </span>
-        </span>
-      ))}
-    </span>
-  );
-}
 
 export default function ContactHero() {
   return (
