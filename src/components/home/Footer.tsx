@@ -88,11 +88,6 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="https://skillsyncinfinity.com/webinars" target="_blank" rel="noopener">
-                    Webinars
-                  </a>
-                </li>
-                <li>
                   <a role="button" tabIndex={0} data-blog="">
                     Blog
                   </a>
@@ -102,18 +97,13 @@ export default function Footer() {
                     Careers
                   </a>
                 </li>
-                <li>
-                  <a href="https://skillsyncinfinity.com/certificates" target="_blank" rel="noopener">
-                    Certified students
-                  </a>
-                </li>
               </ul>
             </nav>
             <nav className="ft-col" aria-label="Get in touch">
               <h3>Get in touch</h3>
               <ul>
                 <li>
-                  <a href="https://skillsyncinfinity.com/contact" target="_blank" rel="noopener">
+                  <a href="/contact" target="_top">
                     Contact
                   </a>
                 </li>
@@ -137,7 +127,7 @@ export default function Footer() {
             <a className="ft-dark" role="button" tabIndex={0} data-courses="library">
               All programmes
             </a>
-            <a className="ft-hot" href="https://skillsyncinfinity.com/contact#enquire" target="_blank" rel="noopener">
+            <a className="ft-hot" href="/contact#enquire" target="_top">
               Free counselling
             </a>
           </div>
@@ -248,7 +238,7 @@ export default function Footer() {
             <a role="button" tabIndex={0} data-about="">
               About
             </a>
-            <a href="https://skillsyncinfinity.com/contact" target="_blank" rel="noopener">
+            <a href="/contact" target="_top">
               Contact
             </a>
           </div>

@@ -17,7 +17,7 @@ export interface CourseSoon {
 
 export const COURSE_LINKS: CourseLinks = {
   whatsapp: "919867394303",
-  call: "https://skillsyncinfinity.com/contact#enquire",
+  call: "/contact#enquire",
   brochure: "",
 };
 export const COURSES_SOON: CourseSoon[] = [

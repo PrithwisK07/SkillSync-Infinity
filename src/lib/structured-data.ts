@@ -66,6 +66,16 @@ export const aboutPage = {
   inLanguage: "en-IN",
 };
 
+export const contactPage = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  url: absoluteUrl("/contact"),
+  name: `Contact ${SITE_NAME}`,
+  isPartOf: { "@id": SITE_ID },
+  about: organizationRef,
+  inLanguage: "en-IN",
+};
+
 export const courseList = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",

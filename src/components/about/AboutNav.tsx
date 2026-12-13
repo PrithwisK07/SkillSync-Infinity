@@ -27,7 +27,7 @@ export default function AboutNav() {
           About us
         </a>
       </nav>{" "}
-      <a className="contact" href="https://skillsyncinfinity.com/contact" target="_blank" rel="noopener">
+      <a className="contact" href="/contact" target="_top">
         Contact us
       </a>
     </header>
