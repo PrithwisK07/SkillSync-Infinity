@@ -1,0 +1,9 @@
+/* Home page: the India map and the testimonials are hidden for now.
+   This lives in its own file, loaded after home.css, so it holds whatever home.css looks like
+   (every rule is !important). The markup and scripts stay, so undoing it is deleting this file
+   and its import in src/app/(home)/layout.tsx. */
+.community,
+.community .globe,
+#globe,
+.svc-page>.community{display:none!important}
+.svc-page{visibility:hidden!important}

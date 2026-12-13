@@ -1,5 +1,6 @@
 import { CONTACT } from "@/lib/site";
 import Typed from "@/components/shared/Typed";
+import SpinBadge from "@/components/shared/SpinBadge";
 
 const ARROW = (
   <svg viewBox="0 0 12 12" aria-hidden="true">
@@ -7,9 +8,13 @@ const ARROW = (
   </svg>
 );
 
+/* The line the hero draws, in a 400 x 600 box. The three nodes and the badge sit on it; the pills in the
+   HTML below are placed with the same numbers, as percentages of the box. */
+const LINE = "M70 556C70 486 170 496 170 426S252 370 252 300 306 220 306 150";
+
 export default function ContactHero() {
   return (
-    <section className="hero" aria-labelledby="contactTitle">
+    <section className="hero h-contact" aria-labelledby="contactTitle">
       <noscript>
         <style>{".c{opacity:1!important}.dot{scale:1!important}"}</style>
       </noscript>
@@ -56,6 +61,22 @@ export default function ContactHero() {
             </a>
           </li>
         </ul>
+      </div>
+      <div className="pathart">
+        <svg viewBox="0 0 400 600" aria-hidden="true" focusable="false">
+          <path className="pground" d={LINE} />
+          <path className="pline" d={LINE} pathLength={1} />
+          <circle className="pn pn1" cx="70" cy="556" r="13" />
+          <circle className="pn pn2" cx="170" cy="426" r="13" />
+          <circle className="pn pn3" cx="252" cy="300" r="13" />
+          <circle className="pdot" r="6">
+            <animateMotion dur="4.5s" begin="3.6s" repeatCount="indefinite" path={LINE} />
+          </circle>
+        </svg>
+        <span className="pl pl1" aria-hidden="true">Ask</span>
+        <span className="pl pl2" aria-hidden="true">Plan</span>
+        <span className="pl pl3" aria-hidden="true">Start</span>
+        <SpinBadge id="talkRing" text="SAY HELLO • WE REPLY FAST • " href="#enquire" label="Go to the enquiry form" className="pend" />
       </div>
     </section>
   );

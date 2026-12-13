@@ -54,3 +54,11 @@ export const CAREERS_FAQ: [string, string][] = [
     "Yes. Choose Internship and add your college and graduation year.",
   ],
 ];
+
+/* Photos floating in the careers hero. Swap src for any picture in /public (portrait or landscape both work, the
+   frame crops it). The first two sit in tall frames, the third in the round one. */
+export const HERO_PHOTOS: { src: string; width: number; height: number }[] = [
+  { src: "/about-images/live-class.webp", width: 560, height: 373 },
+  { src: "/about-images/learners.webp", width: 620, height: 413 },
+  { src: "/about-images/workshop.webp", width: 620, height: 465 },
+];
