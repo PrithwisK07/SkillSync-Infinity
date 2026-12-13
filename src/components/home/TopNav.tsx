@@ -32,7 +32,7 @@ export default function TopNav() {
         </svg>
         <span>SkillSync</span>
       </button>{" "}
-      <a className="tn-right" href="https://skillsyncinfinity.com/contact#enquire" target="_blank" rel="noopener">
+      <a className="tn-right" href="/contact#enquire" target="_top">
         <span className="tn-long">Free counselling</span>
         <span className="tn-short">Enquire</span>
         <svg className="tn-arrow" viewBox="0 0 12 12" aria-hidden="true">
