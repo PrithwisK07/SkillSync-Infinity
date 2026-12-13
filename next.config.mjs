@@ -17,6 +17,7 @@ const nextConfig = {
   async headers() {
     return [
       { source: "/:page(|about|blog|courses|contact)", headers: [{ key: "Cache-Control", value: HTML }] },
+      // Next fingerprints everything under /_next/static itself. These are our own files from /public:
       { source: "/fonts/:file*", headers: [{ key: "Cache-Control", value: YEAR }] },
       {
         source: "/:dir(images|about-images|blog-images|og)/:file*",

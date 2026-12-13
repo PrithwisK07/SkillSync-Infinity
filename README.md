@@ -291,7 +291,7 @@ git switch develop && git merge --no-ff feat/my-change
 
 ## Author
 
-Built by **Prithwis Karmakar** ([@PrithwisK07](https://github.com/PrithwisK07)), founder of SkillSync Infinity.
+Built by **Prithwis Karmakar** ([@PrithwisK07](https://github.com/PrithwisK07)), Tech Lead of SkillSync Infinity.
 
 <div align="center">
 <sub>SkillSync Infinity · Learn. Build. Grow.</sub>

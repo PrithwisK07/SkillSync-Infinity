@@ -41,7 +41,7 @@ export default function HeroTrack() {
             <div className="product" id="product" aria-hidden="true">
               <div className="lift" id="lift">
                 <div className="floater" id="floater">
-                  <svg id="laptop" viewBox="-600 -500 1200 800">
+                  <svg id="laptop" viewBox="-566 -652 1170.7 982.1">
                     <defs>
                       <linearGradient id="alu" x1="0" y1="0" x2="1" y2="1">
                         <stop offset="0" stopColor="#dfe2dd" />
