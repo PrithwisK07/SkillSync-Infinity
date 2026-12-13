@@ -2,7 +2,7 @@ import { FAQ } from "@/data/contact";
 
 export default function ContactFaq() {
   return (
-    <section className="faq dark" aria-labelledby="faqTitle">
+    <section className="faq pin dark" aria-labelledby="faqTitle">
       <div className="faq-in">
         <h2 id="faqTitle" className="rv">
           Common <span>questions</span>

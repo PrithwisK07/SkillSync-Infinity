@@ -5,6 +5,9 @@ import { COURSES, COURSES_SOON } from "@/data/courses";
 export const OFFICE = {
   lines: ["38, 1st Floor, Ashwini Layout", "2nd Main, Ejipura", "Bengaluru, Karnataka 560047"],
   map: "https://www.google.com/maps/search/?api=1&query=38+Ashwini+Layout+2nd+Main+Ejipura+Bengaluru+560047",
+  directions: "https://www.google.com/maps/dir/?api=1&destination=38+Ashwini+Layout+2nd+Main+Ejipura+Bengaluru+560047",
+  /** Keyless embed of the same search, shown as the map preview. */
+  embed: "https://www.google.com/maps?q=38+Ashwini+Layout+2nd+Main+Ejipura+Bengaluru+560047&z=16&output=embed",
 };
 
 export const HOURS: [string, string][] = [
@@ -26,6 +29,10 @@ export const FAQ: [string, string][] = [
     "What is the refund policy?",
     "Course fees are non-refundable, so please speak with our admissions team before enrolling to make sure you choose the right programme.",
   ],
+  [
+    "Can I buy a course as a gift or for my team?",
+    "Yes. We offer gift enrolments and corporate training for teams. Email enquiry@skillsyncinfinity.com with the details."
+  ]
 ];
 
 export interface ProgramGroup {

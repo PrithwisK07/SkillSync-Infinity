@@ -1,4 +1,4 @@
-import { HOURS, OFFICE } from "@/data/contact";
+import { HOURS } from "@/data/contact";
 import { CONTACT } from "@/lib/site";
 
 export default function ContactAside() {
@@ -35,17 +35,6 @@ export default function ContactAside() {
             </div>
           ))}
         </dl>
-      </div>
-      <div className="card ink rv" style={{ "--d": ".14s" } as React.CSSProperties}>
-        <small>Visit us</small>
-        <address>
-          {OFFICE.lines.map(l => (
-            <span key={l}>{l}</span>
-          ))}
-        </address>
-        <a className="more" href={OFFICE.map} target="_blank" rel="noopener">
-          Open in Maps
-        </a>
       </div>
     </aside>
   );

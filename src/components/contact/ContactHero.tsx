@@ -6,15 +6,43 @@ const ARROW = (
   </svg>
 );
 
+/* Each letter is its own span so the page script can type the headline out, as on the About page.
+   The letters are in the HTML (hidden until typed) so the heading is real text for search engines and
+   for visitors without JavaScript, who see it at once through the noscript rule below. */
+function Typed({ text }: { text: string }) {
+  return (
+    <span className="t">
+      {text.split(" ").map((word, i) => (
+        <span key={i}>
+          {i > 0 && " "}
+          <span className="w">
+            {[...word.toUpperCase()].map((ch, j) => (
+              <span key={j} className="c">
+                {ch}
+              </span>
+            ))}
+          </span>
+        </span>
+      ))}
+    </span>
+  );
+}
+
 export default function ContactHero() {
   return (
     <section className="hero" aria-labelledby="contactTitle">
+      <noscript>
+        <style>{".c{opacity:1!important}.dot{scale:1!important}"}</style>
+      </noscript>
       <div className="hero-top">
         <p className="eyebrow rv">Contact and admissions</p>
-        <h1 id="contactTitle" className="rv" style={{ "--d": ".05s" } as React.CSSProperties}>
-          <span>Let&rsquo;s talk about</span>
-          <span>
-            your next move<i className="dot" aria-hidden="true" />
+        <h1 id="contactTitle" aria-label="Let’s talk about your next move.">
+          <span className="ln" aria-hidden="true">
+            <Typed text="Let’s talk about" />
+          </span>{" "}
+          <span className="ln" aria-hidden="true">
+            <Typed text="your next move" />
+            <i className="dot" />
           </span>
         </h1>
       </div>
