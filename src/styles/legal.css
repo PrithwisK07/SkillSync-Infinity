@@ -1,5 +1,4 @@
 /* Privacy Policy and Terms of Use. Uses the tokens, nav and reveal classes from contact.css. */
-.logo-img img{width:auto;height:clamp(38px,3vw,54px)}
 
 /* hero: the headline on top, then the intro beside the facts */
 .hero.h-legal{background:var(--paper)}

@@ -1,0 +1,17 @@
+/* BrandLogo: size it with --logo-h on the parent. */
+.brand-logo{display:inline-block;position:relative;line-height:0;height:var(--logo-h,44px);aspect-ratio:544/144}
+.brand-logo img{display:block;height:100%;width:auto}
+.brand-logo .bl-dk{position:absolute;inset:0;opacity:0;transition:opacity .35s}
+.brand-logo .bl-lt{transition:opacity .35s}
+/* bars that turn light-on-dark (contact / about / legal: .nav.light, home: data-ink="light", or an open menu) */
+.nav.light .brand-logo .bl-dk,.topnav>[data-ink="light"] .brand-logo .bl-dk,.topnav.open .brand-logo .bl-dk,.topnav.leaving .brand-logo .bl-dk{opacity:1}
+.nav.light .brand-logo .bl-lt,.topnav>[data-ink="light"] .brand-logo .bl-lt,.topnav.open .brand-logo .bl-lt,.topnav.leaving .brand-logo .bl-lt{opacity:0}
+/* sizes */
+.nav .logo{--logo-h:clamp(38px,3vw,54px)}
+.tn-logo{--logo-h:52px}
+.bar .logo{--logo-h:40px}
+@media (max-width:760px){
+  .nav .logo{--logo-h:34px}
+  .tn-logo{--logo-h:34px}
+  .bar .logo{--logo-h:32px}
+}

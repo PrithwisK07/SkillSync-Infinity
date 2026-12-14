@@ -1,3 +1,5 @@
+import BrandLogo from "@/components/shared/BrandLogo";
+
 export default function TopNav() {
   return (
     <header className="topnav" id="nav">
@@ -21,16 +23,7 @@ export default function TopNav() {
         </span>
       </button>{" "}
       <button className="tn-logo" type="button" data-go="top" aria-label="SkillSync Infinity, back to the top">
-        <svg viewBox="0 0 32 24" aria-hidden="true">
-          <path
-            d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="3.2"
-            strokeLinecap="round"
-          />
-        </svg>
-        <span>SkillSync</span>
+        <BrandLogo />
       </button>{" "}
       <a className="tn-right" href="/contact#enquire" target="_top">
         <span className="tn-long">Free counselling</span>
