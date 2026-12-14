@@ -34,7 +34,7 @@ export default function Footer() {
                 <i aria-hidden="true" />
                 <span>
                   {"I agree to the "}
-                  <a href="https://skillsyncinfinity.com/privacy" target="_blank" rel="noopener">
+                  <a href="/privacy" target="_top">
                     Privacy Policy
                   </a>
                 </span>
@@ -229,10 +229,10 @@ export default function Footer() {
         </div>
         <div className="ft-bar">
           <div className="ft-tags">
-            <a href="https://skillsyncinfinity.com/privacy" target="_blank" rel="noopener">
+            <a href="/privacy" target="_top">
               Privacy
             </a>
-            <a href="https://skillsyncinfinity.com/terms" target="_blank" rel="noopener">
+            <a href="/terms" target="_top">
               Terms
             </a>
             <a role="button" tabIndex={0} data-about="">

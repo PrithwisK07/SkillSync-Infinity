@@ -2,7 +2,7 @@
    The home page opens About / Courses / Blog inside overlay "layers" (iframes of the real routes).
    A page that is shown inside a layer asks its parent to swap layers with a postMessage; a page that
    was opened on its own simply navigates. */
-export type PageName = "home" | "about" | "courses" | "blog" | "contact" | "careers";
+export type PageName = "home" | "about" | "courses" | "blog" | "contact" | "careers" | "privacy" | "terms";
 export type LayerTarget = "about" | "courses" | "blog";
 
 export const NAV_MESSAGE = "nav:go";

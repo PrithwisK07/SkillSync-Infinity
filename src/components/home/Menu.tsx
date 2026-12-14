@@ -39,12 +39,12 @@ export default function Menu() {
         </ul>
         <ul className="tn-legal">
           <li>
-            <a className="tn-u" href="https://skillsyncinfinity.com/privacy" target="_blank" rel="noopener">
+            <a className="tn-u" href="/privacy" target="_top">
               Privacy Policy
             </a>
           </li>
           <li>
-            <a className="tn-u" href="https://skillsyncinfinity.com/terms" target="_blank" rel="noopener">
+            <a className="tn-u" href="/terms" target="_top">
               Terms of Use
             </a>
           </li>
