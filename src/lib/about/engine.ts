@@ -136,7 +136,7 @@ export function initAbout(): () => void {
   }
 
   /* ── the learning framework: a stack of cards ── */
-  const LOGO = '<svg viewBox="0 0 32 24" aria-hidden="true"><path d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>';
+  const LOGO = '<svg viewBox="0 0 32 24" aria-hidden="true"><image href="/brand/logo-symbol.webp" x="0" y="1.2" width="32" height="21.9" /></svg>';
   const STEPS = [
     ['Strong foundations, real examples', 'Strong concepts through interactive sessions, real examples and hands-on exercises.'],
     ['Six live projects, real problems', 'Six live projects solving real business problems and building your portfolio.'],

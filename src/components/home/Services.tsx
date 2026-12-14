@@ -436,16 +436,7 @@ export default function Services() {
           {"Learn the skill "}
           <span className="crest" aria-hidden="true">
             <svg viewBox="0 0 40 44" className="a">
-              <path d="M2 2h36v25c0 8-9 13-18 15C11 40 2 35 2 27Z" fill="#6840ff" />
-              <g transform="translate(4 8)">
-                <path
-                  d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                  fill="none"
-                  stroke="#a5ff5a"
-                  strokeWidth="3.4"
-                  strokeLinecap="round"
-                />
-              </g>
+              <image href="/brand/logo-symbol.webp" x="0" y="10" width="40" height="27.4" />
             </svg>
             <svg viewBox="0 0 40 44" className="b">
               <rect x="2" y="4" width="36" height="36" rx="18" fill="#1f1e1d" />

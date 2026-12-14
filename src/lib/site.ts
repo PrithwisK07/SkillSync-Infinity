@@ -4,7 +4,8 @@ export const SITE_NAME = "SkillSync Infinity";
 export const SITE_TAGLINE = "Edtech platform and digital marketing agency";
 
 export const CONTACT = {
-  email: "enquiry@skillsyncinfinity.com",
+  email: "enquiry@skillsyncinfinity.com",        // enquiries, admissions, general contact
+  careersEmail: "hr@skillsyncinfinity.com",       // job applications
   phone: "+91 98673 94303",
   telephone: "+919867394303",
 } as const;

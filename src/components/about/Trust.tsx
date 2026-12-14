@@ -5,15 +5,7 @@ export default function Trust() {
     <div className="trust">
       <div className="tc brand rv">
         <div className="brandmark">
-          <svg viewBox="0 0 32 24" aria-hidden="true">
-            <path
-              d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="3.2"
-              strokeLinecap="round"
-            />
-          </svg>
+          <svg viewBox="0 0 32 24" aria-hidden="true"><image href="/brand/logo-symbol.webp" x="0" y="1.2" width="32" height="21.9" /></svg>
           SkillSync
         </div>
         <span className="tag">©2026 · Bengaluru</span>

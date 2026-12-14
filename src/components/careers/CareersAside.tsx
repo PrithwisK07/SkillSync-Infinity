@@ -13,7 +13,7 @@ export default function CareersAside() {
         <small>Prefer email?</small>
         <ul className="lines">
           <li>
-            <a href={`mailto:${CONTACT.email}?subject=${encodeURIComponent("Application")}`}>{CONTACT.email}</a>
+            <a href={`mailto:${CONTACT.careersEmail}?subject=${encodeURIComponent("Application")}`}>{CONTACT.careersEmail}</a>
           </li>
           <li>
             <a href="https://wa.me/919867394303" target="_blank" rel="noopener">
