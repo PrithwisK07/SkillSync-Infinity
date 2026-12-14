@@ -5,27 +5,11 @@ export default function Marquee() {
         <div className="belt" id="belt" aria-hidden="true">
           <span>
             Future skills, synced till infinity
-            <svg viewBox="0 0 32 24">
-              <path
-                d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="3.2"
-                strokeLinecap="round"
-              />
-            </svg>
+            <svg viewBox="0 0 32 24" aria-hidden="true"><image href="/brand/logo-symbol.webp" x="0" y="1.2" width="32" height="21.9" /></svg>
           </span>{" "}
           <span>
             Future skills, synced till infinity
-            <svg viewBox="0 0 32 24">
-              <path
-                d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="3.2"
-                strokeLinecap="round"
-              />
-            </svg>
+            <svg viewBox="0 0 32 24" aria-hidden="true"><image href="/brand/logo-symbol.webp" x="0" y="1.2" width="32" height="21.9" /></svg>
           </span>
         </div>
       </div>

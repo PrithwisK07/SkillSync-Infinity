@@ -41,15 +41,7 @@ export default function Discs() {
                 <circle cx="17" cy="24" r="5" />
                 <circle cx="283" cy="24" r="5" />
               </g>
-              <g transform="translate(46 22) scale(.9)">
-                <path
-                  d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                  fill="none"
-                  stroke="#3b3e44"
-                  strokeWidth="3.4"
-                  strokeLinecap="round"
-                />
-              </g>
+              <image href="/brand/logo-symbol.webp" x="45.4" y="22.5" width="30" height="20.6" />
               <text x="82" y="38" className="dk-print" fontSize="11" fill="#3b3e44" letterSpacing="2">
                 SKILLSYNC DRIVE
               </text>
@@ -96,15 +88,7 @@ export default function Discs() {
                   <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
                     CD-R
                   </text>
-                  <g transform="translate(150 94) scale(.9)">
-                    <path
-                      d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                      fill="none"
-                      stroke="#2b1d10"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </g>
+                  <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
                   <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
                     AI RESIDENCY · 4 MONTHS
                   </text>
@@ -129,15 +113,7 @@ export default function Discs() {
                   <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
                     CD-R
                   </text>
-                  <g transform="translate(150 94) scale(.9)">
-                    <path
-                      d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                      fill="none"
-                      stroke="#ffffff"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </g>
+                  <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
                   <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
                     BEGINNER · 8 WEEKS
                   </text>
@@ -162,15 +138,7 @@ export default function Discs() {
                   <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
                     CD-R
                   </text>
-                  <g transform="translate(150 94) scale(.9)">
-                    <path
-                      d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                      fill="none"
-                      stroke="#1c1c22"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </g>
+                  <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
                   <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
                     1-ON-1 · 15 WEEKS
                   </text>
@@ -196,15 +164,7 @@ export default function Discs() {
                   <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
                     CD-R
                   </text>
-                  <g transform="translate(150 94) scale(.9)">
-                    <path
-                      d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                      fill="none"
-                      stroke="#241a3d"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </g>
+                  <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
                   <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
                     WEEKENDS · CERTIFICATE
                   </text>
@@ -229,15 +189,7 @@ export default function Discs() {
                   <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
                     CD-R
                   </text>
-                  <g transform="translate(150 94) scale(.9)">
-                    <path
-                      d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                      fill="none"
-                      stroke="#16324a"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </g>
+                  <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
                   <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
                     LIVE ONLINE · 3 MONTHS
                   </text>
@@ -262,15 +214,7 @@ export default function Discs() {
                   <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
                     CD-R
                   </text>
-                  <g transform="translate(150 94) scale(.9)">
-                    <path
-                      d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-                      fill="none"
-                      stroke="#12240a"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </g>
+                  <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
                   <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
                     ARDUINO · ATMEGA328
                   </text>

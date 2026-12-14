@@ -21,7 +21,7 @@ import { CONTACT, SITE_URL } from "@/lib/site";
      SMTP_PASS      that mailbox's password
      SMTP_HOST      optional, default smtp.hostinger.com
      SMTP_PORT      optional, default 465 (SSL). Use 587 for STARTTLS.
-     CAREERS_TO     optional, where applications go. Default: the site's enquiry address.
+     CAREERS_TO     optional, where applications go. Default: the careers address in src/lib/site.ts (hr@).
      LEADS_SHEET_URL / LEADS_SHEET_TOKEN   optional: also log each application (without the file) in the leads sheet
    Without SMTP_USER and SMTP_PASS the form says it could not send and offers an email link instead. */
 export const runtime = "nodejs";
@@ -166,7 +166,7 @@ export async function POST(req: Request) {
   try {
     await transport.sendMail({
       from: { name: "SkillSync careers form", address: user },
-      to: process.env.CAREERS_TO || CONTACT.email,
+      to: process.env.CAREERS_TO || CONTACT.careersEmail,
       replyTo: { name: p.name.replace(/["<>\r\n]/g, ""), address: p.email },
       subject: `Application: ${p.position || area}, ${p.name.replace(/[\r\n]/g, " ")}`,
       text,

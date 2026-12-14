@@ -3,15 +3,7 @@ export default function Why() {
   return (
     <section className="why">
       <div className="stamp">
-        <svg viewBox="0 0 32 24" aria-hidden="true">
-          <path
-            d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="4"
-            strokeLinecap="round"
-          />
-        </svg>
+        <svg viewBox="0 0 32 24" aria-hidden="true"><image href="/brand/logo-symbol.webp" x="0" y="1.2" width="32" height="21.9" /></svg>
         SKILLSYNC INFINITY
         <br />
         {"LEARN >>> BUILD >>> GROW"}

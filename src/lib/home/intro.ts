@@ -91,7 +91,7 @@ export function initIntro(): () => void {
         [[-250, 46], [-180, 30], [-128, 30]].forEach(([z, len]) =>
           s += poly([[side * (W - 1), -9, z], [side * (W - 1), -9, z + len], [side * (W - 1), -19, z + len], [side * (W - 1), -19, z]], '#2a2d28'));
       });
-      s += poly(flat(-436, 436, -296, 24, 16), '#2b2e29');
+      s += poly(flat(-436, 436, -296, 24, 16), '#e7eae4');                // white backlight showing through the gaps between the keys
       let keys = '', dots = '';
       rows.forEach(([z, h, units]) => {
         const total = units.reduce((a, b) => a + b, 0), unit = 852 / total;
@@ -101,7 +101,7 @@ export function initIntro(): () => void {
           x += u * unit;
         });
       });
-      s += `<path d="${keys}" fill="#131512" stroke="#4a4f46" stroke-width="1"/>`;
+      s += `<path d="${keys}" fill="#161815" stroke="#ffffff" stroke-width="1.6"/>`;     // backlit caps: dark with a white glow round each key
       [-468, -454, 454, 468].forEach(x => { for (let z = -280; z <= 10; z += 17) { const q = pr([x, 0, z]); dots += `M${q[0].toFixed(1)} ${q[1].toFixed(1)}h0`; } });
       s += `<path d="${dots}" stroke="#6c706a" stroke-width="4.4" stroke-linecap="round"/>`;
       s += poly(flat(-205, 205, 66, 296, 18), '#b4b8b2', 'stroke="#868a84" stroke-width="2"');
@@ -133,7 +133,9 @@ export function initIntro(): () => void {
       let s = walls(o, ([x, v]) => lidPt(x, v, TL / 2), ([x, v]) => lidPt(x, v, -TL / 2), (nx, nv) => [nx, U[1] * nv, U[2] * nv]);
       if (!inner) {                                      // closed-ish: the outer shell is what we see
         s += poly(o.map(([x, v]) => lidPt(x, v, -TL / 2)), 'url(#alu)', 'stroke="#f1f3ee" stroke-width="2"');
-        s += `<path d="${ribbon(loop, 24, ([px, py]) => lidPt((px - 500) * .9, L / 2 - (py - 250) * .9, -TL / 2 - .6))}" fill="#70756e"/>`;
+        const LW = 300, LH = LW * 617 / 900, face = (dx, dv) => pr(lidPt(dx, L / 2 + dv, -TL / 2 - .6));
+        const a = face(-LW / 2, -LH / 2), b = face(LW / 2, -LH / 2), c = face(-LW / 2, LH / 2);  // the logo lies flat on the lid, read from outside
+        s += `<image href="/brand/logo-symbol.webp" width="900" height="617" transform="matrix(${[(b[0] - a[0]) / 900, (b[1] - a[1]) / 900, (c[0] - a[0]) / 617, (c[1] - a[1]) / 617, a[0], a[1]].map(n => n.toFixed(4)).join(' ')})"/>`;
         return s;
       }
       s += poly(o.map(([x, v]) => lidPt(x, v, TL / 2)), '#0f110e', 'stroke="#b9beb7" stroke-width="4"');

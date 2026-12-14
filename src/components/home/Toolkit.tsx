@@ -5,15 +5,7 @@ export default function Toolkit() {
     <section className="toolkit">
       <h2>
         {"Edtech Platform "}
-        <svg viewBox="0 0 32 24" aria-hidden="true">
-          <path
-            d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="3.4"
-            strokeLinecap="round"
-          />
-        </svg>
+        <svg viewBox="0 0 32 24" aria-hidden="true"><image href="/brand/logo-symbol.webp" x="0" y="1.2" width="32" height="21.9" /></svg>
         {" Built to Grow"}
       </h2>
       <p className="lead">
@@ -253,14 +245,7 @@ export default function Toolkit() {
         <div className="card" style={{ "--a": "80deg" } as CSSProperties}>
           <svg viewBox="0 0 400 226">
             <rect x="0" y="0" width="400" height="226" rx="0" fill="#0e1602" opacity="1" />
-            <path
-              transform="translate(104 22) scale(6)"
-              d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-              fill="none"
-              stroke="#a5f524"
-              strokeWidth="2.6"
-              strokeLinecap="round"
-            />
+            <image href="/brand/logo-symbol.webp" x="118" y="38" width="164" height="112.5" />
             <text
               x="200"
               y="182"
@@ -535,14 +520,7 @@ export default function Toolkit() {
         <div className="card" style={{ "--a": "200deg" } as CSSProperties}>
           <svg viewBox="0 0 400 226">
             <rect x="0" y="0" width="400" height="226" rx="0" fill="#0e1602" opacity="1" />
-            <path
-              transform="translate(104 22) scale(6)"
-              d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-              fill="none"
-              stroke="#a5f524"
-              strokeWidth="2.6"
-              strokeLinecap="round"
-            />
+            <image href="/brand/logo-symbol.webp" x="118" y="38" width="164" height="112.5" />
             <text
               x="200"
               y="182"
@@ -817,14 +795,7 @@ export default function Toolkit() {
         <div className="card" style={{ "--a": "320deg" } as CSSProperties}>
           <svg viewBox="0 0 400 226">
             <rect x="0" y="0" width="400" height="226" rx="0" fill="#0e1602" opacity="1" />
-            <path
-              transform="translate(104 22) scale(6)"
-              d="M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0"
-              fill="none"
-              stroke="#a5f524"
-              strokeWidth="2.6"
-              strokeLinecap="round"
-            />
+            <image href="/brand/logo-symbol.webp" x="118" y="38" width="164" height="112.5" />
             <text
               x="200"
               y="182"

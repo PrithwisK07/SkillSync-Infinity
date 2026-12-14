@@ -33,13 +33,13 @@ export function initServices(): () => void {
   /* ── the card, painted once to two flat textures (front and back) ── */
   const sheet = () => { const c = document.createElement('canvas'); c.width = Math.round(cw * dpr); c.height = Math.round(ch * dpr); const x = c.getContext('2d'); x.scale(c.width / 240, c.height / 340); return [c, x]; };
   const box = (x, l, t, w, h, r, f) => { x.beginPath(); x.roundRect(l, t, w, h, r); x.fillStyle = f; x.fill(); };
+  const mark = new Image(); mark.src = '/brand/logo-symbol.webp'; mark.onload = () => { if (typeof size === 'function') size(); };
   const loop = (x, l, t, k, colour, w) => { x.save(); x.translate(l, t); x.scale(k, k); x.strokeStyle = colour; x.lineWidth = w; x.lineCap = 'round'; x.stroke(new Path2D('M16 12C12 6 3 5 3 12s9 6 13 0 13-7 13 0-9 6-13 0')); x.restore(); };
   function paint(){
     let c, x;
     [c, x] = sheet(); front = c;
     box(x, 0, 0, 240, 340, 14, '#f6f4fa');
-    x.fillStyle = '#6840ff'; x.fill(new Path2D('M18 18h36v24c0 9-9 14-18 17-9-3-18-8-18-17Z'));
-    loop(x, 20, 24, 1, '#a5ff5a', 3.4);
+    if (mark.complete) x.drawImage(mark, 16, 22, 46, 31.5);               // the logo mark, where the old shield and loop were
     x.textBaseline = 'alphabetic';
     x.fillStyle = '#77727f'; x.font = '500 11px "UM Sans", sans-serif'; x.fillText('SkillSync Infinity', 18, 80);
     x.fillStyle = '#171615'; x.font = '600 24px "UM Sans", sans-serif';
@@ -59,7 +59,10 @@ export function initServices(): () => void {
     [c, x] = sheet(); back = c;
     box(x, 0, 0, 240, 340, 14, '#4a27c9');
     x.save(); x.clip();
-    for (let r = 0; r < 11; r++) for (let k = -1; k < 5; k++) loop(x, k * 56 + (r % 2) * 28, r * 33 - 4, 1.35, (r + k) % 2 ? '#a5ff5a' : '#efe9ff', 4.2);
+    for (let r = 0; r < 11; r++) for (let k = -1; k < 5; k++) if (mark.complete) {      // a tiled pattern of the logo mark
+      x.globalAlpha = (r + k) % 2 ? .9 : .35; x.drawImage(mark, k * 56 + (r % 2) * 28 + 2, r * 33 - 2, 40, 27.4);
+    }
+    x.globalAlpha = 1;
     x.restore();
   }
 

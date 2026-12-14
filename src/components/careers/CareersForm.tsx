@@ -217,7 +217,7 @@ export default function CareersForm() {
     ]
       .filter(x => x !== null)
       .join("\n");
-    return `mailto:${CONTACT.email}?subject=${encodeURIComponent(`Application: ${v.position || areaLabel(v.area)}${v.name ? `, ${v.name}` : ""}`)}&body=${encodeURIComponent(body)}`;
+    return `mailto:${CONTACT.careersEmail}?subject=${encodeURIComponent(`Application: ${v.position || areaLabel(v.area)}${v.name ? `, ${v.name}` : ""}`)}&body=${encodeURIComponent(body)}`;
   };
 
   const submit = async (e: FormEvent) => {
@@ -497,7 +497,7 @@ export default function CareersForm() {
             </p>
             <div className="acts">
               <a className="pill-link" href={mailto()}>
-                Email {CONTACT.email}
+                Email {CONTACT.careersEmail}
               </a>
               <a className="pill-link" href={`https://wa.me/919867394303?text=${encodeURIComponent(`Hi SkillSync, I'd like to apply (${v.position || areaLabel(v.area)}). My name is ${v.name || "(name)"}.`)}`} target="_blank" rel="noopener">
                 WhatsApp us

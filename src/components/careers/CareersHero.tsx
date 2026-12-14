@@ -54,7 +54,7 @@ export default function CareersHero() {
             </a>
           </li>
           <li>
-            <a className="pair" href={`mailto:${CONTACT.email}?subject=${encodeURIComponent("Application")}`}>
+            <a className="pair" href={`mailto:${CONTACT.careersEmail}?subject=${encodeURIComponent("Application")}`}>
               <span className="pill">Email your CV</span>
               <span className="circ">{ARROW}</span>
             </a>
