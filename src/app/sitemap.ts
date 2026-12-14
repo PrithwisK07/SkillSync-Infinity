@@ -9,6 +9,8 @@ const pages: { path: string; priority: number; changeFrequency: "weekly" | "mont
   { path: "/about", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-11" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-13" },
   { path: "/careers", priority: 0.6, changeFrequency: "monthly", lastModified: "2026-12-13" },
+  { path: "/privacy", priority: 0.3, changeFrequency: "monthly", lastModified: "2026-12-14" },
+  { path: "/terms", priority: 0.3, changeFrequency: "monthly", lastModified: "2026-12-14" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
