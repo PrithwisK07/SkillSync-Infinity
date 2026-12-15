@@ -85,13 +85,7 @@ export default function Discs() {
                   <text x="100" y="160" textAnchor="middle" className="dk-hand" stroke="#2b1d10" fontSize="37">
                     Marketing
                   </text>
-                  <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
-                    CD-R
-                  </text>
                   <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
-                  <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
-                    AI RESIDENCY · 4 MONTHS
-                  </text>
                 </svg>
               </span>
             </button>
@@ -105,18 +99,12 @@ export default function Discs() {
               <span className="dk-face" style={{ "--face": "#5b34e6" } as CSSProperties}>
                 <svg viewBox="0 0 200 200" aria-hidden="true" fill="#ffffff">
                   <text x="100" y="52" textAnchor="middle" className="dk-hand" stroke="#ffffff" fontSize="35">
-                    AI Digital
+                    Ai Digital
                   </text>
                   <text x="100" y="160" textAnchor="middle" className="dk-hand" stroke="#ffffff" fontSize="37">
                     Marketer
                   </text>
-                  <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
-                    CD-R
-                  </text>
                   <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
-                  <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
-                    BEGINNER · 8 WEEKS
-                  </text>
                 </svg>
               </span>
             </button>
@@ -135,13 +123,7 @@ export default function Discs() {
                   <text x="100" y="160" textAnchor="middle" className="dk-hand" stroke="#1c1c22" fontSize="32">
                     Accelerator
                   </text>
-                  <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
-                    CD-R
-                  </text>
                   <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
-                  <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
-                    1-ON-1 · 15 WEEKS
-                  </text>
                 </svg>
               </span>
             </button>
@@ -154,20 +136,13 @@ export default function Discs() {
             >
               <span className="dk-face" style={{ "--face": "#f4f2ee" } as CSSProperties}>
                 <svg viewBox="0 0 200 200" aria-hidden="true" fill="#241a3d">
-                  <path d="M6 128Q100 214 194 128" fill="none" stroke="#e0356b" strokeWidth="7" />
                   <text x="100" y="52" textAnchor="middle" className="dk-hand" stroke="#241a3d" fontSize="27">
                     Skill Sprints
                   </text>
                   <text x="100" y="160" textAnchor="middle" className="dk-hand" stroke="#241a3d" fontSize="37">
                     36 skills
                   </text>
-                  <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
-                    CD-R
-                  </text>
                   <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
-                  <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
-                    WEEKENDS · CERTIFICATE
-                  </text>
                 </svg>
               </span>
             </button>
@@ -186,13 +161,7 @@ export default function Discs() {
                   <text x="100" y="160" textAnchor="middle" className="dk-hand" stroke="#16324a" fontSize="37">
                     Science
                   </text>
-                  <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
-                    CD-R
-                  </text>
                   <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
-                  <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
-                    LIVE ONLINE · 3 MONTHS
-                  </text>
                 </svg>
               </span>
             </button>
@@ -211,13 +180,7 @@ export default function Discs() {
                   <text x="100" y="160" textAnchor="middle" className="dk-hand" stroke="#12240a" fontSize="37">
                     Systems
                   </text>
-                  <text x="36" y="103" textAnchor="middle" className="dk-print" fontSize="13">
-                    CD-R
-                  </text>
                   <image href="/brand/logo-symbol.webp" x="149.4" y="94.5" width="30" height="20.6" />
-                  <text x="100" y="178" textAnchor="middle" className="dk-print" fontSize="6.4">
-                    ARDUINO · ATMEGA328
-                  </text>
                 </svg>
               </span>
             </button>

@@ -5,6 +5,7 @@
 import { COURSES, COURSE_LINKS, COURSES_SOON } from "@/data/courses";
 import { TOOL_ICONS } from "@/data/tool-icons";
 import { trackGlobalListeners } from "@/lib/dispose";
+import { openBrochure } from "./brochure";
 
 export function initCourses(): () => void {
   return trackGlobalListeners(() => {
@@ -16,7 +17,6 @@ export function initCourses(): () => void {
   const wa = text => `https://wa.me/${L.whatsapp}?text=${encodeURIComponent(text)}`;
   const ask = c => wa(`Hi SkillSync, I'm interested in the ${c.title}`);
   const callUrl = L.call;
-  const brochure = c => c.brochure || L.brochure || wa(`Hi SkillSync, please send me the brochure for the ${c.title}`);
 
   const ICON = {
     'ai-data': '<path d="M4 20V11M10 20V4M16 20v-7M22 20H2"/>',
@@ -234,7 +234,7 @@ export function initCourses(): () => void {
     ${SOON.length ? `<section class="soon"><div class="wrap"><div class="blockhead"><h2>Coming soon</h2><p>Join the waitlist and we will message you early-bird pricing before the batch opens.</p></div>
       <div class="two">${SOON.map(s => `<div class="sc"><div><span class="badge">Waitlist</span><h3>${esc(s.title)}</h3><p>${esc(s.note)}</p></div><a class="pill purple" href="${wa(`Hi SkillSync, please add me to the waitlist for ${s.title}`)}" target="_blank" rel="noopener">Join the waitlist</a></div>`).join('')}</div></div></section>` : ''}
     <div class="wrap"><section class="cta"><div><h2>Not sure where to <em>start?</em></h2><p>Talk to a founder for 15 minutes. We will look at your goals and tell you honestly which course fits, or whether you need one at all.</p></div>
-      <div class="acts"><a class="pill lime wide" href="${callUrl}" target="_blank" rel="noopener">${CALL_ICON}Book a founder call</a><a class="pill outline wide" href="${wa("Hi SkillSync, I'd like help choosing a course")}" target="_blank" rel="noopener">${WA_ICON}Chat on WhatsApp</a></div></section></div>`;
+      <div class="acts"><a class="pill lime wide" href="${callUrl}" target="_blank" rel="noopener">${CALL_ICON}Book a slot</a><a class="pill outline wide" href="${wa("Hi SkillSync, I'd like help choosing a course")}" target="_blank" rel="noopener">${WA_ICON}Chat on WhatsApp</a></div></section></div>`;
 
     const $ = id => document.getElementById(id);
     const input = $('q'), box = $('suggest');
@@ -352,8 +352,8 @@ export function initCourses(): () => void {
         <div class="tl"><div><b>${nm}</b><span>${modWord}</span></div><div><b>${esc(hn)}</b><span>${esc(hl)}</span></div></div>
         <ul class="factl">${facts}</ul>
         <a class="pill wide wa" href="${ask(c)}" target="_blank" rel="noopener">${WA_ICON}Ask on WhatsApp</a>
-        <a class="pill purple wide" href="${callUrl}" target="_blank" rel="noopener">${CALL_ICON}Book a founder call</a>
-        <a class="pill outline wide" href="${brochure(c)}" target="_blank" rel="noopener">${DL_ICON}Download brochure</a>
+        <a class="pill purple wide" href="${callUrl}" target="_blank" rel="noopener">${CALL_ICON}Book a slot</a>
+        <button class="pill outline wide" type="button" data-brochure="${esc(c.title)}" data-link="${esc(c.brochure || L.brochure || '')}">${DL_ICON}Download brochure</button>
       </div>
       ${c.proj ? `<div class="sideblk"><h3>Project</h3><p>${esc(c.proj)}</p></div>` : ''}
       ${c.who?.length ? `<div class="sideblk"><h3>Who it’s for</h3><ul>${c.who.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
@@ -429,6 +429,10 @@ export function initCourses(): () => void {
     }
   }
   addEventListener('hashchange', () => swap(() => route(true)));
+  addEventListener('click', e => {
+    const b = e.target.closest?.('[data-brochure]');
+    if (b) openBrochure({ title: b.dataset.brochure, link: b.dataset.link || '', whatsapp: L.whatsapp });
+  });
 
   /* ── opened from the home page it sits in a sliding layer; opened on its own it links back ── */
   const framed = window.parent !== window;
