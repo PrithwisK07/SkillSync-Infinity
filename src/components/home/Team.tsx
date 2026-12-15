@@ -6,7 +6,7 @@ export default function Team() {
           <div className="tm-intro">
             <h2>Meet the team</h2>
             <h3 className="tm-count">
-              Seven people,
+              Six people,
               <br />
               one team
             </h3>
@@ -54,12 +54,6 @@ export default function Team() {
               <button type="button" aria-haspopup="dialog" className="tm-row" data-i="5">
                 <span>Alok Prakash</span>
                 <span>Sales Head</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" aria-haspopup="dialog" className="tm-row" data-i="6">
-                <span>Prithwis Karmakar</span>
-                <span>Tech Lead</span>
               </button>
             </li>
           </ul>

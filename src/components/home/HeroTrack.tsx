@@ -10,6 +10,10 @@ export default function HeroTrack() {
                 <i>Infinity</i>
                 <span>SkillSync</span>
                 <i>Infinity</i>
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
               </div>
             </div>
             <div className="row rev">
@@ -18,6 +22,10 @@ export default function HeroTrack() {
                 <span>SkillSync</span>
                 <i>Infinity</i>
                 <span>SkillSync</span>
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
               </div>
             </div>
           </div>
@@ -98,9 +106,9 @@ export default function HeroTrack() {
                 </svg>
               </span>
             </div>{" "}
-            <button className="buy copy ui" type="button">
+            <a className="buy copy ui" href="/courses" target="_top">
               Buy now
-            </button>{" "}
+            </a>{" "}
             <div className="proof copy">
               <p className="ui">
                 The essential

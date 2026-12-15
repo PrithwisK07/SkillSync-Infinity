@@ -86,20 +86,6 @@ export default function TeamGrid() {
             <span>Sales Head</span>
           </figcaption>
         </figure>
-        <figure className="tm" tabIndex={0}>
-          <img
-            src="/about-images/team-prithwis-karmakar.webp"
-            alt="Prithwis Karmakar, Tech Lead at SkillSync Infinity"
-            width="520"
-            height="520"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>
-            <b>Prithwis Karmakar</b>
-            <span>Tech Lead</span>
-          </figcaption>
-        </figure>
       </div>
       <p className="join rv">
         {"Want to join us? "}

@@ -12,6 +12,10 @@ export default function Services() {
                 <i>Infinity</i>
                 <span>SkillSync</span>
                 <i>Infinity</i>
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
               </div>
             </div>
             <div className="row rev">
@@ -20,6 +24,10 @@ export default function Services() {
                 <span>SkillSync</span>
                 <i>Infinity</i>
                 <span>SkillSync</span>
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
+                <img className="mq-logo" src="/brand/logo-horizontal-dark.webp" alt="" width={544} height={144} decoding="async" />
               </div>
             </div>
           </div>
@@ -639,7 +647,12 @@ export default function Services() {
             <p>Search, social media and paid ads, planned and run by our team.</p>
           </article>
         </div>
-        <p className="end">Not sure where to start? A free 15-minute counselling call matches you to a programme.</p>
+        <div className="end">
+          <p>Not sure where to start? A free 15-minute counselling call matches you to a programme.</p>
+          <a className="end-btn" href="/contact#enquire" target="_top">
+            Book a 15-minute call
+          </a>
+        </div>
       </div>
     </section>
   );
