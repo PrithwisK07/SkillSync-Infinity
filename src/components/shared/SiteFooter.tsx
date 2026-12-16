@@ -1,5 +1,7 @@
 "use client";
 
+import { COMPANY, CONTACT } from "@/lib/site";
+
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent, KeyboardEvent, MouseEvent } from "react";
 import { initFooterWheel } from "@/lib/footer-wheel";
@@ -280,8 +282,11 @@ export default function SiteFooter({ page }: { page: PageName }) {
               Contact
             </a>
           </div>
-          <p>© 2026 SkillSync Infinity LLP</p>
+          <p>© 2026 {COMPANY.legalName}</p>
           <p className="ft-where">Edtech + Agency · India</p>
+          <p className="ft-reg">
+            CIN {COMPANY.cin} · Registered office: {COMPANY.street}, {COMPANY.city} {COMPANY.postalCode} · {CONTACT.email} · {CONTACT.phone}
+          </p>
         </div>
       </div>
     </footer>

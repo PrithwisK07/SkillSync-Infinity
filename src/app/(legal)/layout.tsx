@@ -1,3 +1,4 @@
+import Analytics from "@/components/shared/Analytics";
 import type { Viewport } from "next";
 import "@/styles/contact.css";
 import "@/styles/legal.css";
@@ -10,7 +11,9 @@ export default function LegalLayout({ children }: { children: React.ReactNode })
   preloadFonts(["um-sans-500", "um-sans-600", "anton-400"]);
   return (
     <html lang="en-IN">
-      <body>{children}</body>
+      <body>{children}
+        <Analytics />
+      </body>
     </html>
   );
 }

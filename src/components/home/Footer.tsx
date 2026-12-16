@@ -1,3 +1,4 @@
+import { COMPANY, CONTACT } from "@/lib/site";
 export default function Footer() {
   return (
     <footer className="ft" id="footer" data-tone="light">
@@ -242,8 +243,11 @@ export default function Footer() {
               Contact
             </a>
           </div>
-          <p>© 2026 SkillSync Infinity LLP</p>
+          <p>© 2026 {COMPANY.legalName}</p>
           <p className="ft-where">Edtech + Agency · India</p>
+          <p className="ft-reg">
+            CIN {COMPANY.cin} · Registered office: {COMPANY.street}, {COMPANY.city} {COMPANY.postalCode} · {CONTACT.email} · {CONTACT.phone}
+          </p>
         </div>
       </div>
     </footer>

@@ -1,5 +1,6 @@
 /* The "Download brochure" popup: asks for name, number, email and who the person is, sends it to the team
    through the same /api/contact route as the contact form, then hands over the brochure (or says it is on its way). */
+import { track } from "@/lib/track";
 import { validate, WHO_OPTIONS, type ContactPayload } from "@/lib/contact/schema";
 
 interface Opts {
@@ -108,6 +109,7 @@ export function openBrochure(o: Opts) {
         if (j.errors) { Object.entries(j.errors as Record<string, string>).forEach(([k, v]) => say(k, v)); throw new Error("fix"); }
         throw new Error(j.code || "failed");
       }
+      track("generate_lead", { form: "brochure" });
       form.hidden = true;
       done.hidden = false;
       const note = done.querySelector<HTMLElement>(".bro-ok")!;

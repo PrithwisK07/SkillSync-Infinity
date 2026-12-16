@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@/lib/track";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent, ReactNode } from "react";
 import {
@@ -200,6 +201,7 @@ export default function ContactForm() {
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
         setStatus("done");
+        track("generate_lead", { form: "contact" });
         requestAnimationFrame(() => {
           thanks.current?.focus({ preventScroll: true });
           thanks.current?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });

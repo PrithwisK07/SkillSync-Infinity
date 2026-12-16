@@ -1,6 +1,6 @@
 import { COURSES } from "@/data/courses";
 import { POSTS, PHOTOS } from "@/data/journal";
-import { CONTACT, SITE_NAME, SITE_URL, SOCIAL, absoluteUrl, isoDate } from "@/lib/site";
+import { COMPANY, CONTACT, SITE_NAME, SITE_URL, SOCIAL, absoluteUrl, isoDate } from "@/lib/site";
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
@@ -17,7 +17,16 @@ export const organization = {
   image: absoluteUrl("/og/home.jpg"),
   description:
     "SkillSync Infinity is an AI-first career education company from Bengaluru and a digital marketing agency, teaching practical, AI-ready skills through live, project-based programmes.",
-  address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressRegion: "Karnataka", addressCountry: "IN" },
+  legalName: COMPANY.legalName,
+  identifier: { "@type": "PropertyValue", propertyID: "CIN", value: COMPANY.cin },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: COMPANY.street,
+    addressLocality: COMPANY.city,
+    addressRegion: COMPANY.region,
+    postalCode: COMPANY.postalCode,
+    addressCountry: "IN",
+  },
   email: CONTACT.email,
   telephone: CONTACT.telephone,
   sameAs: SOCIAL,

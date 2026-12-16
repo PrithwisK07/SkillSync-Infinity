@@ -1,3 +1,4 @@
+import Analytics from "@/components/shared/Analytics";
 import type { Metadata, Viewport } from "next";
 import "@/styles/contact.css";
 import "@/styles/careers.css";
@@ -7,7 +8,7 @@ import { preloadFonts } from "@/lib/preload-fonts";
 export const metadata: Metadata = buildMetadata({
   title: "Careers",
   description:
-    "Join SkillSync Infinity in Bengaluru: teaching, admissions, marketing, design, engineering, operations and internships. Apply online and upload your resume in a minute.",
+    "Join SkillSync Infinity in Bengaluru: teaching, admissions, marketing, design, engineering, operations and internships. Apply online with your resume.",
   path: "/careers",
   image: "about.jpg",
   imageAlt: "Careers at SkillSync Infinity",
@@ -20,7 +21,9 @@ export default function CareersLayout({ children }: { children: React.ReactNode 
   preloadFonts(["um-sans-500", "um-sans-600", "anton-400"]);
   return (
     <html lang="en-IN">
-      <body>{children}</body>
+      <body>{children}
+        <Analytics />
+      </body>
     </html>
   );
 }

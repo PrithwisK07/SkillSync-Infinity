@@ -45,6 +45,7 @@
 .ft-tags{display:flex;flex-wrap:wrap;gap:18px}
 .ft-tags a:hover{text-decoration:underline}
 .ft-where{justify-self:end}
+.ft-reg{grid-column:1/-1;font-weight:500;line-height:1.5;opacity:.8}
 
 @media (max-width:1000px){
   .ft-top{grid-template-columns:1fr;row-gap:40px}

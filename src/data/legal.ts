@@ -21,7 +21,7 @@ export interface LegalDoc {
 }
 
 const EMAIL = "enquiry@skillsyncinfinity.com";
-const OWNER = "SkillSync Infinity LLP";
+const OWNER = "SkillSync Infinity (OPC) Private Limited";
 
 export const PRIVACY: LegalDoc = {
   slug: "privacy",
@@ -30,13 +30,14 @@ export const PRIVACY: LegalDoc = {
   eyebrow: "Privacy Policy",
   intro:
     "This page explains what we collect when you use skillsyncinfinity.com, why we collect it, who sees it, and how you can ask us to change or delete it. We have tried to write it in plain words.",
-  updated: "14 December 2026",
+  updated: "16 December 2026",
   sections: [
     {
       id: "who",
       title: "Who we are",
       body: [
         `${OWNER} (“SkillSync Infinity”, “we”, “us”) runs this website. We are an edtech company and a digital marketing agency based in Bengaluru, India. For the personal data described below, we decide why and how it is used.`,
+        "Company identification number (CIN): U62099KA2026OPC232802. Registered office: 38, 1st Floor, Ashwini Layout, 2nd Main, Ejipura, Bengaluru 560047.",
         `You can reach us at ${EMAIL} or on +91 98673 94303.`,
       ],
     },
@@ -61,8 +62,8 @@ export const PRIVACY: LegalDoc = {
       id: "cookies",
       title: "Cookies and tracking",
       body: [
-        "Our own pages do not set advertising or tracking cookies, and we do not run ad pixels on them. Your browser may keep ordinary technical data for the page to work, and our hosting provider may measure overall traffic in aggregate.",
-        "If we add analytics or advertising tools in future, we will say so on this page first and ask for your consent where the law requires it.",
+        "We use Google Analytics to see which pages are visited and when an enquiry or application is sent. It sets cookies in your browser and sends Google technical details such as the pages viewed, your device and browser type and your approximate location. We do not send it your name, email address, phone number or message, and we do not run ad pixels. You can block these cookies in your browser settings or with Google's opt-out add-on.",
+        "If we add advertising tools in future, we will say so on this page first and ask for your consent where the law requires it.",
       ],
     },
     {
@@ -170,7 +171,7 @@ export const TERMS: LegalDoc = {
   eyebrow: "Terms of Use",
   intro:
     "These terms cover your use of skillsyncinfinity.com. They are not the enrolment terms for a programme; those are given to you in writing before you pay for one. By using the site you agree to what is below.",
-  updated: "14 December 2026",
+  updated: "16 December 2026",
   sections: [
     {
       id: "about",

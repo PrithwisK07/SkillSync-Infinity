@@ -1,12 +1,14 @@
+import Analytics from "@/components/shared/Analytics";
 import type { Metadata, Viewport } from "next";
 import "@/styles/courses.css";
 import { buildMetadata, baseViewport } from "@/lib/seo";
 import { preloadFonts } from "@/lib/preload-fonts";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Courses: AI Marketing, Data Science, Cloud & More",
+  title: "AI Marketing, Data Science & Cloud Courses | SkillSync",
+  absoluteTitle: true,
   description:
-    "Live, project-based programmes and weekend sprints in AI performance marketing, data science, programming, cloud, design and more. See outcomes, modules, tools and career roles for every course.",
+    "Live, project-based programmes and weekend sprints in AI marketing, data science, programming, cloud and design. See modules, tools and career roles.",
   path: "/courses",
   image: "courses.jpg",
   imageAlt: "SkillSync Infinity courses: learn it live, build it for real",
@@ -24,7 +26,9 @@ export default function CoursesLayout({ children }: { children: React.ReactNode 
           <style>{"html:not(.ready) #footer{visibility:visible!important}"}</style>
         </noscript>
       </head>
-      <body>{children}</body>
+      <body>{children}
+        <Analytics />
+      </body>
     </html>
   );
 }

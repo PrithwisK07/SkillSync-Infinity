@@ -1,3 +1,4 @@
+import Analytics from "@/components/shared/Analytics";
 import type { Metadata, Viewport } from "next";
 import "@/styles/about.css";
 import { buildMetadata, baseViewport } from "@/lib/seo";
@@ -19,7 +20,9 @@ export default function AboutLayout({ children }: { children: React.ReactNode })
   preloadFonts(["um-sans-500", "um-sans-600", "anton-400"]);
   return (
     <html lang="en-IN">
-      <body>{children}</body>
+      <body>{children}
+        <Analytics />
+      </body>
     </html>
   );
 }

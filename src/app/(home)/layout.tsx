@@ -1,3 +1,4 @@
+import Analytics from "@/components/shared/Analytics";
 import type { Metadata, Viewport } from "next";
 import "@/styles/home.css";
 import "@/styles/home-hidden.css";
@@ -6,10 +7,10 @@ import { preloadFonts } from "@/lib/preload-fonts";
 
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: "SkillSync Infinity | Edtech Platform & Digital Marketing Agency",
+    title: "SkillSync Infinity | Edtech & Digital Marketing Agency",
     absoluteTitle: true,
     description:
-      "SkillSync Infinity is an edtech platform and digital marketing agency. Live, project-based programmes in AI performance marketing, data science, cloud and entrepreneurship. Learn. Build. Grow.",
+      "Live, project-based programmes in AI performance marketing, data science, cloud and entrepreneurship, plus a digital marketing agency.",
     path: "/",
     image: "home.jpg",
     imageAlt: "SkillSync Infinity: Edtech platform built to grow, shown on a laptop",
@@ -35,7 +36,9 @@ export default function HomeLayout({ children }: { children: React.ReactNode }) 
   preloadFonts(["um-sans-600", "um-script-400", "um-sans-500"]);
   return (
     <html lang="en-IN">
-      <body>{children}</body>
+      <body>{children}
+        <Analytics />
+      </body>
     </html>
   );
 }

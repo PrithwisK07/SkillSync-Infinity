@@ -3,6 +3,18 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://skillsynci
 export const SITE_NAME = "SkillSync Infinity";
 export const SITE_TAGLINE = "Edtech platform and digital marketing agency";
 
+/** The registered company, as on the Certificate of Incorporation. */
+export const COMPANY = {
+  legalName: "SkillSync Infinity (OPC) Private Limited",
+  cin: "U62099KA2026OPC232802",
+  street: "38, 1st Floor, Ashwini Layout, 2nd Main, Ejipura",
+  city: "Bengaluru",
+  region: "Karnataka",
+  postalCode: "560047",
+} as const;
+
+export const GA_ID = "G-J16S6VJVWY";
+
 export const CONTACT = {
   email: "enquiry@skillsyncinfinity.com",        // enquiries, admissions, general contact
   careersEmail: "hr@skillsyncinfinity.com",       // job applications

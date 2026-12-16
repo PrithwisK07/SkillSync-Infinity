@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@/lib/track";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent, ReactNode } from "react";
 import {
@@ -252,7 +253,7 @@ export default function CareersForm() {
     try {
       const { status: code, data } = await post(fd, setProgress);
       if (code >= 200 && code < 300 && data.ok) {
-        setStatus("done");
+        setStatus("done"); track("job_application", { form: "careers" });
         requestAnimationFrame(() => {
           thanks.current?.focus({ preventScroll: true });
           thanks.current?.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" });

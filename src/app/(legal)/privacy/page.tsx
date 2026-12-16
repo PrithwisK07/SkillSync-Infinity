@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   ...buildMetadata({
     title: "Privacy Policy",
     description:
-      "How SkillSync Infinity collects, uses and protects the details you send through its enquiry, careers and newsletter forms, and how to ask us to correct or delete them.",
+      "How SkillSync Infinity collects, uses and protects details sent through its enquiry, careers and newsletter forms, and how to correct or delete them.",
     path: "/privacy",
     image: "home.jpg",
     imageAlt: "SkillSync Infinity Privacy Policy",

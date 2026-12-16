@@ -1,12 +1,14 @@
+import Analytics from "@/components/shared/Analytics";
 import type { Metadata, Viewport } from "next";
 import "@/styles/blog.css";
 import { buildMetadata, baseViewport } from "@/lib/seo";
 import { preloadFonts } from "@/lib/preload-fonts";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Journal: Careers, AI Tools & Performance Marketing",
+  title: "Careers, AI Tools & Marketing Guides | SkillSync Infinity",
+  absoluteTitle: true,
   description:
-    "Practical guides on careers, AI tools, performance marketing and entrepreneurship, written by the SkillSync Infinity team. Switch careers, run better ads, build with AI.",
+    "Practical guides on careers, AI tools, performance marketing and entrepreneurship from the SkillSync Infinity team.",
   path: "/blog",
   image: "blog.jpg",
   imageAlt: "The SkillSync Infinity Journal: ideas worth putting to work",
@@ -24,7 +26,9 @@ export default function BlogLayout({ children }: { children: React.ReactNode }) 
           <style>{"html:not(.ready) #footer{visibility:visible!important}"}</style>
         </noscript>
       </head>
-      <body>{children}</body>
+      <body>{children}
+        <Analytics />
+      </body>
     </html>
   );
 }
