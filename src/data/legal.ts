@@ -30,7 +30,7 @@ export const PRIVACY: LegalDoc = {
   eyebrow: "Privacy Policy",
   intro:
     "This page explains what we collect when you use skillsyncinfinity.com, why we collect it, who sees it, and how you can ask us to change or delete it. We have tried to write it in plain words.",
-  updated: "16 December 2026",
+  updated: "17 December 2026",
   sections: [
     {
       id: "who",
@@ -158,7 +158,7 @@ export const PRIVACY: LegalDoc = {
       id: "contact",
       title: "Questions and complaints",
       body: [
-        `For any question about this policy, or to raise a complaint about how your data is handled, write to the Grievance Officer, ${OWNER}, at ${EMAIL}. Please put “Privacy” in the subject line. If we do not resolve it, you may also approach the Data Protection Board of India once it is in operation.`,
+        `For any question about this policy, or to raise a complaint about how your data is handled, write to the Grievance Officer, Arvind Kumar, ${OWNER}, at ${EMAIL} or call +91 98673 94303. Please put “Privacy” in the subject line. If we do not resolve it, you may also approach the Data Protection Board of India once it is in operation.`,
       ],
     },
   ],
@@ -171,7 +171,7 @@ export const TERMS: LegalDoc = {
   eyebrow: "Terms of Use",
   intro:
     "These terms cover your use of skillsyncinfinity.com. They are not the enrolment terms for a programme; those are given to you in writing before you pay for one. By using the site you agree to what is below.",
-  updated: "16 December 2026",
+  updated: "17 December 2026",
   sections: [
     {
       id: "about",
