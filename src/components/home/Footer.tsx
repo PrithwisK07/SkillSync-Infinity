@@ -1,4 +1,4 @@
-import { COMPANY, CONTACT } from "@/lib/site";
+import { COMPANY, CONTACT, CORPORATE_OFFICE } from "@/lib/site";
 export default function Footer() {
   return (
     <footer className="ft" id="footer" data-tone="light">
@@ -246,7 +246,7 @@ export default function Footer() {
           <p>© 2026 {COMPANY.legalName}</p>
           <p className="ft-where">Edtech + Agency · India</p>
           <p className="ft-reg">
-            CIN {COMPANY.cin} · Registered office: {COMPANY.street}, {COMPANY.city} {COMPANY.postalCode} · {CONTACT.email} · {CONTACT.phone}
+            CIN {COMPANY.cin} · Corporate office: {CORPORATE_OFFICE.street}, {CORPORATE_OFFICE.city} {CORPORATE_OFFICE.postalCode} · Registered office: {COMPANY.street}, {COMPANY.city} {COMPANY.postalCode} · {CONTACT.email} · {CONTACT.phone}
           </p>
         </div>
       </div>

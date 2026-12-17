@@ -13,7 +13,7 @@ export default function ContactMap() {
     <section className="visit rv" aria-labelledby="visitTitle">
       <div className="visit-card">
         <small>Visit us</small>
-        <h2 id="visitTitle">Our Bengaluru office</h2>
+        <h2 id="visitTitle">Our Bengaluru corporate office</h2>
         <address>
           {OFFICE.lines.map(l => (
             <span key={l}>{l}</span>
@@ -30,7 +30,7 @@ export default function ContactMap() {
       </div>
       <div className="mapbox">
         <iframe
-          title="Map showing the SkillSync Infinity office in Ejipura, Bengaluru"
+          title="Map showing the SkillSync Infinity corporate office in Rajajinagar, Bengaluru"
           src={OFFICE.embed}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"

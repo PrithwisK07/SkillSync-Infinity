@@ -13,6 +13,14 @@ export const COMPANY = {
   postalCode: "560047",
 } as const;
 
+/** Where the team works and visitors can go. The registered office above is the company's legal address. */
+export const CORPORATE_OFFICE = {
+  street: "24, 5th Cross Road, SSI Industrial Area, Rajajinagar",
+  city: "Bengaluru",
+  region: "Karnataka",
+  postalCode: "560010",
+} as const;
+
 export const GA_ID = "G-J16S6VJVWY";
 
 export const CONTACT = {

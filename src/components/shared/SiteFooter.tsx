@@ -1,6 +1,6 @@
 "use client";
 
-import { COMPANY, CONTACT } from "@/lib/site";
+import { COMPANY, CONTACT, CORPORATE_OFFICE } from "@/lib/site";
 
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent, KeyboardEvent, MouseEvent } from "react";
@@ -285,7 +285,7 @@ export default function SiteFooter({ page }: { page: PageName }) {
           <p>© 2026 {COMPANY.legalName}</p>
           <p className="ft-where">Edtech + Agency · India</p>
           <p className="ft-reg">
-            CIN {COMPANY.cin} · Registered office: {COMPANY.street}, {COMPANY.city} {COMPANY.postalCode} · {CONTACT.email} · {CONTACT.phone}
+            CIN {COMPANY.cin} · Corporate office: {CORPORATE_OFFICE.street}, {CORPORATE_OFFICE.city} {CORPORATE_OFFICE.postalCode} · Registered office: {COMPANY.street}, {COMPANY.city} {COMPANY.postalCode} · {CONTACT.email} · {CONTACT.phone}
           </p>
         </div>
       </div>
