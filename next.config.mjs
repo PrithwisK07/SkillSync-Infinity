@@ -14,6 +14,25 @@ const nextConfig = {
   poweredByHeader: false,
   // Put the (small) page CSS into the HTML so first paint does not wait for a stylesheet request.
   experimental: { inlineCss: true },
+  // Addresses from the previous static site that search engines and old links still use.
+  async redirects() {
+    const to = (destination) => (source) => ({ source, destination, permanent: true });
+    return [
+      ...[
+        "/course/:path*",
+        "/sprint/:path*",
+        "/skill-sprints",
+        "/skill-sprints-:category",
+        "/pay-after-placement",
+        "/pay-after-placement-vs-emi",
+        "/webinars",
+      ].map(to("/courses")),
+      to("/about")("/certificates"),
+      // Articles now open inside /blog by hash; an unknown slug shows the library.
+      { source: "/blog/:slug", destination: "/blog#:slug", permanent: true },
+      { source: "/blog-:slug", destination: "/blog#:slug", permanent: true },
+    ];
+  },
   async headers() {
     return [
       { source: "/:page(|about|blog|courses|contact)", headers: [{ key: "Cache-Control", value: HTML }] },
