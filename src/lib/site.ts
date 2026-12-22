@@ -22,6 +22,9 @@ export const CORPORATE_OFFICE = {
 } as const;
 
 export const GA_ID = "G-J16S6VJVWY";
+/* Ad tags load only when an ID is filled in. */
+export const META_PIXEL_ID: string = "1614817430677272";
+export const ADS_ID: string = ""; // Google Ads, "AW-..."
 
 export const CONTACT = {
   email: "enquiry@skillsyncinfinity.com",        // enquiries, admissions, general contact

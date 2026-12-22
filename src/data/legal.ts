@@ -1,6 +1,6 @@
 /* The text of the Privacy Policy and the Terms of Use.
    Written from what the site actually does today (the enquiry form, the careers form with a resume upload,
-   the newsletter box that is not switched on yet, and no tracking cookies of our own). If the site starts
+   the newsletter box that is not switched on yet, and Google Analytics, and the ad tags in components/shared/Analytics). If the site starts
    doing something new, such as analytics, a payment page or a chat tool, update the matching section here. */
 
 export type LegalBlock = string | { list: string[] };
@@ -30,7 +30,7 @@ export const PRIVACY: LegalDoc = {
   eyebrow: "Privacy Policy",
   intro:
     "This page explains what we collect when you use skillsyncinfinity.com, why we collect it, who sees it, and how you can ask us to change or delete it. We have tried to write it in plain words.",
-  updated: "17 December 2026",
+  updated: "23 December 2026",
   sections: [
     {
       id: "who",
@@ -45,7 +45,7 @@ export const PRIVACY: LegalDoc = {
       id: "collect",
       title: "What we collect",
       body: [
-        "We only collect what you choose to send us, plus a small amount of technical information that every website receives.",
+        "Most of what we hold is what you choose to send us, plus a small amount of technical information that every website receives.",
         {
           list: [
             "Enquiry form: your name, phone number, email address and message, the kind of enquiry (course, marketing for your business, or something else), and the extra details you add, such as the programme you are interested in, whether you are a student or a professional, a good time to call, your company name and website, the services you want, or a budget range.",
@@ -55,6 +55,7 @@ export const PRIVACY: LegalDoc = {
             "Technical information: like any website, our hosting provider receives your IP address, browser type and the pages you request, and keeps basic server logs for security and to keep the site running.",
           ],
         },
+        "Details we receive from others: some people’s details reach us without their using this website. Education and training organisations, and other sources that have permission to share them, may give us your name, phone number, email address, city, the courses you showed interest in, your education or work background, and notes of earlier calls. If you want to know where we got your details, ask us and we will tell you.",
         "We do not ask for payment details, bank or card numbers, or government ID numbers on this website. Please do not put them in a form or an email to us.",
       ],
     },
@@ -62,20 +63,31 @@ export const PRIVACY: LegalDoc = {
       id: "cookies",
       title: "Cookies and tracking",
       body: [
-        "We use Google Analytics to see which pages are visited and when an enquiry or application is sent. It sets cookies in your browser and sends Google technical details such as the pages viewed, your device and browser type and your approximate location. We do not send it your name, email address, phone number or message, and we do not run ad pixels. You can block these cookies in your browser settings or with Google's opt-out add-on.",
-        "If we add advertising tools in future, we will say so on this page first and ask for your consent where the law requires it.",
+        "We use Google Analytics to see which pages are visited and when an enquiry or application is sent.",
+        "We also use the Meta Pixel from Meta (Facebook and Instagram), and may add the Google Ads tag from Google. These tools set or read cookies in your browser and tell Google and Meta which pages you visited and whether you sent an enquiry, along with technical details such as your device, browser, IP address and approximate location. We use this to measure our ads and to show our ads again to people who have visited the site.",
+        "You can block cookies in your browser, use Google’s opt-out add-on, or change your ad settings at Google’s My Ad Center and in Meta’s Accounts Centre.",
+      ],
+    },
+    {
+      id: "advertising",
+      title: "Advertising with your contact details",
+      body: [
+        "We may upload your email address, phone number, name and country to Google and Meta so that our ads reach you, so that they do not reach people who should not see them, or so that the platforms can find other people with similar interests. These details are converted into scrambled codes (hashed) before they are matched with accounts.",
+        `You can ask us to stop at any time by emailing ${EMAIL}. We will remove you from our lists and add you to our exclusion list. We do not use the details of anyone we know to be under 18 for advertising.`,
       ],
     },
     {
       id: "why",
       title: "Why we use your data",
       body: [
-        "We use your data only for the reason you gave it to us, with your consent. When you tick the box that says you agree to this policy and send a form, that is your consent.",
+        "When you send us a form and tick the box that says you agree to this policy, that is your consent. Where we received your details from someone else, we use them only as far as the permission given to them and to us allows.",
         {
           list: [
             "To reply to your enquiry, call or message you about the programme or service you asked about, and book a counselling call.",
             "To consider your job or internship application, and to contact you about it.",
             "To send you updates about our programmes, only if you asked for them. You can stop them at any time.",
+            "To tell you about our programmes by call, message or email where you have agreed to hear about them.",
+            "To show and measure our advertising.",
             "To keep the website secure, prevent spam and abuse, and fix problems.",
             "To understand, in general terms, which pages and campaigns bring people to us.",
           ],
@@ -94,6 +106,7 @@ export const PRIVACY: LegalDoc = {
             "Our hosting and email provider, which stores the website, delivers the emails that carry your form to our inbox, and keeps server logs.",
             "A spreadsheet or similar tool that we may use to keep a list of enquiries and applications (without the resume file), so that nothing gets lost.",
             "WhatsApp and phone, if you message or call us there. Those services have their own privacy terms.",
+            "Google and Meta, for analytics and advertising, as described above. They also handle this data under their own terms and may process it outside India.",
           ],
         },
         "We may also share data if the law or a court requires it, or to protect our rights, our users or the public from fraud or harm. If our business is ever merged with or taken over by another, your data may move with it, and we will tell you if that changes how it is handled.",
@@ -126,6 +139,7 @@ export const PRIVACY: LegalDoc = {
             "ask us to correct data that is wrong or out of date;",
             "ask us to delete your data;",
             "withdraw your consent at any time (this does not undo what we did before you withdrew it);",
+            "ask us to stop calling, messaging or emailing you, or using your details for advertising;",
             "nominate another person to exercise these rights for you if you die or cannot act yourself;",
             "complain if you think we have handled your data badly.",
           ],
