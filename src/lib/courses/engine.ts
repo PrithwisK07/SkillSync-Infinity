@@ -2,7 +2,7 @@
 /* Courses page behaviour, ported 1:1 from the original courses.html script:
    hash router (library, course detail), flagship folders, weekend sprints, filters and search,
    pagination, enquiry links, layer hand-shake with the home page. */
-import { COURSES, COURSE_LINKS, COURSES_SOON } from "@/data/courses";
+import { COURSES, COURSE_LINKS, COURSES_SOON, batchNote } from "@/data/courses";
 import { TOOL_ICONS } from "@/data/tool-icons";
 import { trackGlobalListeners } from "@/lib/dispose";
 import { openBrochure } from "./brochure";
@@ -344,7 +344,7 @@ export function initCourses(): () => void {
     const [hn, hl] = hoursBits(c.hours), nm = c.mods.length;
     const modWord = 'modules';
     const group = c.mods.some(m => m[2]);
-    const facts = [fi('screen', c.fmt), c.level && fi('cap', c.level), fi('award', c.cert), c.note && fi('cal', c.note), ...(c.facts || []).map(t => fi('check', t))].filter(Boolean).join('');
+    const facts = [fi('screen', c.fmt), c.level && fi('cap', c.level), fi('award', c.cert), batchNote(c) && fi('cal', batchNote(c)), ...(c.facts || []).map(t => fi('check', t))].filter(Boolean).join('');
     const save = c.feeWas ? `<s>${esc(c.feeWas)}</s><em>${esc(c.save || '')}</em>` : '';
     const buy = `<aside class="buy">
       <div class="buycard"><span class="lab">Course fee</span>

@@ -15,6 +15,26 @@ export interface CourseSoon {
   note: string;
 }
 
+/* A course's `batch` gives its next start date and the seats left on the day in `asOf`. Edit all three together.
+   Once the start date has passed, the line drops off by itself (the course's `note`, if any, shows instead). */
+export interface Batch {
+  start: string;
+  seatsLeft: number;
+  asOf: string;
+}
+
+const longDate = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+export const upcomingBatch = (c: Course): Batch | null =>
+  c.batch && Date.now() < Date.parse(`${c.batch.start}T00:00:00+05:30`) ? c.batch : null;
+
+export const batchNote = (c: Course): string | undefined => {
+  const b = upcomingBatch(c);
+  if (!b) return c.note;
+  return `Next batch starts ${longDate(b.start)}. ${b.seatsLeft} seats left as of ${longDate(b.asOf)}.`;
+};
+
 export const COURSE_LINKS: CourseLinks = {
   whatsapp: "919867394303",
   call: "/contact#enquire",
@@ -107,6 +127,7 @@ export const COURSES: Course[] = [
     cert: "SkillSync certificate with a unique ID",
     feeNum: null,
     note: "Next batch to be announced.",
+    batch: { start: "2027-01-15", seatsLeft: 7, asOf: "2026-12-23" },
   },
   {
     slug: "ai-digital-marketer",
@@ -218,13 +239,14 @@ export const COURSES: Course[] = [
     ],
     fee: "₹19,999",
     feeShort: "₹19,999",
-    feeNote: "EMI available. Fees are non-refundable.",
+    feeNote: "Or about ₹6,667 a month for 3 months, paid to SkillSync Infinity with no interest or processing fee. Fees are non-refundable.",
     hours: "8 weeks",
     fmt: "Live online, batches of up to 15, recordings shared",
     level: "Beginner",
     badge: "Best place to start",
     cert: "SkillSync certificate with a unique ID",
     feeNum: 19999,
+    batch: { start: "2027-01-15", seatsLeft: 5, asOf: "2026-12-23" },
   },
   {
     slug: "entrepreneurship-ai",
@@ -297,7 +319,7 @@ export const COURSES: Course[] = [
     ],
     fee: "₹62,000",
     feeShort: "₹62,000",
-    feeNote: "Regular fee ₹90,000 (31% off). Limited seats per cohort.",
+    feeNote: "Regular fee ₹90,000 (31% off). Or about ₹10,334 a month for 6 months, paid to SkillSync Infinity with no interest or processing fee. Limited seats per cohort.",
     hours: "15 weeks",
     fmt: "Live online, private mentor sessions plus live group sessions",
     level: "Intermediate",
@@ -306,6 +328,7 @@ export const COURSES: Course[] = [
     feeNum: 62000,
     feeWas: "₹90,000",
     save: "Save 31%",
+    batch: { start: "2027-01-15", seatsLeft: 2, asOf: "2026-12-23" },
   },
   {
     slug: "data-science",

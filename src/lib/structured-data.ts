@@ -1,4 +1,4 @@
-import { COURSES } from "@/data/courses";
+import { COURSES, upcomingBatch } from "@/data/courses";
 import { POSTS, PHOTOS } from "@/data/journal";
 import { COMPANY, CORPORATE_OFFICE, CONTACT, SITE_NAME, SITE_URL, SOCIAL, absoluteUrl, isoDate } from "@/lib/site";
 
@@ -142,6 +142,9 @@ export const courseList = {
         description: c.tag,
         url: absoluteUrl(`/courses#${c.slug}`),
         provider: { "@type": "Organization", name: SITE_NAME, sameAs: SITE_URL, "@id": ORG_ID },
+        hasCourseInstance: upcomingBatch(c)
+          ? { "@type": "CourseInstance", courseMode: "Online", startDate: upcomingBatch(c)!.start }
+          : undefined,
       },
     })),
   },

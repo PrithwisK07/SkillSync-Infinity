@@ -303,62 +303,7 @@ export default function Services() {
                   </button>
                   <div className="cubewrap" id="cubewrap">
                     <div className="cube" id="cube">
-                      <article className="quote on" style={{ "--i": "0" } as CSSProperties}>
-                        <h4>“A learner’s headline goes here.”</h4>
-                        <div className="who">
-                          <div>
-                            <div className="av">Photo</div>
-                            <div className="name">Learner name</div>
-                            <span className="tag">Sample · Course · City</span>
-                          </div>
-                          <p>
-                            Placeholder: replace with a real testimonial, in their own words and shared with their
-                            permission. Say what they came for, what they did with SkillSync Infinity and what changed.
-                          </p>
-                        </div>
-                      </article>
-                      <article className="quote" style={{ "--i": "1" } as CSSProperties}>
-                        <h4>“A client’s headline goes here.”</h4>
-                        <div className="who">
-                          <div>
-                            <div className="av">Photo</div>
-                            <div className="name">Client name</div>
-                            <span className="tag">Sample · Business · City</span>
-                          </div>
-                          <p>
-                            Placeholder: replace with a real testimonial, in their own words and shared with their
-                            permission. Say what they came for, what they did with SkillSync Infinity and what changed.
-                          </p>
-                        </div>
-                      </article>
-                      <article className="quote" style={{ "--i": "2" } as CSSProperties}>
-                        <h4>“A mentor’s headline goes here.”</h4>
-                        <div className="who">
-                          <div>
-                            <div className="av">Photo</div>
-                            <div className="name">Mentor name</div>
-                            <span className="tag">Sample · Role · City</span>
-                          </div>
-                          <p>
-                            Placeholder: replace with a real testimonial, in their own words and shared with their
-                            permission. Say what they came for, what they did with SkillSync Infinity and what changed.
-                          </p>
-                        </div>
-                      </article>
-                      <article className="quote" style={{ "--i": "3" } as CSSProperties}>
-                        <h4>“Another learner’s story goes here.”</h4>
-                        <div className="who">
-                          <div>
-                            <div className="av">Photo</div>
-                            <div className="name">Learner name</div>
-                            <span className="tag">Sample · Course · City</span>
-                          </div>
-                          <p>
-                            Placeholder: replace with a real testimonial, in their own words and shared with their
-                            permission. Say what they came for, what they did with SkillSync Infinity and what changed.
-                          </p>
-                        </div>
-                      </article>
+                      {/* Add only real testimonials here, with the person's permission. */}
                     </div>
                   </div>
                   <button className="arrow down" id="next" type="button" aria-label="Next testimonial">
