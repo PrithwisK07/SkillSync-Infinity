@@ -23,7 +23,7 @@ export default function BlogLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-IN">
       <head>
         <noscript>
-          <style>{"html:not(.ready) #footer{visibility:visible!important}"}</style>
+          <style>{"html:not(.ready) #footer{visibility:visible!important}img.art{opacity:1!important}"}</style>
         </noscript>
       </head>
       <body>{children}

@@ -12,9 +12,11 @@ interface PageSeo {
   /** Use the title exactly as given (home page) instead of "<title> | SkillSync Infinity". */
   absoluteTitle?: boolean;
   keywords?: string[];
+  /** Articles: Open Graph type "article" with its dates ("2026-12-04"). */
+  article?: { published: string; modified?: string; section: string };
 }
 
-export function buildMetadata({ title, description, path, image, imageAlt, absoluteTitle, keywords }: PageSeo): Metadata {
+export function buildMetadata({ title, description, path, image, imageAlt, absoluteTitle, keywords, article }: PageSeo): Metadata {
   const url = absoluteUrl(path);
   const fullTitle = absoluteTitle ? title : `${title} | ${SITE_NAME}`;
   const img = { url: absoluteUrl(`/og/${image}`), width: 1200, height: 630, alt: imageAlt };
@@ -34,7 +36,9 @@ export function buildMetadata({ title, description, path, image, imageAlt, absol
       googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     },
     openGraph: {
-      type: "website",
+      ...(article
+        ? { type: "article" as const, publishedTime: article.published, modifiedTime: article.modified, section: article.section }
+        : { type: "website" as const }),
       locale: "en_IN",
       siteName: SITE_NAME,
       url,

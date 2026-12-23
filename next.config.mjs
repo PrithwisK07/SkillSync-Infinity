@@ -19,23 +19,36 @@ const nextConfig = {
     const to = (destination) => (source) => ({ source, destination, permanent: true });
     return [
       ...[
-        "/course/:path*",
         "/sprint/:path*",
-        "/skill-sprints",
         "/skill-sprints-:category",
-        "/pay-after-placement",
+        // courses that are no longer offered
+        "/course/data-science-analytics",
+        "/course/cloud-cybersecurity",
         "/pay-after-placement-vs-emi",
         "/webinars",
       ].map(to("/courses")),
       to("/about")("/certificates"),
-      // Articles now open inside /blog by hash; an unknown slug shows the library.
-      { source: "/blog/:slug", destination: "/blog#:slug", permanent: true },
+      // The home page's course discs and old links use these two names.
+      to("/course/data-science")("/course/data-science-3-months"),
+      to("/course/embedded-systems")("/course/embedded-systems-3-months"),
+      // Articles of the old blog that were not carried over.
+      ...[
+        "aeo-geo-specialist-career",
+        "ai-marketing-team-for-solo-founders",
+        "chatgpt-vs-gemini-vs-perplexity-for-marketers",
+        "dpdp-act-for-marketers",
+        "first-party-data-playbook",
+        "job-ready-skills-for-marketing-freshers",
+        "quick-commerce-marketing-for-small-brands",
+      ].map((slug) => to("/blog")(`/blog/${slug}`)),
+      // Oldest article addresses: an unknown slug shows the library.
       { source: "/blog-:slug", destination: "/blog#:slug", permanent: true },
     ];
   },
   async headers() {
     return [
-      { source: "/:page(|about|blog|courses|contact)", headers: [{ key: "Cache-Control", value: HTML }] },
+      { source: "/:page(|about|blog|courses|contact|skill-sprints|pay-after-placement|llms.txt)", headers: [{ key: "Cache-Control", value: HTML }] },
+      { source: "/:section(course|blog)/:slug", headers: [{ key: "Cache-Control", value: HTML }] },
       // Next fingerprints everything under /_next/static itself. These are our own files from /public:
       { source: "/fonts/:file*", headers: [{ key: "Cache-Control", value: YEAR }] },
       {

@@ -14,12 +14,15 @@ export default function CoursesNoscript() {
           <ul>
             {COURSES.filter((c) => c.cat === cat).map((c) => (
               <li key={c.slug}>
-                <a href={`/courses#${c.slug}`}>{c.title}</a>: {c.tag}
+                <a href={`/course/${c.slug}`}>{c.title}</a>: {c.tag}
               </li>
             ))}
           </ul>
         </section>
       ))}
+      <p>
+        <a href="/skill-sprints">Weekend Skill Sprints</a>, <a href="/pay-after-placement">Pay after placement</a>
+      </p>
       <p>
         <a href="/">Back to the SkillSync Infinity home page</a>
       </p>

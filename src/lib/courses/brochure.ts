@@ -128,7 +128,7 @@ export function openBrochure(o: Opts) {
       go.classList.remove("busy");
       go.querySelector("span")!.textContent = "Send me the brochure";
       if ((e as Error).message === "fix") return;
-      const text = encodeURIComponent(`Hi SkillSync, please send me the brochure for the ${o.title}`);
+      const text = encodeURIComponent(`Hi SkillSync Infinity, please send me the brochure for the ${o.title}`);
       errBox.innerHTML = `We could not send that just now. Try again, or <a href="https://wa.me/${esc(o.whatsapp)}?text=${text}" target="_blank" rel="noopener">ask for the brochure on WhatsApp</a>.`;
       errBox.hidden = false;
     }

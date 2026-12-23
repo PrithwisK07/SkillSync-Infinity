@@ -1,5 +1,6 @@
-import { COURSES, upcomingBatch } from "@/data/courses";
-import { POSTS, PHOTOS } from "@/data/journal";
+import { COURSES, upcomingBatch, type Course } from "@/data/courses";
+import { UPDATED } from "@/data/article-seo";
+import { POSTS, PHOTOS, type Post } from "@/data/journal";
 import { COMPANY, CORPORATE_OFFICE, CONTACT, SITE_NAME, SITE_URL, SOCIAL, absoluteUrl, isoDate } from "@/lib/site";
 
 const ORG_ID = `${SITE_URL}/#organization`;
@@ -122,6 +123,8 @@ export const careersPage = {
   inLanguage: "en-IN",
 };
 
+const courseId = (c: Course) => `${absoluteUrl(`/course/${c.slug}`)}#course`;
+
 export const courseList = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
@@ -135,12 +138,13 @@ export const courseList = {
     itemListElement: COURSES.map((c, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      url: absoluteUrl(`/courses#${c.slug}`),
+      url: absoluteUrl(`/course/${c.slug}`),
       item: {
         "@type": "Course",
         name: c.title,
         description: c.tag,
-        url: absoluteUrl(`/courses#${c.slug}`),
+        "@id": courseId(c),
+        url: absoluteUrl(`/course/${c.slug}`),
         provider: { "@type": "Organization", name: SITE_NAME, sameAs: SITE_URL, "@id": ORG_ID },
         hasCourseInstance: upcomingBatch(c)
           ? { "@type": "CourseInstance", courseMode: "Online", startDate: upcomingBatch(c)!.start }
@@ -158,20 +162,110 @@ export const journal = {
   description: "Guides on careers, AI tools, performance marketing and entrepreneurship from SkillSync Infinity.",
   inLanguage: "en-IN",
   publisher: organizationRef,
-  blogPost: POSTS.map((p) => {
-    const photo = PHOTOS[p.slug];
+  blogPost: POSTS.map(blogPosting),
+};
+
+/** One article, as listed on /blog and on its own page. */
+export function blogPosting(p: Post) {
+  const photo = PHOTOS[p.slug];
+  const url = absoluteUrl(`/blog/${p.slug}`);
     return {
       "@type": "BlogPosting",
       headline: p.title,
       description: p.sum,
-      url: absoluteUrl(`/blog#${p.slug}`),
-      mainEntityOfPage: absoluteUrl(`/blog#${p.slug}`),
+      "@id": `${url}#article`,
+      url,
+      mainEntityOfPage: url,
       datePublished: isoDate(p.date) || undefined,
+      dateModified: UPDATED[p.slug] ? isoDate(UPDATED[p.slug]) : undefined,
       articleSection: p.cat,
       image: photo ? absoluteUrl(`/blog-images/${photo[0]}`) : undefined,
       inLanguage: "en-IN",
       author: organizationRef,
       publisher: organizationRef,
     };
-  }),
+}
+
+/** Questions and answers that are visible on the page. */
+export function faqPage(faq: [question: string, answer: string][]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+  };
+}
+
+/** A course's fee: exact, a starting price ("From ₹2,999"), or nothing while the page says "On enquiry". */
+function courseOffer(c: Course) {
+  if (!c.feeNum) return undefined;
+  const base = { "@type": "Offer", category: "Paid", priceCurrency: "INR", url: absoluteUrl(`/course/${c.slug}`) };
+  return /^From /.test(c.fee)
+    ? { ...base, priceSpecification: { "@type": "PriceSpecification", minPrice: c.feeNum, priceCurrency: "INR" } }
+    : { ...base, price: c.feeNum };
+}
+
+/** One course, saying only what its page shows. */
+export function coursePage(c: Course) {
+  const span = /^(\d+) (week|month)s$/.exec(c.hours); // "8 weeks"; the sprints give live hours instead
+  return {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "@id": courseId(c),
+    name: c.title,
+    description: c.tag,
+    url: absoluteUrl(`/course/${c.slug}`),
+    image: absoluteUrl("/og/courses.jpg"),
+    inLanguage: "en-IN",
+    provider: { "@type": "Organization", name: SITE_NAME, sameAs: SITE_URL, "@id": ORG_ID },
+    teaches: c.out,
+    educationalLevel: c.level,
+    coursePrerequisites: c.prereq,
+    educationalCredentialAwarded: c.cert,
+    syllabusSections: (c.mods as [string, string[]][]).map(([name, topics]) => ({
+      "@type": "Syllabus",
+      name,
+      description: topics.length ? topics.join(", ") : undefined,
+    })),
+    offers: courseOffer(c),
+    hasCourseInstance: {
+      "@type": "CourseInstance",
+      courseMode: "Online",
+      startDate: upcomingBatch(c)?.start,
+      ...(span
+        ? { courseSchedule: { "@type": "Schedule", repeatFrequency: span[2] === "week" ? "Weekly" : "Monthly", repeatCount: +span[1] } }
+        : { courseWorkload: c.hours }),
+    },
+  };
+}
+
+/** /skill-sprints: the weekend courses as a list of links to their own pages. */
+export function sprintList(sprints: Course[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    url: absoluteUrl("/skill-sprints"),
+    name: `Weekend Skill Sprints by ${SITE_NAME}`,
+    isPartOf: { "@id": SITE_ID },
+    inLanguage: "en-IN",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: sprints.length,
+      itemListElement: sprints.map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.title,
+        url: absoluteUrl(`/course/${c.slug}`),
+      })),
+    },
+  };
+}
+
+export const papPage = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  url: absoluteUrl("/pay-after-placement"),
+  name: `Pay after placement at ${SITE_NAME}`,
+  isPartOf: { "@id": SITE_ID },
+  about: { "@id": `${absoluteUrl("/course/digital-marketing-ai")}#course` },
+  inLanguage: "en-IN",
 };

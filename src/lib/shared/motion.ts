@@ -3,14 +3,16 @@
    Shared by the Journal and Courses pages; ported 1:1 from the original inline script. */
 import { trackGlobalListeners } from "@/lib/dispose";
 
-export function initMotion(): () => void {
+/** A page drawn on the server says what it is and asks for the words band straight away; its headline is already on
+ *  screen, so it is left alone. The engines' own pages leave both out. */
+export function initMotion(page?: { courses: boolean }): () => void {
   return trackGlobalListeners(() => {
 
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const view = document.querySelector('#view'), root = document.documentElement;
   if (!view) return;
   root.classList.add('motion');
-  const isCourses = /courses/i.test(document.title);
+  const isCourses = page ? page.courses : /courses/i.test(document.title);
   const ROWS = isCourses
     ? [['Learn live', '<i>build real</i>', 'Get certified', '<i>grow fast</i>'], ['Weekend sprints', '<i>flagship programmes</i>', 'Live online', '<i>real projects</i>']]
     : [['Ideas worth', '<i>putting to work</i>', 'Careers', '<i>AI tools</i>'], ['Performance marketing', '<i>entrepreneurship</i>', 'Read it', '<i>use it</i>']];
@@ -42,7 +44,8 @@ export function initMotion(): () => void {
   };
   const bandIO = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('off', !e.isIntersecting)), { rootMargin: '120px' });
 
-  let busy = false;
+  if (page) view.append(band());
+  let busy = !!page;
   new MutationObserver(() => {
     if (busy) return; busy = true;
     requestAnimationFrame(() => {

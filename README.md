@@ -75,8 +75,14 @@ Home, About, Journal and Courses, ported 1:1 from the original static site, with
 | `/about`   | About: who we are, values, gallery, insights, learning stack, team                          | Static HTML, animated by a client engine  |
 | `/blog`    | Journal: library, search, filters, pagination, article reading view                         | Static shell, views drawn in the browser  |
 | `/courses` | Courses: flagship folders, weekend sprints, library, course detail                          | Static shell, views drawn in the browser  |
+| `/course/<slug>` | One page per course (39), complete in the HTML                                         | Static HTML, rebuilt hourly               |
+| `/skill-sprints` | The weekend sprints, by topic                                                          | Static HTML                               |
+| `/pay-after-placement` | Pay after placement on the Residency: conditions and questions to ask            | Static HTML, rebuilt hourly               |
+| `/blog/<slug>` | One page per article (34), complete in the HTML                                          | Static HTML                               |
 
-Generated routes: `/sitemap.xml`, `/robots.txt`, `/manifest.webmanifest`.
+Generated routes: `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/manifest.webmanifest`.
+
+Cards on `/courses` and `/blog` link to these pages. The `#slug` addresses still work, and inside the home page's overlay layers the cards keep opening in place. The browser and the server draw a course or an article from the same templates (`src/lib/courses/template.ts`, `src/lib/blog/template.ts`).
 
 Home nav jump targets: `top`, `courses`, `services`, `sprints`, `agency`, `community`, `why`, `team`.
 
@@ -191,10 +197,10 @@ Details worth knowing:
 | Structured data    | JSON-LD rendered on the server: `EducationalOrganization` and `WebSite` (Home), `AboutPage`, a `CollectionPage` of 39 `Course` items, a `Blog` of 34 `BlogPosting` items, and `BreadcrumbList`. |
 | Crawl files        | `robots.txt`, `sitemap.xml` and a web app manifest, generated from `src/app/*.ts`.                                         |
 | Icons              | `favicon.ico`, `icon.svg`, 192 and 512 px PNGs, Apple touch icon.                                                         |
-| No-JS fallback     | Blog and Courses ship a plain-HTML `<noscript>` catalogue of every article and course.                                    |
+| No-JS fallback     | Every course and article has its own page that needs no JavaScript; `/blog` and `/courses` also ship a `<noscript>` list of links to them. |
 | Language           | `lang="en-IN"` on every page.                                                                                             |
 
-> **Heads-up.** Articles and courses open through `#slug` links, as in the original. Search engines ignore everything after `#`, so individual articles and courses are not separately indexable yet. Real `/blog/[slug]` and `/courses/[slug]` routes are the next SEO step (see [next steps](#known-limitations-and-next-steps)).
+> **When you edit content.** After changing a course, move `COURSES_CHANGED` in `src/app/sitemap.ts`. After changing an article, set its date in `UPDATED` (`src/data/article-seo.ts`). A new article needs an entry in `journal.ts`, `articles.ts` and `article-seo.ts`; the build stops if one is missing.
 
 <br />
 
@@ -281,7 +287,6 @@ git switch develop && git merge --no-ff feat/my-change
 
 ## Known limitations and next steps
 
-- **Indexable detail pages.** Add real `/blog/[slug]` and `/courses/[slug]` routes so every article and course has its own URL, title and structured data.
 - **Declarative animations.** Moving the ported engines to React would make them easier to maintain, but every timeline would need re-tuning to stay identical.
 - **Mobile LCP.** Blog and Courses draw their first content with JavaScript. Rendering the first page of results on the server is the most direct way to bring the simulated-mobile LCP down.
 - **Accessibility.** Home scores 92 in Lighthouse; the remaining findings are small tap-target sizes and some low-contrast text, left alone to keep the design identical.

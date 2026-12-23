@@ -13,7 +13,7 @@ export default function BlogNoscript() {
           <ul>
             {POSTS.filter((p) => p.cat === cat).map((p) => (
               <li key={p.slug}>
-                <a href={`/blog#${p.slug}`}>{p.title}</a> ({p.date}, {p.min} min read): {p.sum}
+                <a href={`/blog/${p.slug}`}>{p.title}</a> ({p.date}, {p.min} min read): {p.sum}
               </li>
             ))}
           </ul>

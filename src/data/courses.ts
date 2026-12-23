@@ -124,7 +124,7 @@ export const COURSES: Course[] = [
     fmt: "Live online, ~12 hrs a week",
     level: "Beginner+",
     badge: "Flagship",
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     feeNum: null,
     note: "Next batch to be announced.",
     batch: { start: "2027-01-15", seatsLeft: 7, asOf: "2026-12-23" },
@@ -244,7 +244,7 @@ export const COURSES: Course[] = [
     fmt: "Live online, batches of up to 15, recordings shared",
     level: "Beginner",
     badge: "Best place to start",
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     feeNum: 19999,
     batch: { start: "2027-01-15", seatsLeft: 5, asOf: "2026-12-23" },
   },
@@ -373,7 +373,7 @@ export const COURSES: Course[] = [
       "Working professionals adding AI and data skills",
       "Career switchers trying data before a longer programme",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "₹8,999",
     feeShort: "₹8,999",
     feeNum: 8999,
@@ -386,7 +386,7 @@ export const COURSES: Course[] = [
       ["What does it cost?", "₹8,999 for the full 3-month course."],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       ["Is there a job guarantee?", "No. The course builds skills and hands-on practice. It is not a job guarantee."],
       ["Is it right for beginners?", "Yes. The course starts from the basics."],
@@ -460,7 +460,7 @@ export const COURSES: Course[] = [
       "Mechanical students moving into EV and robotics",
       "Working professionals upskilling",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "₹4,999",
     feeShort: "₹4,999",
     feeNum: 4999,
@@ -473,7 +473,7 @@ export const COURSES: Course[] = [
       ["What does it cost?", "₹4,999 for the full 3-month course."],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       ["Is there a job guarantee?", "No. The course builds skills and hands-on practice. It is not a job guarantee."],
       ["Is it right for beginners?", "Yes. The course starts from the basics."],
@@ -510,7 +510,7 @@ export const COURSES: Course[] = [
       "Working professionals adding AI and data skills",
       "Career switchers trying data before a longer programme",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -527,7 +527,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -585,7 +585,7 @@ export const COURSES: Course[] = [
       "Working professionals adding AI and data skills",
       "Career switchers trying data before a longer programme",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -602,7 +602,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -645,7 +645,7 @@ export const COURSES: Course[] = [
       "Working professionals adding AI and data skills",
       "Career switchers trying data before a longer programme",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -662,7 +662,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -711,7 +711,7 @@ export const COURSES: Course[] = [
       "Working professionals adding AI and data skills",
       "Career switchers trying data before a longer programme",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -728,7 +728,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -777,7 +777,7 @@ export const COURSES: Course[] = [
       "Working professionals adding AI and data skills",
       "Career switchers trying data before a longer programme",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -794,7 +794,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -834,7 +834,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -851,7 +851,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -894,7 +894,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -911,7 +911,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -954,7 +954,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -971,7 +971,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1011,7 +1011,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1028,7 +1028,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1068,7 +1068,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1085,7 +1085,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1125,7 +1125,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1142,7 +1142,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1182,7 +1182,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1199,7 +1199,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1239,7 +1239,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1256,7 +1256,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1299,7 +1299,7 @@ export const COURSES: Course[] = [
       "Freshers building projects for placements",
       "Professionals moving into tech or upskilling for cloud",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1316,7 +1316,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1356,7 +1356,7 @@ export const COURSES: Course[] = [
       "Mechanical students moving into EV and robotics",
       "Professionals upskilling into emerging technologies",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1373,7 +1373,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1413,7 +1413,7 @@ export const COURSES: Course[] = [
       "Mechanical students moving into EV and robotics",
       "Working professionals upskilling",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1430,7 +1430,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1470,7 +1470,7 @@ export const COURSES: Course[] = [
       "Mechanical students moving into EV and robotics",
       "Working professionals upskilling",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1487,7 +1487,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1533,7 +1533,7 @@ export const COURSES: Course[] = [
       "Mechanical students moving into EV and robotics",
       "Working professionals upskilling",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1550,7 +1550,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1596,7 +1596,7 @@ export const COURSES: Course[] = [
       "Mechanical students moving into EV and robotics",
       "Working professionals upskilling",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1613,7 +1613,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1656,7 +1656,7 @@ export const COURSES: Course[] = [
       "Working professionals moving into management",
       "Founders running their own business",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1673,7 +1673,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1713,7 +1713,7 @@ export const COURSES: Course[] = [
       "Working professionals moving into management",
       "Founders running their own business",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1730,7 +1730,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1770,7 +1770,7 @@ export const COURSES: Course[] = [
       "Working professionals moving into management",
       "Founders running their own business",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1787,7 +1787,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1827,7 +1827,7 @@ export const COURSES: Course[] = [
       "Working professionals moving into management",
       "Founders running their own business",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1844,7 +1844,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1887,7 +1887,7 @@ export const COURSES: Course[] = [
       "Working professionals moving into management",
       "Founders running their own business",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1904,7 +1904,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -1944,7 +1944,7 @@ export const COURSES: Course[] = [
       "Working professionals moving into management",
       "Founders running their own business",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -1961,7 +1961,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2001,7 +2001,7 @@ export const COURSES: Course[] = [
       "Working professionals moving into management",
       "Founders running their own business",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2018,7 +2018,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2058,7 +2058,7 @@ export const COURSES: Course[] = [
       "Creators who want better content and visuals",
       "Freelancers offering design services",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2075,7 +2075,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2115,7 +2115,7 @@ export const COURSES: Course[] = [
       "Creators who want better content and visuals",
       "Freelancers offering design services",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2132,7 +2132,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2172,7 +2172,7 @@ export const COURSES: Course[] = [
       "Creators who want better content and visuals",
       "Freelancers offering design services",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2189,7 +2189,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2229,7 +2229,7 @@ export const COURSES: Course[] = [
       "Creators who want better content and visuals",
       "Freelancers offering design services",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2246,7 +2246,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2286,7 +2286,7 @@ export const COURSES: Course[] = [
       "IT professionals adding security skills",
       "Career switchers",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2303,7 +2303,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2348,7 +2348,7 @@ export const COURSES: Course[] = [
       "Psychology students wanting applied knowledge",
       "Healthcare staff moving into coding or research roles",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2365,7 +2365,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2410,7 +2410,7 @@ export const COURSES: Course[] = [
       "Psychology students wanting applied knowledge",
       "Healthcare staff moving into coding or research roles",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2427,7 +2427,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
@@ -2475,7 +2475,7 @@ export const COURSES: Course[] = [
       "Psychology students wanting applied knowledge",
       "Healthcare staff moving into coding or research roles",
     ],
-    cert: "SkillSync certificate with a unique ID",
+    cert: "SkillSync Infinity certificate with a unique ID",
     fee: "From ₹2,999",
     feeShort: "From ₹2,999",
     feeNum: 2999,
@@ -2492,7 +2492,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync certificate with a unique ID that can be verified on the SkillSync certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
       ],
       [
         "Is there a job guarantee?",
