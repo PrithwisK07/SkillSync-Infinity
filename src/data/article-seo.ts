@@ -141,6 +141,7 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
 /* Articles whose text changed after they were published, with the date of the last change. Shown on the page and
    used as the "last modified" date for search engines, so only move it when the text really changes. */
 export const UPDATED: Record<string, string> = {
+  "pay-after-placement-digital-marketing-courses-india": "24 Dec 2026",
   "performance-marketing-course-in-india": "24 Dec 2026",
   "weekend-online-courses-with-certificate-india": "24 Dec 2026",
   "one-on-one-mentorship-vs-batch-courses": "16 Nov 2026",

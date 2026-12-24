@@ -918,7 +918,7 @@ The [AI Performance Marketing Residency](/course/digital-marketing-ai) is a 16-w
 - **Six live projects,** then a 4-week residency running campaigns for a real business, ending with a capstone presentation and an employer demo day.
 - **Tools you use hands-on:** Meta Ads Manager, Google Ads, GA4, Google Tag Manager, Looker Studio, ManyChat, Zapier and AI tools including ChatGPT, Claude and Midjourney.
 - **Four one-on-one mentoring reviews,** class recordings and a certificate with a unique ID that employers can verify.
-- **Pay after placement:** part of the fee is paid only after you are placed in a full-time marketing job or paid marketing internship of at least ₹2.5 LPA. If you meet the program conditions (85% attendance, all 6 projects, 80% on each practical test and attending the interviews arranged) and are not placed within your placement period, you pay nothing further. It is a fee arrangement, not a job guarantee.
+- **Pay after placement:** part of the fee is paid only after you are placed in a full-time marketing job or paid marketing internship of at least ₹2.5 LPA. The program conditions are 85% attendance, all 6 projects, 80% on each practical test and attending the interviews arranged. The exact conditions are set out in the written enrolment terms you get before you pay. It is a fee arrangement, not a job guarantee.
 
 If you want a shorter start, the 8-week [AI Digital Marketer](/course/ai-digital-marketer) course covers SEO, Meta and Google Ads, social media and GA4 for ₹19,999, in batches of at most 15.
 
@@ -1252,7 +1252,7 @@ A pay after placement digital marketing course lets you pay some or all of the f
 
 ## What is a pay after placement course?
 
-A pay after placement (PAP) course links part of your fee to getting a job. You pay a smaller amount when you join, or nothing, and the rest becomes due only once you are placed in a role that meets the course's conditions, usually a minimum salary. If you are not placed within the agreed time and you met the course rules, the remaining fee is waived or partly refunded.
+A pay after placement (PAP) course links part of your fee to getting a job. You pay a smaller amount when you join, or nothing, and the rest becomes due only once you are placed in a role that meets the course's conditions, usually a minimum salary. At some institutes, if you are not placed within the agreed time and you met the course rules, the remaining fee is waived or partly refunded.
 
 True "pay nothing until you are placed" is rare in digital marketing. Most programs ask for a registration fee, a deposit or a first instalment.
 
@@ -1265,7 +1265,7 @@ Research of provider pages in November 2026 found five common models:
 | Small upfront plus fixed post-job fee | A fixed small amount now and a fixed amount after the job, often with a cheaper pay-in-full option | The Skillians |
 | Outcome-linked refund | A full fee applies, and part of it is refunded if you do not reach the salary floor | Kraftshala |
 | Refundable guarantee deposit | A normal course fee plus a separate deposit returned if you are not placed | Digital Nest |
-| Part of the fee after placement | The first part when you enrol, the rest only after placement; nothing further if you are not placed and met the conditions | SkillSync Infinity |
+| Part of the fee after placement | The first part when you enrol, the rest only after placement | SkillSync Infinity |
 
 ## What salary counts as being placed?
 
@@ -1285,14 +1285,14 @@ As published on each provider's own page, checked 8 November 2026. Terms change 
 
 This is where programs differ most. Depending on the model, the rest of your fee may be waived, part of what you paid may be refunded, or a deposit may be returned. Almost every program attaches conditions, such as minimum attendance, completed projects and attending the interviews it arranges. Miss one and the protection can lapse.
 
-At SkillSync Infinity, for example, if you meet the program conditions (at least 85% attendance, all 6 live projects submitted, 80% or more on each of the three practical tests and attending every interview arranged for you) and receive no qualifying offer within your placement period, you pay nothing further. The placement period is confirmed on the counselling call.
+At SkillSync Infinity, for example, the program conditions are at least 85% attendance, all 6 live projects submitted, 80% or more on each of the three practical tests and attending every interview arranged for you. The exact conditions are set out in the written enrolment terms you get before you pay.
 
 ## What if you find a job yourself, or lose it later?
 
 Read these two clauses carefully, because they decide whether you pay when the course did not help.
 
 - **A job you find yourself.** Some programs count any qualifying job during the placement period, even one you found on your own, and the post-job fee becomes due. Intellipaat's terms, for example, say the fee is owed if you find a job yourself after the first two weeks.
-- **Losing the job.** Some programs keep the full balance due if you lose or leave the job. Others pause or cancel it. SkillSync Infinity pauses remaining payments if you lose the job and cancels any balance if you have no job within 6 months; if you resign, payments continue.
+- **Losing the job.** Some programs keep the full balance due if you lose or leave the job. Others pause or cancel it. At SkillSync Infinity, the exact conditions are set out in the written enrolment terms you get before you pay.
 
 ## Is a pay after placement course a loan?
 
