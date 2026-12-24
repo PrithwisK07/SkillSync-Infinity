@@ -41,6 +41,7 @@ const nextConfig = {
         "job-ready-skills-for-marketing-freshers",
         "quick-commerce-marketing-for-small-brands",
       ].map((slug) => to("/blog")(`/blog/${slug}`)),
+      to("/blog/digital-marketing-courses-in-bangalore")("/blog/digital-marketing-courses-in-bengaluru"),
       // Oldest article addresses: an unknown slug shows the library.
       { source: "/blog-:slug", destination: "/blog#:slug", permanent: true },
     ];

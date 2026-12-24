@@ -43,7 +43,7 @@ Home, About, Journal and Courses, ported 1:1 from the original static site, with
 
 - **Pixel-matched port.** Same markup, CSS, easing and timings as the original multi-page site. It was compared against the original at 12 scroll positions on desktop, plus a mobile pass.
 - **Scroll-driven Home.** Loader, a floating 3D laptop hero, a toolkit arc, a community globe, sticky service rows, a CD-style course picker, a team stage with WebGL hover cards, and a giant footer wordmark.
-- **Journal.** 34 articles with search, topic and read-time filters, sorting, pagination and a reading view.
+- **Journal.** 35 articles with search, topic and read-time filters, sorting, pagination and a reading view.
 - **Course library.** 39 courses with flagship folders, weekend sprints, filters and a detail view with an enquiry panel.
 - **Overlay layers.** From Home, the menu opens Courses, Blog and About on top of the page, loaded from the real routes.
 - **Smooth scrolling** with Lenis and GSAP timelines, installed from npm instead of a CDN.
@@ -60,7 +60,7 @@ Home, About, Journal and Courses, ported 1:1 from the original static site, with
 <table>
   <tr>
     <td width="33%"><img src="docs/screenshots/home-discs.jpg" alt="Home: pick a disc to load a course" /><br /><sub><b>Home</b>: pick a disc, load it into the drive</sub></td>
-    <td width="33%"><img src="docs/screenshots/blog-library.jpg" alt="Journal library with search and filters" /><br /><sub><b>Journal</b>: 34 articles, search, filters, sorting</sub></td>
+    <td width="33%"><img src="docs/screenshots/blog-library.jpg" alt="Journal library with search and filters" /><br /><sub><b>Journal</b>: 35 articles, search, filters, sorting</sub></td>
     <td width="33%"><img src="docs/screenshots/courses-detail.jpg" alt="Course detail with enquiry panel" /><br /><sub><b>Courses</b>: 39 courses and a detail view with enquiry</sub></td>
   </tr>
 </table>
@@ -78,7 +78,7 @@ Home, About, Journal and Courses, ported 1:1 from the original static site, with
 | `/course/<slug>` | One page per course (39), complete in the HTML                                         | Static HTML, rebuilt hourly               |
 | `/skill-sprints` | The weekend sprints, by topic                                                          | Static HTML                               |
 | `/pay-after-placement` | Pay after placement on the Residency: conditions and questions to ask            | Static HTML, rebuilt hourly               |
-| `/blog/<slug>` | One page per article (34), complete in the HTML                                          | Static HTML                               |
+| `/blog/<slug>` | One page per article (35), complete in the HTML                                          | Static HTML                               |
 
 Generated routes: `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/manifest.webmanifest`.
 

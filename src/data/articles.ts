@@ -11,6 +11,77 @@
 
    If the text itself contains a backtick, write it as \` */
 export const ARTICLES: Record<string, string> = {
+  // Digital Marketing Courses in Bangalore (Bengaluru), 2026
+  "digital-marketing-courses-in-bangalore": `
+In Bengaluru you can learn digital marketing in a classroom in areas such as Rajajinagar, Indiranagar, Malleshwaram, JP Nagar and HSR Layout, or in a live online course from home. Published classroom fees run from ₹19,500 to ₹54,999, and several well-known institutes share fees only on request. This guide compares what each institute states on its own website, checked on 24 December 2026.
+
+## What are your options for a digital marketing course in Bengaluru?
+
+- **Classroom institutes:** fixed batches at a centre, with a trainer in the room. Good if you live or work near a branch.
+- **Live online courses:** trainer-led classes over video, with no commute. Many also share recordings.
+- **Self-paced videos and free certifications:** low cost, but no trainer feedback on your work.
+
+## Which institutes teach digital marketing in a Bengaluru classroom?
+
+| Institute | Bengaluru location | Course and duration | Published fee |
+| [OneCity Academy](https://onecity.co.in/courses) | Rajajinagar, near Mahakavi Kuvempu Road metro | Digital marketing, 3 months plus a listed 3-month internship | ₹19,500, introductory offer; GST not mentioned |
+| [Digital Market Academy](https://digitalmarketacademy.in/best-digital-marketing-classroom-courses-in-bangalore/) | OMBR Layout, Banaswadi | 250+ classroom hours, 3 to 6 months, batches of six | ₹30,000 + 18% GST = ₹35,400 |
+| [Digital Monk](https://www.digitalmonk.org/digital-marketing-courses) | Jnana Jyothi Nagar, near Bangalore University | Advanced course, about 2 to 4.5 months by batch; classroom or online | ₹44,999 including taxes; full stack course ₹54,999 |
+| [Upskill Rocket](https://upskillrocket.in/digital-marketing-training-in-rajajinagar) | Opposite Rajajinagar metro | 2, 3.5 or 6 months; classroom or online | Shared on request |
+| [Web Marketing Academy](https://www.webmarketingacademy.in/) | Indiranagar | 200+ hours of classroom training | Shared on request |
+| [Digital Academy 360](https://www.digitalacademy360.com/course-detail.php) | JP Nagar, Malleshwaram and Jayanagar | 3, 6 or 12 months; mode varies by course | Not shown |
+| [upGrad centres](https://www.upgrad.com/offline-centres/digital-marketing-course-in-bangalore-city/) | HSR Layout, Marathahalli and Jayanagar | 6 months; morning, evening or weekend batches | Shared by a counsellor |
+
+Offers change often. Confirm the current fee, whether GST is included, and the refund policy in writing before you pay.
+
+## Which live online courses can you join from Bengaluru?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; part is paid after placement, if you meet the conditions |
+| [Skillfloor](https://skillfloor.com/digital-marketing-courses-in-rajajinagar) | 1.5 months | Live online training; Rajajinagar address listed | ₹14,900 + GST |
+| [Digital Vidya](https://www.digitalvidya.com/digital-marketing-course-in-bangalore/) | 6 months | 210 core hours and 100 workshop hours; no Bengaluru centre | ₹45,000, limited-time price |
+| [Kraftshala Marketing Launchpad](https://www.kraftshala.com/marketing-launchpad/digital-marketing-course-in-bangalore/) | 6 months | 920+ hours; 60% of the training fee refunded if your job pays under ₹4.5 LPA | ₹1,86,000 |
+
+SkillSync Infinity is a Bengaluru company with its corporate office in Rajajinagar, but every class is live online. If you want to sit in a classroom, choose one of the institutes in the first table. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Bengaluru | Live online |
+| Travel | Regular trips to a branch | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Full-time learners near a branch | Working people, students and anyone far from a centre |
+
+## What should you check before you choose?
+
+1. **Is there a real branch near you?** Some pages about Bengaluru courses belong to online-only institutes.
+2. **What is the full fee?** Ask about GST, ad budgets, tools and exam costs.
+3. **How many hours are live,** and how many learners share a trainer?
+4. **Will you run real campaigns yourself,** or only watch a demonstration? Ask who pays for the ads.
+5. **What does placement support mean in writing?** It is usually help with interviews, not a job guarantee.
+6. **What is the refund policy?** AI Digital Marketer fees at SkillSync Infinity, for example, are non-refundable, so speak to a counsellor first.
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Bengaluru?
+Among the institutes checked here, published classroom fees run from ₹19,500 to ₹54,999. Live online courses run from ₹14,900 plus GST to ₹1,86,000. SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing institutes are in Rajajinagar?
+OneCity Academy and Upskill Rocket list classroom courses in Rajajinagar. Skillfloor lists an address there and teaches live online. SkillSync Infinity has its corporate office there and also teaches live online.
+
+? How long does a digital marketing course take?
+Most courses compared here take between 6 weeks and 6 months. Digital Academy 360 also lists a 12-month programme.
+
+? Can I learn digital marketing online from Bengaluru?
+Yes. A live online course gives you a trainer and fixed class times without the commute.
+
+? Does a course with placement guarantee a job?
+Usually not. Ask for the written terms, including which jobs and salaries count as a placement.
+`,
+
   // Moving from IT to Digital Marketing in 2026: A Practical Guide
   "career-switch-from-it-to-digital-marketing": `
 IT hiring in India has become more selective. Xpheno data showed active tech job openings down about 24% year on year at the start of 2026, with demand concentrated in specialist areas like AI, cloud and cybersecurity. Meanwhile, marketing is hiring for technology-led roles. If you work in IT support, testing, development or operations and you're thinking of switching, your skills transfer better than you might expect. Here's a practical guide.

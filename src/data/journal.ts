@@ -12,6 +12,14 @@ export type Photos = Record<string, [file: string, alt: string]>;
 export const CATS = ["Careers", "AI tools", "Performance marketing", "Entrepreneurship"];
 export const POSTS: Post[] = [
   {
+    title: "Digital Marketing Courses in Bangalore (Bengaluru), 2026",
+    slug: "digital-marketing-courses-in-bangalore",
+    date: "24 Dec 2026",
+    cat: "Careers",
+    min: 6,
+    sum: "Classroom and online options compared, with fees and what to check.",
+  },
+  {
     title: "Moving from IT to Digital Marketing in 2026: A Practical Guide",
     slug: "career-switch-from-it-to-digital-marketing",
     date: "4 Dec 2026",
@@ -310,6 +318,10 @@ export const PHOTOS: Photos = {
   "weekend-online-courses-with-certificate-india": [
     "photo-1588196749597-9ff075ee6b5b.webp",
     "A live online class on a laptop beside a coffee mug",
+  ],
+  "digital-marketing-courses-in-bangalore": [
+    "1521737604893-d14cc237f11d.webp",
+    "Five people working on laptops around a shared wooden table",
   ],
   "digital-marketing-courses-in-nagpur": [
     "photo-1513258496099-48168024aec0.webp",

@@ -32,6 +32,10 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
     title: "Digital Marketing Courses in Indore: Fees & Options (2026)",
     description: "Digital marketing courses in Indore compared: classroom institutes in Vijay Nagar, Press Complex and New Palasia, live online options, fees and what to check.",
   },
+  "digital-marketing-courses-in-bangalore": {
+    title: "Digital Marketing Courses in Bangalore (2026): Fees Compared",
+    description: "Compare digital marketing courses in Bangalore (Bengaluru): classroom and live online options, published fees, durations and what to check before you pay.",
+  },
   "digital-marketing-courses-in-chennai": {
     title: "Digital Marketing Courses in Chennai: Fees & Options (2026)",
     description: "Digital marketing courses in Chennai compared: classroom institutes in Purasaiwakkam, Anna Nagar and T Nagar, live online options, fees and what to check.",

@@ -3,9 +3,10 @@
    drawn in the browser by the /blog engine and on the server by /blog/<slug>. */
 import { CATS, PHOTOS, POSTS as POST_DATA } from "@/data/journal";
 
-/** Every post with an id and its position within its category (both choose the drawn art and the page layout). */
+/** Every post with an id and its position within its category (both choose the drawn art and the page layout).
+    Ids count from the oldest post, so a new article at the top of the list does not change the layout of the others. */
 const seen = {};
-export const POSTS = POST_DATA.map((p, i) => ({ ...p, id: i + 1, nth: seen[p.cat] = (seen[p.cat] ?? -1) + 1 }));
+export const POSTS = POST_DATA.map((p, i) => ({ ...p, id: i + 155 - POST_DATA.length, nth: seen[p.cat] = (seen[p.cat] ?? -1) + 1 }));
 
 export const key = c => c.toLowerCase().replace(/\s+/g, '-');
 export const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
