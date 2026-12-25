@@ -46,20 +46,6 @@ export default function TeamGrid() {
         </figure>
         <figure className="tm" tabIndex={0}>
           <img
-            src="/about-images/team-arvind-kumar.webp"
-            alt="Arvind Kumar, Chief Human Resources Officer of SkillSync Infinity"
-            width="520"
-            height="520"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>
-            <b>Arvind Kumar</b>
-            <span>Chief Human Resources Officer</span>
-          </figcaption>
-        </figure>
-        <figure className="tm" tabIndex={0}>
-          <img
             src="/about-images/team-alok-prakash.webp"
             alt="Alok Prakash, Sales Head at SkillSync Infinity"
             width="520"
