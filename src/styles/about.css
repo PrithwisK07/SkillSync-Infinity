@@ -213,6 +213,7 @@ footer.ft{position:relative;z-index:3;background:transparent;padding-top:0;margi
   .sp{margin-top:20px;font-size:15px}
   .team{display:grid;grid-template-columns:1fr 1fr;height:auto}
   .tm,.tm.on{aspect-ratio:3/4}
+  .tm:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:3/2}
   .trust{grid-template-columns:1fr;height:auto}
   .tc{min-height:260px}
   .insrow{grid-template-columns:1fr;gap:34px}

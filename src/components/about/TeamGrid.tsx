@@ -18,20 +18,6 @@ export default function TeamGrid() {
         </figure>
         <figure className="tm" tabIndex={0}>
           <img
-            src="/about-images/team-abhishek-prakash.webp"
-            alt="Abhishek Prakash, Chief Executive Officer of SkillSync Infinity"
-            width="520"
-            height="520"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>
-            <b>Abhishek Prakash</b>
-            <span>Chief Executive Officer</span>
-          </figcaption>
-        </figure>
-        <figure className="tm" tabIndex={0}>
-          <img
             src="/about-images/team-abhay-prakash.webp"
             alt="Abhay Prakash, Chief Operating Officer of SkillSync Infinity"
             width="520"

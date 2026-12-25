@@ -4,7 +4,7 @@ import { TEAM as TEAM_DATA } from "@/data/team";
 import { trackGlobalListeners } from "@/lib/dispose";
 
 export function initTeam(): () => void {
-  const TEAM = TEAM_DATA.filter((m) => m.name !== "Prithwis Karmakar").map((m) => ({ ...m }));   // the home team page lists six people
+  const TEAM = TEAM_DATA.filter((m) => m.name !== "Prithwis Karmakar").map((m) => ({ ...m }));   // the home team page lists five people
   return trackGlobalListeners(() => {
 
   /* fill in photo (data URI or file), bio and links {Instagram,LinkedIn,YouTube,Facebook} for each person */
