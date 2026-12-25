@@ -165,6 +165,11 @@ export const journal = {
   blogPost: POSTS.map(blogPosting),
 };
 
+/** "24 Dec 2026" → "2026-12-24T00:00:00+05:30". Google asks for a time zone; only the day is known, so it is midnight in India. */
+function istDateTime(label?: string) {
+  return label && isoDate(label) ? `${isoDate(label)}T00:00:00+05:30` : undefined;
+}
+
 /** One article, as listed on /blog and on its own page. */
 export function blogPosting(p: Post) {
   const photo = PHOTOS[p.slug];
@@ -176,8 +181,8 @@ export function blogPosting(p: Post) {
       "@id": `${url}#article`,
       url,
       mainEntityOfPage: url,
-      datePublished: isoDate(p.date) || undefined,
-      dateModified: UPDATED[p.slug] ? isoDate(UPDATED[p.slug]) : undefined,
+      datePublished: istDateTime(p.date),
+      dateModified: istDateTime(UPDATED[p.slug]),
       articleSection: p.cat,
       image: photo ? absoluteUrl(`/blog-images/${photo[0]}`) : undefined,
       inLanguage: "en-IN",

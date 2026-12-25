@@ -17,33 +17,38 @@ const nextConfig = {
   // Addresses from the previous static site that search engines and old links still use.
   async redirects() {
     const to = (destination) => (source) => ({ source, destination, permanent: true });
+    // Each goes to its closest page in one hop. Never list an address that has a page of its own.
     return [
-      ...[
-        "/sprint/:path*",
-        "/skill-sprints-:category",
-        // courses that are no longer offered
-        "/course/data-science-analytics",
-        "/course/cloud-cybersecurity",
-        "/pay-after-placement-vs-emi",
-        "/webinars",
-      ].map(to("/courses")),
-      to("/about")("/certificates"),
-      // The home page's course discs and old links use these two names.
+      // Weekend sprints kept their names when they moved to /course.
+      to("/skill-sprints")("/sprint"),
+      to("/course/:slug")("/sprint/:slug"),
+      to("/skill-sprints#:topic")("/skill-sprints-:topic"), // the sections kept their names too
+      // Courses that were renamed or are no longer offered.
       to("/course/data-science")("/course/data-science-3-months"),
+      to("/course/data-science")("/course/data-science-analytics"),
       to("/course/embedded-systems")("/course/embedded-systems-3-months"),
-      // Articles of the old blog that were not carried over.
-      ...[
-        "aeo-geo-specialist-career",
-        "ai-marketing-team-for-solo-founders",
-        "chatgpt-vs-gemini-vs-perplexity-for-marketers",
-        "dpdp-act-for-marketers",
-        "first-party-data-playbook",
-        "job-ready-skills-for-marketing-freshers",
-        "quick-commerce-marketing-for-small-brands",
-      ].map((slug) => to("/blog")(`/blog/${slug}`)),
+      to("/course/cloud-computing")("/course/cloud-cybersecurity"),
+      to("/pay-after-placement")("/pay-after-placement-vs-emi"),
+      // The two local landing pages. On the live server an older .htaccess rule answers these first.
+      to("/blog/digital-marketing-courses-in-bangalore")("/digital-marketing-course-bangalore"),
+      to("/blog/digital-marketing-courses-in-bangalore")("/digital-marketing-course-rajajinagar"),
+      to("/llms.txt")("/llms-full.txt"),
+      // No page today covers these two; they show the nearest general page.
+      to("/courses")("/webinars"),
+      to("/about")("/certificates"),
+      // Articles of the old blog that were not carried over, with the article nearest to each ("" is the library).
+      ...Object.entries({
+        "aeo-geo-specialist-career": "/seo-vs-aeo-vs-geo",
+        "ai-marketing-team-for-solo-founders": "/start-a-business-with-ai-india",
+        "chatgpt-vs-gemini-vs-perplexity-for-marketers": "/ai-tools-for-digital-marketing",
+        "job-ready-skills-for-marketing-freshers": "/digital-marketing-career-roadmap-india",
+        "dpdp-act-for-marketers": "",
+        "first-party-data-playbook": "",
+        "quick-commerce-marketing-for-small-brands": "",
+      }).flatMap(([slug, article]) => [`/blog/${slug}`, `/blog-${slug}`].map(to(`/blog${article}`))),
       to("/blog/digital-marketing-courses-in-bangalore")("/blog/digital-marketing-courses-in-bengaluru"),
-      // Oldest article addresses: an unknown slug shows the library.
-      { source: "/blog-:slug", destination: "/blog#:slug", permanent: true },
+      // Oldest article addresses.
+      to("/blog/:slug")("/blog-:slug"),
     ];
   },
   async headers() {
