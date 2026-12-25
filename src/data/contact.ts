@@ -11,8 +11,7 @@ export const OFFICE = {
 };
 
 export const HOURS: [string, string][] = [
-  ["Mon to Fri", "9:00 AM to 6:00 PM"],
-  ["Saturday", "10:00 AM to 4:00 PM"],
+  ["Mon to Sat", "10:30 AM to 6:00 PM"],
   ["Sunday", "Closed"],
 ];
 
