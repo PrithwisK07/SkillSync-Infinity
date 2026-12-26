@@ -1,6 +1,6 @@
 /* The text of the Privacy Policy and the Terms of Use.
    Written from what the site actually does today (the enquiry form, the careers form with a resume upload,
-   the newsletter box that is not switched on yet, and Google Analytics, and the ad tags in components/shared/Analytics). If the site starts
+   the newsletter box, Google Analytics, and the ad tags in components/shared/Analytics). If the site starts
    doing something new, such as analytics, a payment page or a chat tool, update the matching section here. */
 
 export type LegalBlock = string | { list: string[] };
@@ -30,7 +30,7 @@ export const PRIVACY: LegalDoc = {
   eyebrow: "Privacy Policy",
   intro:
     "This page explains what we collect when you use skillsyncinfinity.com, why we collect it, who sees it, and how you can ask us to change or delete it. We have tried to write it in plain words.",
-  updated: "23 December 2026",
+  updated: "26 December 2026",
   sections: [
     {
       id: "who",
@@ -50,7 +50,7 @@ export const PRIVACY: LegalDoc = {
           list: [
             "Enquiry form: your name, phone number, email address and message, the kind of enquiry (course, marketing for your business, or something else), and the extra details you add, such as the programme you are interested in, whether you are a student or a professional, a good time to call, your company name and website, the services you want, or a budget range.",
             "Careers form: your name, email, phone number, graduation year, experience, the area or role you are applying for, the tools or skills you pick, a link to your portfolio or profile if you add one, anything you write in your note, and the resume you upload (PDF or Word, up to 5 MB). A resume usually carries more than we ask for, such as your address, education and work history, so please send only what you are comfortable sharing.",
-            "Newsletter box: your first name and email address. The newsletter sign-up is not switched on yet, so nothing from that box is stored today. If you want to be added, email us and we will add you by hand.",
+            "Newsletter box: your first name and email address, with the date and the page you signed up from. We use them to send you our newsletter. To unsubscribe at any time, email enquiry@skillsyncinfinity.com.",
             "Where you came from: if you arrive through a campaign link, we note the campaign tags in the link (utm_source, utm_medium and utm_campaign) and the page you sent the form from, so we know which message worked.",
             "Technical information: like any website, our hosting provider receives your IP address, browser type and the pages you request, and keeps basic server logs for security and to keep the site running.",
           ],
