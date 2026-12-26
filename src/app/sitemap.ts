@@ -14,7 +14,7 @@ const pages: Page[] = [
   { path: "/", priority: 1, changeFrequency: "monthly", lastModified: "2026-12-11" },
   { path: "/courses", priority: 0.9, changeFrequency: "weekly", lastModified: COURSES_CHANGED },
   { path: "/skill-sprints", priority: 0.8, changeFrequency: "monthly", lastModified: COURSES_CHANGED },
-  { path: "/pay-after-placement", priority: 0.8, changeFrequency: "monthly", lastModified: COURSES_CHANGED },
+  { path: "/pay-after-placement", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-26" },
   { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-24" },
   { path: "/about", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-11" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-13" },

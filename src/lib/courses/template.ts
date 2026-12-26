@@ -154,7 +154,7 @@ export function buyHtml(c) {
   const save = c.feeWas ? `<s>${esc(c.feeWas)}</s><em>${esc(c.save || '')}</em>` : '';
   return `<aside class="buy">
     <div class="buycard"><span class="lab">Course fee</span>
-      <div class="fee"><b>${esc(c.fee)}</b>${save}</div><p class="fnote">${esc(c.feeNote)}</p>
+      <div class="fee"><b>${esc(c.fee)}</b>${save}</div><p class="fnote">${esc(c.feeNote)}</p>${c.feeLink ? `<p class="fnote words"><a href="${c.feeLink[1]}">${esc(c.feeLink[0])}</a></p>` : ''}
       <div class="tl"><div><b>${nm}</b><span>${modWord}</span></div><div><b>${esc(hn)}</b><span>${esc(hl)}</span></div></div>
       <ul class="factl">${facts}</ul>
       <a class="pill wide wa" href="${ask(c)}" target="_blank" rel="noopener">${WA_ICON}Ask on WhatsApp</a>

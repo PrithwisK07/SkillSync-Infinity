@@ -187,6 +187,7 @@
 .svc-row .m{display:grid;place-items:center}
 .svc-row .m svg{display:block;width:min(13vw,230px);min-width:150px;height:auto;will-change:transform}
 .svc-row p{justify-self:end;width:min(19vw,300px);font:500 max(13px,.95vw)/1.4 var(--sans)}
+.svc-row p a{display:block;width:fit-content;margin-top:.7em;color:inherit;text-decoration:underline;text-underline-offset:3px}
 .svc-panel .end p{margin:0 0 1.4em}
 .end-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:99em;padding:.95em 2.1em;background:var(--ink);color:#fff;text-decoration:none;font:600 max(14px,1.05vw) var(--sans);transition:background .25s,color .25s,translate .25s}
 .end-btn:hover{background:var(--lime);color:var(--ink)}

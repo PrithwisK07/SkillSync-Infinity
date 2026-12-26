@@ -235,6 +235,9 @@ button{cursor:pointer}
 .learn2{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
 .learn2 li{position:relative;padding-left:32px;font-size:15px;line-height:1.5}
 .learn2 li::before{content:"";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317161b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{position:relative;min-height:38px;padding:7px 0 0 54px;font-size:16px;line-height:1.5;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--paper);font:600 13px var(--sans)}
 .grp{margin:22px 0 10px;font:600 12px var(--sans);color:var(--purple);letter-spacing:.02em}
 .grp:first-of-type{margin-top:0}
 .mod{border:1px solid var(--line);border-radius:16px;margin-bottom:10px;background:#fff}

@@ -440,7 +440,12 @@ export default function Services() {
                 <rect x="32" y="250" width="336" height="3" rx="1" fill="#4a4744" opacity="1" />
               </svg>
             </div>
-            <p>Run real Meta and Google campaigns in a live online programme.</p>
+            <p>
+              Run real Meta and Google campaigns in a live online programme.
+              <a href="/pay-after-placement" target="_top">
+                See how pay after placement works
+              </a>
+            </p>
           </article>
           <article className="svc-row">
             <div className="l">

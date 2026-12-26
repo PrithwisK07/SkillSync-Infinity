@@ -6,9 +6,9 @@ import { breadcrumbs, faqPage, organization, papPage } from "@/lib/structured-da
 export const revalidate = 3600; // the fee card shows the next batch date until it has passed
 
 export const metadata = buildMetadata({
-  title: "Pay After Placement: Conditions and How It Works",
+  title: "Pay After Placement Course in Digital Marketing",
   description:
-    "How pay after placement works on the AI Performance Marketing Residency: what counts as placement, the programme conditions, and what to ask before you enrol.",
+    "A 16-week live online digital marketing course where part of the fee is paid after you are placed. See what counts as placement and the conditions.",
   path: "/pay-after-placement",
   image: "courses.jpg",
   imageAlt: "SkillSync Infinity courses: learn it live, build it for real",

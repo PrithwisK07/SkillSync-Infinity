@@ -38,7 +38,7 @@ Offers change often. Confirm the current fee, whether GST is included, and the r
 
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; part is paid after placement, if you meet the conditions |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
 | [Skillfloor](https://skillfloor.com/digital-marketing-courses-in-rajajinagar) | 1.5 months | Live online training; Rajajinagar address listed | ₹14,900 + GST |
 | [Digital Vidya](https://www.digitalvidya.com/digital-marketing-course-in-bangalore/) | 6 months | 210 core hours and 100 workshop hours; no Bengaluru centre | ₹45,000, limited-time price |
 | [Kraftshala Marketing Launchpad](https://www.kraftshala.com/marketing-launchpad/digital-marketing-course-in-bangalore/) | 6 months | 920+ hours; 60% of the training fee refunded if your job pays under ₹4.5 LPA | ₹1,86,000 |
@@ -989,7 +989,7 @@ The [AI Performance Marketing Residency](/course/digital-marketing-ai) is a 16-w
 - **Six live projects,** then a 4-week residency running campaigns for a real business, ending with a capstone presentation and an employer demo day.
 - **Tools you use hands-on:** Meta Ads Manager, Google Ads, GA4, Google Tag Manager, Looker Studio, ManyChat, Zapier and AI tools including ChatGPT, Claude and Midjourney.
 - **Four one-on-one mentoring reviews,** class recordings and a certificate with a unique ID.
-- **Pay after placement:** part of the fee is paid only after you are placed in a full-time marketing job or paid marketing internship of at least ₹2.5 LPA. The program conditions are 85% attendance, all 6 projects, 80% on each practical test and attending the interviews arranged. The exact conditions are set out in the written enrolment terms you get before you pay. It is a fee arrangement, not a job guarantee.
+- **Pay after placement:** part of the fee is paid only after you are placed in a full-time marketing job or paid marketing internship of at least ₹2.5 LPA. The [pay after placement conditions](/pay-after-placement) are 85% attendance, all 6 projects, 80% on each practical test and attending the interviews arranged. The exact conditions are set out in the written enrolment terms you get before you pay. It is a fee arrangement, not a job guarantee.
 
 If you want a shorter start, the 8-week [AI Digital Marketer](/course/ai-digital-marketer) course covers SEO, Meta and Google Ads, social media and GA4 for ₹19,999, in batches of at most 15.
 
@@ -1356,7 +1356,7 @@ As published on each provider's own page, checked 8 November 2026. Terms change 
 
 This is where programs differ most. Depending on the model, the rest of your fee may be waived, part of what you paid may be refunded, or a deposit may be returned. Almost every program attaches conditions, such as minimum attendance, completed projects and attending the interviews it arranges. Miss one and the protection can lapse.
 
-At SkillSync Infinity, for example, the program conditions are at least 85% attendance, all 6 live projects submitted, 80% or more on each of the three practical tests and attending every interview arranged for you. The exact conditions are set out in the written enrolment terms you get before you pay.
+At SkillSync Infinity, for example, the program conditions for [our pay after placement course](/pay-after-placement) are at least 85% attendance, all 6 live projects submitted, 80% or more on each of the three practical tests and attending every interview arranged for you. The exact conditions are set out in the written enrolment terms you get before you pay.
 
 ## What if you find a job yourself, or lose it later?
 

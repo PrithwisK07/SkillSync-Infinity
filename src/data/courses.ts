@@ -176,6 +176,7 @@ export const COURSES: Course[] = [
     fee: "On enquiry",
     feeShort: "On enquiry",
     feeNote: "EMI available; part of the fee is paid after placement",
+    feeLink: ["Pay after placement: conditions and how it works", "/pay-after-placement"],
     hours: "16 weeks",
     fmt: "Live online, ~12 hrs a week",
     level: "Beginner+",
