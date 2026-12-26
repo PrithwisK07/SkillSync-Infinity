@@ -3,7 +3,7 @@ import { COURSES, COURSES_SOON } from "@/data/courses";
 /* Words and facts for the contact page. Edit here; the components only draw them. */
 
 export const OFFICE = {
-  lines: ["24, 5th Cross Road", "SSI Industrial Area, Rajajinagar", "Bengaluru, Karnataka 560010"],
+  lines: ["3rd Floor, 24, 5th Cross Road", "SSI Industrial Area, Rajajinagar", "Bengaluru, Karnataka 560010"],
   map: "https://www.google.com/maps/search/?api=1&query=24+5th+Cross+Road+SSI+Industrial+Area+Rajajinagar+Bengaluru+560010",
   directions: "https://www.google.com/maps/dir/?api=1&destination=24+5th+Cross+Road+SSI+Industrial+Area+Rajajinagar+Bengaluru+560010",
   /** Keyless embed of the same search, shown as the map preview. */

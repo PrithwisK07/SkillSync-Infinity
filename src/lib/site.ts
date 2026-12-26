@@ -15,7 +15,7 @@ export const COMPANY = {
 
 /** Where the team works and visitors can go. The registered office above is the company's legal address. */
 export const CORPORATE_OFFICE = {
-  street: "24, 5th Cross Road, SSI Industrial Area, Rajajinagar",
+  street: "3rd Floor, 24, 5th Cross Road, SSI Industrial Area, Rajajinagar",
   city: "Bengaluru",
   region: "Karnataka",
   postalCode: "560010",

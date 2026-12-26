@@ -37,7 +37,7 @@ export const PRIVACY: LegalDoc = {
       title: "Who we are",
       body: [
         `${OWNER} (“SkillSync Infinity”, “we”, “us”) runs this website. We are an edtech company and a digital marketing agency based in Bengaluru, India. For the personal data described below, we decide why and how it is used.`,
-        "Company identification number (CIN): U62099KA2026OPC232802. Registered office: 38, 1st Floor, Ashwini Layout, 2nd Main, Ejipura, Bengaluru 560047. Corporate office: 24, 5th Cross Road, SSI Industrial Area, Rajajinagar, Bengaluru 560010.",
+        "Company identification number (CIN): U62099KA2026OPC232802. Registered office: 38, 1st Floor, Ashwini Layout, 2nd Main, Ejipura, Bengaluru 560047. Corporate office: 3rd Floor, 24, 5th Cross Road, SSI Industrial Area, Rajajinagar, Bengaluru 560010.",
         `You can reach us at ${EMAIL} or on +91 98673 94303.`,
       ],
     },
