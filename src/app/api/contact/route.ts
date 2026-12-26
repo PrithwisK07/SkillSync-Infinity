@@ -5,10 +5,12 @@ import { fillTime, limiter, readBody, sameOrigin } from "@/lib/shared/form-guard
 
 /* The contact form posts here. The browser never sees where leads go.
    Set these in the host's environment (Hostinger: Websites > Environment variables), then redeploy:
-     WEB3FORMS_ACCESS_KEY  emails each enquiry to the inbox the key was made for (web3forms.com)
-     LEADS_SHEET_URL       optional: the Google Apps Script web app that appends a row to the leads sheet
+     SMTP_USER, SMTP_PASS  email each enquiry from our own mailbox (all SMTP settings: lib/shared/mail.ts)
+     LEADS_TO              optional: where those emails go. Default: the enquiry address in src/lib/site.ts
+     WEB3FORMS_ACCESS_KEY  optional extra: also email through web3forms.com (from a server it needs their paid plan)
+     LEADS_SHEET_URL       optional extra: the Google Apps Script web app that appends a row to the leads sheet
      LEADS_SHEET_TOKEN     optional: the token that script expects
-   With neither of the first two set, the form says it could not send and offers WhatsApp and email instead. */
+   With none of these set, the form says it could not send and offers WhatsApp and email instead. */
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
@@ -61,7 +63,7 @@ export async function POST(req: Request) {
     ["Page", p.page],
     ["Campaign", p.campaign],
   ];
-  const fields = Object.fromEntries(lines.filter(([, v]) => v));
+  const fields = Object.fromEntries(lines.filter((l): l is [string, string] => Boolean(l[1])));
 
   const result = await deliver({
     subject: `${kind}: ${p.name} (SkillSync website)`,
