@@ -1,4 +1,4 @@
-/* Adds website form entries to the "Leads" tab of the "SkillSync All Leads" sheet.
+/* Adds website enquiries and brochure requests to the "Leads" tab of the "SkillSync All Leads" sheet.
 
    Setting it up (signed in to the Google account that owns the sheet):
    1. In the sheet: Extensions > Apps Script. If a project with code is already there, stop and check it first.
@@ -8,11 +8,13 @@
    4. In Hostinger, set LEADS_SHEET_URL to the web app address (it ends in /exec) and LEADS_SHEET_TOKEN to the secret.
    After changing this code: Deploy > Manage deployments > edit > New version. The address stays the same.
 
-   It only ever adds a row and answers yes or no. It never returns anything from the sheet.
+   A new row goes under the last row that has a "Received (IST)" value, with Status "New". Its date takes the look of the
+   date above it. Columns the website does not fill are left alone.
+   It answers only yes or no and never returns anything from the sheet.
 
    @OnlyCurrentDoc */
 
-// Column heading in the sheet: name of the value the website sends. Columns not listed here stay empty.
+// Column heading in the sheet: name of the value the website sends.
 var COLUMNS = {
   'Received (IST)': 'received',
   'Form': 'form',
@@ -39,8 +41,8 @@ function doPost(e) {
       var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Leads');
       var heads = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(function (h) { return String(h).trim(); });
       // A renamed column would lose data without anyone noticing, so refuse instead.
-      if (Object.keys(COLUMNS).some(function (h) { return heads.indexOf(h) < 0; })) return answer(false);
-      sheet.appendRow(heads.map(function (h) { return COLUMNS[h] ? cell(COLUMNS[h], data[COLUMNS[h]]) : ''; }));
+      if (Object.keys(COLUMNS).concat('Status').some(function (h) { return heads.indexOf(h) < 0; })) return answer(false);
+      addLead(sheet, heads, data);
       SpreadsheetApp.flush();
     } finally {
       lock.releaseLock();
@@ -51,11 +53,52 @@ function doPost(e) {
   }
 }
 
+function addLead(sheet, heads, data) {
+  var column = function (h) { return heads.indexOf(h) + 1; };
+  var when = received(data.received);
+
+  // The tab has empty formatted rows below the data, so look for the last date, not the last row.
+  var dateColumn = column('Received (IST)');
+  var dates = sheet.getRange(1, dateColumn, sheet.getMaxRows(), 1).getValues();
+  var last = dates.length;
+  while (last > 1 && dates[last - 1][0] === '') last--;
+  var row = last + 1;
+  while (row <= sheet.getMaxRows() && !isEmpty(sheet, row, heads.length)) row++;
+  if (row > sheet.getMaxRows()) sheet.insertRowAfter(sheet.getMaxRows());
+
+  Object.keys(COLUMNS).forEach(function (h) {
+    if (COLUMNS[h] !== 'received') sheet.getRange(row, column(h)).setValue(asText(data[COLUMNS[h]]));
+  });
+  sheet.getRange(row, column('Status')).setValue('New');
+  var cell = sheet.getRange(row, dateColumn);
+  if (last > 1 && typeof dates[last - 1][0] === 'string') {
+    cell.setValue("'" + when.text); // this column holds plain text, so match it
+  } else {
+    cell.setNumberFormat(last > 1 ? sheet.getRange(last, dateColumn).getNumberFormat() : 'd mmm yyyy, hh:mm');
+    cell.setValue(when.serial);
+  }
+}
+
+function isEmpty(sheet, row, width) {
+  return sheet.getRange(row, 1, 1, width).getValues()[0].every(function (v) { return v === ''; });
+}
+
+/* "2026-12-26 17:25:09", India time. Sheets keeps a date-time as days since 30 Dec 1899, without a time zone. Writing that
+   number shows India time whatever time zone the sheet or this script is set to. */
+function received(value) {
+  var p = /^(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d):(\d\d)$/.exec(value).slice(1).map(Number);
+  var month = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[p[1] - 1];
+  var two = function (n) { return (n < 10 ? '0' : '') + n; };
+  return {
+    serial: Date.UTC(p[0], p[1] - 1, p[2], p[3], p[4], p[5]) / 86400000 + 25569,
+    text: p[2] + ' ' + month + ' ' + p[0] + ', ' + two(p[3]) + ':' + two(p[4])
+  };
+}
+
 /* A leading ' tells Sheets "this is text": it is not shown, a formula cannot run, and a phone number keeps its + and zeros. */
-function cell(key, value) {
+function asText(value) {
   var text = String(value == null ? '' : value).slice(0, 5000);
-  if (!text || key === 'received') return /^[\d :-]*$/.test(text) ? text : "'" + text;
-  return text.charAt(0) === "'" ? text : "'" + text;
+  return !text || text.charAt(0) === "'" ? text : "'" + text;
 }
 
 function answer(ok) {

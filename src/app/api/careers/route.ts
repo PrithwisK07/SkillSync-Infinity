@@ -1,4 +1,4 @@
-import { NextResponse, after } from "next/server";
+import { NextResponse } from "next/server";
 import {
   RESUME_MAX_BYTES,
   areaLabel,
@@ -13,7 +13,6 @@ import {
 } from "@/lib/careers/schema";
 import { fillTime, limiter, readBody, sameOrigin } from "@/lib/shared/form-guard";
 import { mailReady, sendMail } from "@/lib/shared/mail";
-import { addRow, sheetReady } from "@/lib/shared/sheet";
 import { CONTACT } from "@/lib/site";
 
 /* The careers form posts here (multipart: the answers plus the resume file). The applicant's details and CV
@@ -22,7 +21,6 @@ import { CONTACT } from "@/lib/site";
    Set these in the host's environment (Hostinger: Websites > Environment variables), then redeploy:
      SMTP_USER, SMTP_PASS   the mailbox that sends the email (all SMTP settings: lib/shared/mail.ts)
      CAREERS_TO     optional, where applications go. Default: the careers address in src/lib/site.ts (hr@).
-     LEADS_SHEET_URL / LEADS_SHEET_TOKEN   optional: also log each application (without the file) in the leads sheet
    Without SMTP_USER and SMTP_PASS the form says it could not send and offers an email link instead. */
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -134,25 +132,6 @@ export async function POST(req: Request) {
     attachments: [{ filename: `${safeName(p.name)} - resume.${ext}`, content: bytes }],
   });
   if (!mailed) return json({ ok: false, code: "send_failed" }, 502);
-
-  // Optional: a row in the leads sheet too, added after the answer. The email above is what counts, so a failure is only logged.
-  if (sheetReady()) {
-    after(() =>
-      addRow({
-        form: `Careers: ${area}`,
-        name: p.name,
-        phone: p.phone,
-        email: p.email,
-        program: p.position || area,
-        goal: p.experience,
-        message: [p.note, p.link && `Link: ${p.link}`, p.subject && `Teach: ${p.subject}`, p.college && `College: ${p.college} ${p.gradYear}`, p.role && `Role: ${p.role}`, p.tools.length && `Tools: ${p.tools.join(", ")}`, `Resume: ${safeName(file.name)} (emailed)`]
-          .filter(Boolean)
-          .join("\n"),
-        page: p.page,
-        campaign: p.campaign,
-      }),
-    );
-  }
 
   return json({ ok: true });
 }

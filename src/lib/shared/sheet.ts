@@ -1,4 +1,4 @@
-/* Adds one form entry to the "SkillSync All Leads" sheet. Optional: it works once these are set in the host's environment:
+/* Adds one enquiry or brochure request to the "SkillSync All Leads" sheet. Optional: it works once these are set in the host's environment:
      LEADS_SHEET_URL     the web address of the Google Apps Script in docs/leads-sheet.gs
      LEADS_SHEET_TOKEN   the same secret as in that script's own settings */
 import { randomUUID } from "node:crypto";

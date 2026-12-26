@@ -3,7 +3,7 @@ import { EMAIL, LINK } from "@/lib/contact/schema";
 import { deliver } from "@/lib/shared/deliver";
 import { fillTime, limiter, readBody, sameOrigin } from "@/lib/shared/form-guard";
 
-/* The newsletter box in the footer posts here. A sign-up goes where enquiries go, marked "Newsletter".
+/* The newsletter box in the footer posts here. A sign-up is emailed where enquiries go, marked "Newsletter".
    Signing up twice gives the same answer as the first time, so nobody can find out who is on the list. */
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -53,7 +53,6 @@ export async function POST(req: Request) {
     subject: `Newsletter: ${email} (SkillSync website)`,
     replyTo: email,
     fields: { Enquiry: "Newsletter", Name: name, Email: email, Date: date, Page: page, ...(campaign && { Campaign: campaign }) },
-    row: { form: "Newsletter", name, phone: "", email, program: "Newsletter", goal: "", message: `Newsletter sign-up, ${date}`, page, campaign },
   });
   if (result === "ok") return json({ ok: true });
   return json({ ok: false, code: result }, result === "not_configured" ? 503 : 502);

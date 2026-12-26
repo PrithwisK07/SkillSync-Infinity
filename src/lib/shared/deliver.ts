@@ -11,16 +11,16 @@ interface Message {
   replyTo?: string;
   /** the lines of the email */
   fields: Record<string, string>;
-  /** the columns of the leads sheet */
-  row: SheetRow;
+  /** the columns of the leads sheet: enquiries only, so the newsletter leaves it out */
+  row?: SheetRow;
 }
 
 /** "ok" once at least one destination has accepted it: one is enough for the team to have it. */
 export async function deliver(m: Message): Promise<"ok" | "not_configured" | "send_failed"> {
   const key = process.env.WEB3FORMS_ACCESS_KEY;
-  const sheet = sheetReady();
+  const row = sheetReady() ? m.row : undefined;
   const mail = mailReady();
-  if (!mail && !key && !sheet) return "not_configured";
+  if (!mail && !key && !row) return "not_configured";
 
   // Which route failed, and nothing about the visitor.
   const failed = (route: string, why: unknown) => {
@@ -33,7 +33,7 @@ export async function deliver(m: Message): Promise<"ok" | "not_configured" | "se
       sendMail({
         from: "SkillSync website",
         to: process.env.LEADS_TO || CONTACT.email,
-        replyTo: m.replyTo ? { name: m.row.name, address: m.replyTo } : undefined,
+        replyTo: m.replyTo ? { name: m.fields.Name, address: m.replyTo } : undefined,
         subject: m.subject,
         heading: m.subject,
         rows: Object.entries(m.fields),
@@ -53,11 +53,11 @@ export async function deliver(m: Message): Promise<"ok" | "not_configured" | "se
     );
   }
   const sent = (await Promise.all(jobs)).some(Boolean);
-  if (!sheet) return sent ? "ok" : "send_failed";
+  if (!row) return sent ? "ok" : "send_failed";
   // The team already has it: add the row once the visitor has been answered, so a slow sheet never keeps them waiting.
   if (sent) {
-    after(() => addRow(m.row));
+    after(() => addRow(row));
     return "ok";
   }
-  return (await addRow(m.row)) ? "ok" : "send_failed";
+  return (await addRow(row)) ? "ok" : "send_failed";
 }

@@ -70,13 +70,13 @@ export async function POST(req: Request) {
     replyTo: p.email,
     fields,
     row: {
-      form: `Contact: ${kind}`,
+      form: p.campaign === "brochure-popup" ? "Brochure download" : "Enquiry", // the two names the sheet uses
       name: p.name,
       phone: p.phone,
       email: p.email,
       program: p.program || p.services?.join(", ") || p.topic || "",
       goal: p.who || p.budget || "",
-      message: [p.message, p.company && `Company: ${p.company}`, p.website && `Site: ${p.website}`, p.callTime && `Call: ${p.callTime}`].filter(Boolean).join("\n"),
+      message: [p.type !== "course" && `About: ${kind}`, p.message, p.company && `Company: ${p.company}`, p.website && `Site: ${p.website}`, p.callTime && `Call: ${p.callTime}`].filter(Boolean).join("\n"),
       page: p.page || "",
       campaign: p.campaign || "",
     },
