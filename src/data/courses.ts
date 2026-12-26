@@ -386,7 +386,7 @@ export const COURSES: Course[] = [
       ["What does it cost?", "₹8,999 for the full 3-month course."],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       ["Is there a job guarantee?", "No. The course builds skills and hands-on practice. It is not a job guarantee."],
       ["Is it right for beginners?", "Yes. The course starts from the basics."],
@@ -473,7 +473,7 @@ export const COURSES: Course[] = [
       ["What does it cost?", "₹4,999 for the full 3-month course."],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       ["Is there a job guarantee?", "No. The course builds skills and hands-on practice. It is not a job guarantee."],
       ["Is it right for beginners?", "Yes. The course starts from the basics."],
@@ -527,7 +527,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -602,7 +602,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -662,7 +662,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -728,7 +728,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -794,7 +794,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -851,7 +851,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -911,7 +911,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -971,7 +971,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1028,7 +1028,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1085,7 +1085,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1142,7 +1142,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1199,7 +1199,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1256,7 +1256,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1316,7 +1316,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1373,7 +1373,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1430,7 +1430,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1487,7 +1487,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1550,7 +1550,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1613,7 +1613,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1673,7 +1673,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1730,7 +1730,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1787,7 +1787,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1844,7 +1844,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1904,7 +1904,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -1961,7 +1961,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2018,7 +2018,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2075,7 +2075,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2132,7 +2132,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2189,7 +2189,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2246,7 +2246,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2303,7 +2303,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2365,7 +2365,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2427,7 +2427,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",
@@ -2492,7 +2492,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Will I get a certificate?",
-        "Yes. You get a SkillSync Infinity certificate with a unique ID that can be verified on the SkillSync Infinity certificates page.",
+        "Yes. You get a SkillSync Infinity certificate with a unique ID.",
       ],
       [
         "Is there a job guarantee?",

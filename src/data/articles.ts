@@ -988,7 +988,7 @@ The [AI Performance Marketing Residency](/course/digital-marketing-ai) is a 16-w
 - **Seven modules:** marketing foundations and research; offers, landing pages and AI creative; Meta Ads; Google Ads; tracking, analytics and automation; a real-business residency with a capstone; and a placement sprint.
 - **Six live projects,** then a 4-week residency running campaigns for a real business, ending with a capstone presentation and an employer demo day.
 - **Tools you use hands-on:** Meta Ads Manager, Google Ads, GA4, Google Tag Manager, Looker Studio, ManyChat, Zapier and AI tools including ChatGPT, Claude and Midjourney.
-- **Four one-on-one mentoring reviews,** class recordings and a certificate with a unique ID that employers can verify.
+- **Four one-on-one mentoring reviews,** class recordings and a certificate with a unique ID.
 - **Pay after placement:** part of the fee is paid only after you are placed in a full-time marketing job or paid marketing internship of at least ₹2.5 LPA. The program conditions are 85% attendance, all 6 projects, 80% on each practical test and attending the interviews arranged. The exact conditions are set out in the written enrolment terms you get before you pay. It is a fee arrangement, not a job guarantee.
 
 If you want a shorter start, the 8-week [AI Digital Marketer](/course/ai-digital-marketer) course covers SEO, Meta and Google Ads, social media and GA4 for ₹19,999, in batches of at most 15.
