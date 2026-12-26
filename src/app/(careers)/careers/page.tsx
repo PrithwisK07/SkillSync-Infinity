@@ -6,6 +6,7 @@ import CareersValues from "@/components/careers/CareersValues";
 import CareersAreas from "@/components/careers/CareersAreas";
 import CareersForm from "@/components/careers/CareersForm";
 import CareersAside from "@/components/careers/CareersAside";
+import CareersLearn from "@/components/careers/CareersLearn";
 import SiteFooter from "@/components/shared/SiteFooter";
 import JsonLd from "@/components/shared/JsonLd";
 import { CAREERS_FAQ } from "@/data/careers";
@@ -25,6 +26,7 @@ export default function CareersPage() {
             <CareersForm />
             <CareersAside />
           </div>
+          <CareersLearn />
         </section>
         <ContactFaq items={CAREERS_FAQ} />
         <SiteFooter page="careers" />

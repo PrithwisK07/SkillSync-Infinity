@@ -59,6 +59,15 @@
 .aside-p{font:500 clamp(14px,1vw,17px)/1.5 var(--sans);color:#d6d1ee}
 .card.ink .aside-p{margin:0}
 
+/* for visitors who wanted a course: one quiet band under the form */
+.learn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px clamp(20px,3vw,60px);align-items:center}
+.learn h2{font:500 clamp(20px,1.6vw,29px)/1.15 var(--sans);letter-spacing:-.02em}
+.learn p{margin-top:.5em;color:#4b4953;font-size:clamp(14px,1vw,18px);line-height:1.5}
+.learn ul{display:flex;flex-wrap:wrap;gap:8px}
+.learn .pill{text-transform:none;font-size:clamp(13px,.92vw,16px);color:inherit;text-decoration:none}
+.learn .pill:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+@media (max-width:900px){.learn{grid-template-columns:1fr}.learn .pill{height:44px}}
+
 /* ───────── the resume drop zone ───────── */
 .resume{margin-top:clamp(18px,1.8vw,30px)}
 .drop{position:relative;display:grid;place-items:center;width:100%;min-height:clamp(190px,14vw,250px);border-radius:28px;background:#faf9f7;isolation:isolate;overflow:hidden;transition:background .4s,scale .55s var(--ease),box-shadow .4s}
