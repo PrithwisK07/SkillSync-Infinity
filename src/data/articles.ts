@@ -8,6 +8,7 @@
    [link text](https://...) for another site, [link text](/course/...) for a page of this one
    | Column | Column |     (first row is the table header)
    ? Question          (write the answer on the next line)
+   [enquire: pay after placement]   the box with WhatsApp and Contact buttons (its words: ENQUIRE in lib/blog/template.ts)
 
    If the text itself contains a backtick, write it as \` */
 export const ARTICLES: Record<string, string> = {
@@ -1424,6 +1425,8 @@ As published on each provider's own page, checked 8 November 2026. Terms change 
 This is where programs differ most. Depending on the model, the rest of your fee may be waived, part of what you paid may be refunded, or a deposit may be returned. Almost every program attaches conditions, such as minimum attendance, completed projects and attending the interviews it arranges. Miss one and the protection can lapse.
 
 At SkillSync Infinity, for example, the program conditions for [our pay after placement course](/pay-after-placement) are at least 85% attendance, all 6 live projects submitted, 80% or more on each of the three practical tests and attending every interview arranged for you. The exact conditions are set out in the written enrolment terms you get before you pay.
+
+[enquire: pay after placement]
 
 ## What if you find a job yourself, or lose it later?
 

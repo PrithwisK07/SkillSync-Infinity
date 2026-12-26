@@ -60,6 +60,12 @@ export const PROGRAMMES = {
   'Entrepreneurship': ['Entrepreneurship & AI Accelerator', 'entrepreneurship-ai', [['Duration', '15 weeks'], ['Format', '1-on-1 mentorship'], ['Fee', '₹62,000']]]
 };
 
+/* the enquiry box an article can place in its text: [enquire: name] */
+const ENQUIRE = {
+  'pay after placement': ['Ask us about pay after placement', 'It applies to our AI Performance Marketing Residency only, if you meet the programme conditions.', "Hi SkillSync Infinity, I'd like to know about pay after placement"]
+};
+const enquiry = ([title, text, message]) => `<aside class="offer"><small>Questions?</small><h3>${title}</h3><p>${text}</p><a class="pill" href="https://wa.me/919867394303?text=${encodeURIComponent(message)}" target="_blank" rel="noopener">Ask us on WhatsApp</a> <a class="pill" href="/contact" target="_top">Contact us</a></aside>`;
+
 /* ── reading page: the same template for every article; only the data changes ── */
 const inline = t => esc(t)
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
@@ -74,6 +80,7 @@ function blocks(text){
     const l = lines[i];
     let got;
     if (!l) i++;
+    else if (/^\[enquire: .+\]$/.test(l)) { out.push(enquiry(ENQUIRE[l.slice(10, -1)])); i++; }
     else if (l.startsWith('## ')) { heads.push(l.slice(3)); out.push(`<h2 id="s${heads.length}">${inline(l.slice(3))}</h2>`); i++; }
     else if (l.startsWith('### ')) { out.push(`<h3>${inline(l.slice(4))}</h3>`); i++; }
     else if (/^- /.test(l)) { [got, i] = run(i, /^- /); out.push(`<ul>${got.map(x => `<li>${inline(x.slice(2))}</li>`).join('')}</ul>`); }

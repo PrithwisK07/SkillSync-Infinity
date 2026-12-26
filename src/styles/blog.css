@@ -222,7 +222,7 @@ img.art.ld{opacity:1}
 .offer h3{margin:4px 0 12px;font-size:20px}
 .offer small{font:400 24px var(--script);color:var(--purple)}
 .offer p{margin:0 0 16px;color:var(--mute);font-size:14px}
-.prose .offer{margin:34px 0}
+.prose .offer{margin:34px 0}.prose .offer .pill:not(:last-child){margin:0 4px 8px 0}
 .prose .offer a{color:#fff;text-decoration:none}.prose .offer a:hover{color:var(--ink)}
 .after{border-top:1px solid var(--line);padding-block:48px 60px}
 .after h2{font-size:34px;margin-bottom:26px}
