@@ -1,7 +1,7 @@
 // @ts-nocheck
 /* The HTML of the course cards and of one course's page. Plain strings with no browser code, so the same design is
    drawn in the browser by the /courses engine and on the server by /course/<slug>, /skill-sprints and /pay-after-placement. */
-import { COURSES, COURSE_LINKS, batchNote, type Course } from "@/data/courses";
+import { COURSES, COURSE_LINKS, batchNote, longDate, upcomingBatch, type Course } from "@/data/courses";
 import { TOOL_ICONS } from "@/data/tool-icons";
 
 const L = COURSE_LINKS;
@@ -149,7 +149,8 @@ const LOGO = '<svg viewBox="0 0 32 24" aria-hidden="true"><image href="/brand/lo
 export function buyHtml(c) {
   const [hn, hl] = hoursBits(c.hours), nm = c.mods.length;
   const modWord = 'modules';
-  const facts = [fi('screen', c.fmt), c.level && fi('cap', c.level), fi('award', c.cert), batchNote(c) && fi('cal', batchNote(c)), ...(c.facts || []).map(t => fi('check', t))].filter(Boolean).join('');
+  const full = c.page;
+  const facts = [!full && fi('screen', c.fmt), !full && c.level && fi('cap', c.level), !full && fi('award', c.cert), batchNote(c) && fi('cal', batchNote(c)), ...((full ? full.side : c.facts) || []).map(t => fi('check', t))].filter(Boolean).join('');
   const save = c.feeWas ? `<s>${esc(c.feeWas)}</s><em>${esc(c.save || '')}</em>` : '';
   return `<aside class="buy">
     <div class="buycard"><span class="lab">Course fee</span>
@@ -161,8 +162,8 @@ export function buyHtml(c) {
       <button class="pill outline wide" type="button" data-brochure="${esc(c.title)}" data-link="${esc(c.brochure || L.brochure || '')}">${DL_ICON}Download brochure</button>
     </div>
     ${c.proj ? `<div class="sideblk"><h3>Project</h3><p>${esc(c.proj)}</p></div>` : ''}
-    ${c.who?.length ? `<div class="sideblk"><h3>Who it’s for</h3><ul>${c.who.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
-    ${c.prereq ? `<div class="sideblk"><h3>Prerequisites</h3><p>${esc(c.prereq)}</p></div>` : ''}
+    ${!full && c.who?.length ? `<div class="sideblk"><h3>Who it’s for</h3><ul>${c.who.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
+    ${!full && c.prereq ? `<div class="sideblk"><h3>Prerequisites</h3><p>${esc(c.prereq)}</p></div>` : ''}
     ${c.tools?.length ? `<div class="sideblk"><h3>Tools you’ll use</h3><div class="tools">${c.tools.map(t => `<span>${logo(t)}${esc(t)}</span>`).join('')}</div></div>` : ''}
   </aside>`;
 }
@@ -170,6 +171,19 @@ export function buyHtml(c) {
 /** The buttons fixed to the bottom of the screen on phones. */
 export const dockHtml = c => `<div class="dock"><a class="pill wa" href="${ask(c)}" target="_blank" rel="noopener">${WA_ICON}Ask on WhatsApp</a><a class="pill purple" href="${callUrl}" target="_blank" rel="noopener">${CALL_ICON}Book a call</a></div>`;
 export const byHtml = `<div class="by"><i>${LOGO}</i><span>A course by <b>SkillSync Infinity</b></span></div>`;
+
+/** The sections of a course that has a fuller page (FullPage in courses.ts). */
+function fullParts(c, mods) {
+  const text = p => esc(p).replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
+  const b = upcomingBatch(c);
+  const rows = c.page.glance.map(([k, v]) => [k, k === 'Next batch' ? b && longDate(b.start) : v]).filter(r => r[1]);
+  const glance = `<section class="blk"><h2>At a glance</h2><table class="glance"><tbody>${rows.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table></section>`;
+  return glance + c.page.parts.map(s =>
+    s.list === 'mods' ? `<section class="blk" id="curr">${mods(s.h)}</section>`
+    : s.list === 'out' ? `<section class="blk"><h2>${esc(s.h)}</h2>${learnHtml(c)}</section>`
+    : `<section class="blk words"><h2>${esc(s.h)}</h2>${s.p.map(p => `<p>${text(p)}</p>`).join('')}</section>`).join('\n    ');
+}
+const learnHtml = c => `<ul class="learn2">${c.out.map(o => `<li>${esc(o)}</li>`).join('')}</ul>`;
 
 /** The whole detail view of one course, as HTML. Drawn by /courses#slug in the browser and by /course/<slug> on the server. */
 export function detailHtml(c) {
@@ -185,17 +199,17 @@ export function detailHtml(c) {
       const head = `<span class="n">${num(i)}</span><b>${esc(m[0])}</b>${subs ? `<small>${subs} ${subs === 1 ? 'topic' : 'topics'}</small>` : ''}`;
       return g + (subs ? `<details class="mod" ${i === 0 ? 'open' : ''}><summary>${head}</summary><ul>${m[1].map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>` : `<div class="mod flat"><summary>${head}</summary></div>`);
     }).join('');
-    curriculum = `<div class="hrow"><h2>Course contents</h2><button type="button" class="link" id="toggle">Expand all</button></div>${rows}`;
+    curriculum = h => `<div class="hrow"><h2>${esc(h)}</h2><button type="button" class="link" id="toggle">Expand all</button></div>${rows}`;
   }
   const main = `<div class="main">
     ${c.placeholder ? '<p class="notice">Layout preview: some details on this page are placeholders.</p>' : ''}
-    <section class="blk"><h2>What you’ll learn</h2><ul class="learn2">${c.out.map(o => `<li>${esc(o)}</li>`).join('')}</ul></section>
-    <section class="blk" id="curr">${curriculum}</section>
+    ${c.page ? fullParts(c, curriculum) : `<section class="blk"><h2>What you’ll learn</h2>${learnHtml(c)}</section>
+    <section class="blk" id="curr">${curriculum('Course contents')}</section>`}
     ${c.roles?.length ? `<section class="blk"><h2>Where it can lead</h2><div class="roles">${c.roles.map(r => `<span>${esc(r)}</span>`).join('')}</div><p class="fine">Roles this course prepares you for. It is not a job guarantee.</p></section>` : ''}
     <section class="blk faq"><h2>Common questions</h2>${c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
   </div>`;
 
-  const desc = c.kind === 'sprint' || c.kind === 'long' ? `${c.tag} Taught live online by an industry trainer, with a SkillSync Infinity certificate at the end.` : c.tag;
+  const desc = c.page ? c.page.intro : c.kind === 'sprint' || c.kind === 'long' ? `${c.tag} Taught live online by an industry trainer, with a SkillSync Infinity certificate at the end.` : c.tag;
   const cover = `<div class="cover">${art(c)}<div class="tags"><span>Live online</span><span>${esc(short(c.cat))}</span><span>Certificate included</span></div></div>`;
   const lead = `${cover}<div class="lead">${byHtml}<h1>${esc(c.title)}</h1><p class="stand">${esc(desc)}</p></div>`;
   const mainFull = main.replace('<div class="main">', '<div class="main">' + lead);

@@ -23,8 +23,20 @@ export interface Batch {
   asOf: string;
 }
 
-const longDate = (iso: string) =>
+export const longDate = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+/* Optional: a fuller course page. `parts` are its sections in order: paragraphs (a link is [words](/path)), or one of the
+   course's own lists. `glance` is the facts table; its "Next batch" row takes the date from `batch` and drops off with it.
+   What the table and the sections say is left out of the price column, which then lists only `side`. */
+export interface FullPage {
+  title: string;
+  description: string;
+  intro: string;
+  glance: [label: string, value: string][];
+  side: string[];
+  parts: { h: string; p?: string[]; list?: "mods" | "out" }[];
+}
 
 export const upcomingBatch = (c: Course): Batch | null =>
   c.batch && Date.now() < Date.parse(`${c.batch.start}T00:00:00+05:30`) ? c.batch : null;
@@ -50,6 +62,50 @@ export const COURSES_SOON: CourseSoon[] = [
     note: "A longer programme on the way. Join the waitlist for early-bird pricing.",
   },
 ];
+const FOUNDER_FEE = "₹62,000";
+const FOUNDER_FEE_WAS = "₹90,000";
+const FOUNDER_MONTHLY = "₹10,334";
+const founderPage: FullPage = {
+  title: "Entrepreneurship Course with 1-on-1 Mentorship and AI, 15 Weeks",
+  description: `A 15-week live online entrepreneurship course with 1-on-1 mentorship. Validate your idea, win customers and automate with AI. Fee: ${FOUNDER_FEE}.`,
+  intro: `The Entrepreneurship & AI Accelerator is a 15-week live online programme for founders and small business owners. You get private mentor sessions and live group sessions, and you work on your own business idea throughout. The fee is ${FOUNDER_FEE}.`,
+  glance: [
+    ["Duration", "15 weeks"],
+    ["Format", "Live online: private mentor sessions plus live group sessions"],
+    ["Weekly time", "One session or class, plus 4 to 6 hours of work on your business"],
+    ["Fee", `${FOUNDER_FEE} (regular fee ${FOUNDER_FEE_WAS})`],
+    ["Instalments", `About ${FOUNDER_MONTHLY} a month for 6 months, with no interest or processing fee`],
+    ["Next batch", ""],
+    ["Level", "Intermediate"],
+    ["Certificate", "Founder certificate with a unique ID"],
+  ],
+  side: ["Templates included"],
+  parts: [
+    {
+      h: "How does the 1-on-1 mentorship work?",
+      p: [
+        "You meet your mentor in regular private sessions across the 15 weeks. Live group sessions run alongside them. Between sessions, you spend 4 to 6 hours a week applying the work to your own business, using the templates included in the fee.",
+        "The mentor also gives feedback on your pitch deck, and you practise sales calls through role-play.",
+      ],
+    },
+    { h: "What will you work on?", list: "mods" },
+    { h: "What will you have by the end?", list: "out" },
+    {
+      h: "Who is it for?",
+      p: [
+        "It suits early-stage founders, small business owners, professionals starting a business on their own, and D2C and service brands. You need some work or business experience, a business idea you are committed to building, and time every week.",
+        "If you want a marketing job rather than your own business, look at [AI Digital Marketer](/course/ai-digital-marketer) instead.",
+      ],
+    },
+    {
+      h: "What does it cost?",
+      p: [
+        `The fee is ${FOUNDER_FEE}, reduced from the regular ${FOUNDER_FEE_WAS}. You can also pay about ${FOUNDER_MONTHLY} a month for 6 months, directly to SkillSync Infinity, with no interest or processing fee. The fee covers mentorship, live classes, templates and the certificate.`,
+      ],
+    },
+  ],
+};
+
 export const COURSES: Course[] = [
   {
     slug: "digital-marketing-ai",
@@ -270,13 +326,13 @@ export const COURSES: Course[] = [
           "Market research with Perplexity and Claude",
           "Financial projections and pricing",
           "Customer journey mapping",
-          "AI-generated SOPs",
+          "AI-generated standard operating procedures (SOPs)",
         ],
       ],
       [
         "Module 2: The acquisition engine, a digital deep dive",
         [
-          "CAC, LTV and ROAS",
+          "Customer acquisition cost (CAC), lifetime value (LTV) and return on ad spend (ROAS)",
           "Designing Meta and Google Ads systems",
           "SEO foundations",
           "Automated ManyChat DM funnels",
@@ -302,31 +358,34 @@ export const COURSES: Course[] = [
       "Professionals starting a business solo",
       "D2C and service brands",
     ],
-    prereq: "An entrepreneurial mindset, some work or business experience, and a weekly commitment",
+    prereq: "Some work or business experience, a business idea you are committed to building, and time every week",
     facts: [
       "One session or class, plus 4–6 hours of implementation a week",
       "Templates included",
       "Founder certificate with a unique ID",
     ],
     faq: [
+      ["Is this a 1-on-1 course or a group course?", "It is both. You get private sessions with a mentor, plus live group sessions."],
       ["Do I need an existing business?", "No, but you need a business idea you are committed to building."],
-      ["How does the mentorship work?", "Regular private sessions across 15 weeks, plus live group sessions."],
+      ["Which AI and marketing tools will I use?", "Perplexity, Claude, Meta Ads, Google Ads, ManyChat and Zapier."],
+      ["How much time does it take each week?", "One session or class, plus 4 to 6 hours of work on your business."],
       [
         "Will I get funding?",
-        "Module 3 covers fundraising readiness and the mentor gives deck feedback. Investment is not promised.",
+        "Module 3 covers fundraising readiness, and the mentor gives feedback on your deck. Investment is not promised.",
       ],
-      ["What does the fee include?", "Mentorship, live classes, templates and the certificate."],
+      ["Is it online or in a classroom?", "Every session is live online."],
     ],
-    fee: "₹62,000",
-    feeShort: "₹62,000",
-    feeNote: "Regular fee ₹90,000 (31% off). Or about ₹10,334 a month for 6 months, paid to SkillSync Infinity with no interest or processing fee. Limited seats per cohort.",
+    page: founderPage,
+    fee: FOUNDER_FEE,
+    feeShort: FOUNDER_FEE,
+    feeNote: `Regular fee ${FOUNDER_FEE_WAS} (31% off). Or about ${FOUNDER_MONTHLY} a month for 6 months, paid to SkillSync Infinity with no interest or processing fee. Limited seats per cohort.`,
     hours: "15 weeks",
     fmt: "Live online, private mentor sessions plus live group sessions",
     level: "Intermediate",
     badge: "1-on-1 mentorship",
     cert: "Founder certificate with a unique ID",
     feeNum: 62000,
-    feeWas: "₹90,000",
+    feeWas: FOUNDER_FEE_WAS,
     save: "Save 31%",
     batch: { start: "2027-01-15", seatsLeft: 2, asOf: "2026-12-23" },
   },

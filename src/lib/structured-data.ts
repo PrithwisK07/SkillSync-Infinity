@@ -217,7 +217,7 @@ export function coursePage(c: Course) {
     "@type": "Course",
     "@id": courseId(c),
     name: c.title,
-    description: c.tag,
+    description: c.page?.intro ?? c.tag,
     url: absoluteUrl(`/course/${c.slug}`),
     image: absoluteUrl("/og/courses.jpg"),
     inLanguage: "en-IN",
