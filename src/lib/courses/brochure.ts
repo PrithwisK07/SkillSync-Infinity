@@ -1,5 +1,6 @@
 /* The "Download brochure" popup: asks for name, number, email and who the person is, sends it to the team
    through the same /api/contact route as the contact form, then hands over the brochure (or says it is on its way). */
+import { fillTime } from "@/lib/shared/fill-time";
 import { track } from "@/lib/track";
 import { validate, WHO_OPTIONS, type ContactPayload } from "@/lib/contact/schema";
 
@@ -13,6 +14,7 @@ const esc = (s: string) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"
 
 export function openBrochure(o: Opts) {
   document.getElementById("broDlg")?.remove();
+  const opened = performance.now();
   const prev = document.activeElement as HTMLElement | null;
   const dlg = document.createElement("dialog");
   dlg.id = "broDlg";
@@ -36,7 +38,7 @@ export function openBrochure(o: Opts) {
         ${WHO_OPTIONS.map((w, i) => `<label class="bro-chip"><input type="radio" name="who" value="${esc(w)}"${i === 0 ? " required" : ""}><span>${esc(w)}</span></label>`).join("")}
         <small id="e-who" class="bro-e" role="alert"></small>
       </fieldset>
-      <input class="bro-trap" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input class="bro-trap" name="ssi_ref" tabindex="-1" autocomplete="off" data-1p-ignore data-lpignore="true" data-bwignore aria-hidden="true">
       <label class="bro-c"><input type="checkbox" name="consent"><span>I agree to the <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a> and to being contacted about this course.</span></label>
       <small id="e-consent" class="bro-e" role="alert"></small>
       <p class="bro-err" role="alert" hidden></p>
@@ -84,7 +86,7 @@ export function openBrochure(o: Opts) {
       program: o.title,
       message: `Brochure request: ${o.title}`,
       consent: d.get("consent") === "on",
-      trap: val("company_site"),
+      trap: val("ssi_ref"),
       page: location.pathname + location.hash,
       campaign: "brochure-popup",
     };
@@ -103,7 +105,8 @@ export function openBrochure(o: Opts) {
     go.classList.add("busy");
     go.querySelector("span")!.textContent = "Sending";
     try {
-      const r = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+      const took = await fillTime(opened);
+      const r = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...payload, took }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || j.ok === false) {
         if (j.errors) { Object.entries(j.errors as Record<string, string>).forEach(([k, v]) => say(k, v)); throw new Error("fix"); }

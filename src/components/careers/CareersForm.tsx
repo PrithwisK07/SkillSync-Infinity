@@ -1,5 +1,6 @@
 "use client";
 
+import { fillTime } from "@/lib/shared/fill-time";
 import { track } from "@/lib/track";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent, ReactNode } from "react";
@@ -132,6 +133,10 @@ export default function CareersForm() {
   const [failCode, setFailCode] = useState("");
   const thanks = useRef<HTMLHeadingElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
+  const opened = useRef(0);
+  useEffect(() => {
+    opened.current = performance.now();
+  }, []);
 
   /* An opening or area card elsewhere on the page picks the role here; /careers?area=tech does too. */
   useEffect(() => {
@@ -251,6 +256,7 @@ export default function CareersForm() {
     setFailCode("");
     setStatus("sending");
     try {
+      fd.append("took", String(await fillTime(opened.current)));
       const { status: code, data } = await post(fd, setProgress);
       if (code >= 200 && code < 300 && data.ok) {
         setStatus("done"); track("job_application", { form: "careers" });
@@ -441,7 +447,7 @@ export default function CareersForm() {
       <div className="trap" aria-hidden="true">
         <label>
           Leave this empty
-          <input type="text" name="website_url" tabIndex={-1} autoComplete="off" value={v.trap} onChange={e => set("trap", e.target.value)} />
+          <input type="text" name="ssi_ref" tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore="true" data-bwignore value={v.trap} onChange={e => set("trap", e.target.value)} />
         </label>
       </div>
 

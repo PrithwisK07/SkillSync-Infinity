@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { clean, validate, ENQUIRY_TYPES } from "@/lib/contact/schema";
-import { SITE_URL } from "@/lib/site";
+import { clean, phoneDigits, validate, ENQUIRY_TYPES } from "@/lib/contact/schema";
+import { fillTime, limiter, readBody, sameOrigin, sheetSafe } from "@/lib/shared/form-guard";
 
 /* The contact form posts here. The browser never sees where leads go.
    Set these in the host's environment (Hostinger: Websites > Environment variables), then redeploy:
@@ -14,47 +14,33 @@ export const dynamic = "force-dynamic";
 const json = (body: Record<string, unknown>, status = 200) =>
   NextResponse.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
-/* A small in-memory limiter: 5 enquiries per visitor per 10 minutes. Resets on restart, which is fine for a spam brake. */
-const hits = new Map<string, number[]>();
-function limited(ip: string): boolean {
-  const now = Date.now();
-  const recent = (hits.get(ip) || []).filter(t => now - t < 10 * 60_000);
-  recent.push(now);
-  hits.set(ip, recent);
-  if (hits.size > 5000) for (const [k, v] of hits) if (!v.some(t => now - t < 10 * 60_000)) hits.delete(k);
-  return recent.length > 5;
-}
-
-const sameOrigin = (req: Request) => {
-  const origin = req.headers.get("origin");
-  if (!origin) return true;
-  try {
-    const o = new URL(origin).host;
-    return o === new URL(SITE_URL).host || o === req.headers.get("host");
-  } catch {
-    return false;
-  }
-};
+/* Real enquiries stay far below these. A visitor who is refused is shown WhatsApp and email instead. */
+const allow = limiter({ person: 5, network: 40, total: 60, day: 400 });
+const BODY_MAX = 32 * 1024;
 
 export async function POST(req: Request) {
   if (!sameOrigin(req)) return json({ ok: false, code: "origin" }, 403);
 
   let raw: unknown;
   try {
-    raw = await req.json();
+    const body = await readBody(req, BODY_MAX);
+    if (!body) return json({ ok: false, code: "too_big" }, 413);
+    raw = JSON.parse(body.toString("utf8"));
   } catch {
     return json({ ok: false, code: "bad_json" }, 400);
   }
-  const p = clean((raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>);
+  const sent = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>;
+  const p = clean(sent);
 
-  // A bot filled the hidden field: look successful, send nothing.
-  if (p.trap) return json({ ok: true });
+  // A bot filled the hidden field, or answered faster than our form ever sends: look successful, send nothing.
+  const speed = fillTime(sent.took);
+  if (p.trap || speed === "fast") return json({ ok: true });
 
   const errors = validate(p);
   if (Object.keys(errors).length) return json({ ok: false, code: "invalid", errors }, 422);
 
-  const ip = (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
-  if (limited(ip)) return json({ ok: false, code: "slow_down" }, 429);
+  if (speed === "missing") return json({ ok: false, code: "reload" }, 400);
+  if (!allow(req, phoneDigits(p.phone), p.email)) return json({ ok: false, code: "slow_down" }, 429);
 
   const kind = ENQUIRY_TYPES.find(t => t.id === p.type)?.label || p.type;
   const lines: [string, string | undefined][] = [
@@ -107,14 +93,14 @@ export async function POST(req: Request) {
         body: JSON.stringify({
           token: process.env.LEADS_SHEET_TOKEN || "",
           form: `Contact: ${kind}`,
-          name: p.name,
-          phone: p.phone,
-          email: p.email,
-          program: p.program || p.services?.join(", ") || p.topic || "",
+          name: sheetSafe(p.name),
+          phone: sheetSafe(p.phone),
+          email: sheetSafe(p.email),
+          program: sheetSafe(p.program || p.services?.join(", ") || p.topic || ""),
           goal: p.who || p.budget || "",
-          message: [p.message, p.company && `Company: ${p.company}`, p.website && `Site: ${p.website}`, p.callTime && `Call: ${p.callTime}`].filter(Boolean).join("\n"),
-          page: p.page,
-          campaign: p.campaign,
+          message: sheetSafe([p.message, p.company && `Company: ${p.company}`, p.website && `Site: ${p.website}`, p.callTime && `Call: ${p.callTime}`].filter(Boolean).join("\n")),
+          page: sheetSafe(p.page || ""),
+          campaign: sheetSafe(p.campaign || ""),
         }),
         redirect: "follow",
         signal: AbortSignal.timeout(10_000),

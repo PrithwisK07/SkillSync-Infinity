@@ -49,11 +49,12 @@ export function resumeProblem(file: { name: string; size: number }): string | nu
   return null;
 }
 
-/** The server also checks the first bytes, so a renamed file cannot slip through as a resume. */
-export function resumeLooksReal(ext: ResumeExt, head: Uint8Array): boolean {
+/** The server also checks the contents, so a renamed file cannot slip through as a resume. */
+export function resumeLooksReal(ext: ResumeExt, bytes: Buffer): boolean {
+  const head = bytes.subarray(0, 2048);
   const at = (...b: number[]) => b.every((v, i) => head[i] === v);
   if (ext === "pdf") return new TextDecoder("latin1").decode(head.slice(0, 1024)).includes("%PDF-");
-  if (ext === "docx") return at(0x50, 0x4b, 0x03, 0x04);
+  if (ext === "docx") return at(0x50, 0x4b, 0x03, 0x04) && bytes.includes("word/"); // a zip with a Word document in it
   return at(0xd0, 0xcf, 0x11, 0xe0, 0xa1, 0xb1, 0x1a, 0xe1); // legacy .doc
 }
 
@@ -82,9 +83,11 @@ export interface ApplicationPayload {
 export type FieldErrors = Partial<Record<keyof ApplicationPayload, string>>;
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+/* a web address where a name should be: "B.Com" and "Dr." are fine */
+const LINK = /:\/\/|www\.|[<>]|[a-z0-9-]{3,}\.(com|net|org|info|biz|io|co|in|ru|xyz|top|site|online|shop|link|click)\b/i;
 export const areaLabel = (id: string) => AREAS.find(a => a.id === id)?.label || id;
 
-function phoneDigits(raw: string): string {
+export function phoneDigits(raw: string): string {
   const d = raw.replace(/\D/g, "");
   if (d.length === 12 && d.startsWith("91")) return d.slice(2);
   if (d.length === 11 && d.startsWith("0")) return d.slice(1);
@@ -98,6 +101,7 @@ export function validate(p: Partial<ApplicationPayload>): FieldErrors {
   const name = (p.name || "").trim();
   if (name.length < 2) e.name = "Please tell us your name.";
   else if (name.length > 80) e.name = "That name is too long.";
+  else if (LINK.test(name)) e.name = "Please enter just your name, without a link.";
 
   const digits = phoneDigits(p.phone || "");
   if (!digits) e.phone = "Add the number we can call or WhatsApp.";

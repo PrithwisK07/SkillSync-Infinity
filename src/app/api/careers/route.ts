@@ -4,6 +4,7 @@ import {
   RESUME_MAX_BYTES,
   areaLabel,
   clean,
+  phoneDigits,
   prettySize,
   resumeExt,
   resumeLooksReal,
@@ -11,7 +12,8 @@ import {
   validate,
   type ApplicationPayload,
 } from "@/lib/careers/schema";
-import { CONTACT, SITE_URL } from "@/lib/site";
+import { fillTime, limiter, readBody, sameOrigin, sheetSafe } from "@/lib/shared/form-guard";
+import { CONTACT } from "@/lib/site";
 
 /* The careers form posts here (multipart: the answers plus the resume file). The applicant's details and CV
    are emailed to the team from the server, so no key or password ever reaches the browser.
@@ -30,27 +32,8 @@ export const dynamic = "force-dynamic";
 const json = (body: Record<string, unknown>, status = 200) =>
   NextResponse.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
-/* 3 applications per visitor per 10 minutes. In memory, resets on restart, which is fine as a spam brake. */
-const hits = new Map<string, number[]>();
-function limited(ip: string): boolean {
-  const now = Date.now();
-  const recent = (hits.get(ip) || []).filter(t => now - t < 10 * 60_000);
-  recent.push(now);
-  hits.set(ip, recent);
-  if (hits.size > 5000) for (const [k, v] of hits) if (!v.some(t => now - t < 10 * 60_000)) hits.delete(k);
-  return recent.length > 3;
-}
-
-const sameOrigin = (req: Request) => {
-  const origin = req.headers.get("origin");
-  if (!origin) return true;
-  try {
-    const o = new URL(origin).host;
-    return o === new URL(SITE_URL).host || o === req.headers.get("host");
-  } catch {
-    return false;
-  }
-};
+/* Real applications stay far below these. An applicant who is refused is shown our email and WhatsApp instead. */
+const allow = limiter({ person: 3, network: 20, total: 30, day: 200 });
 
 const esc = (s: string) => s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] as string);
 const safeName = (s: string) => s.replace(/[^\w.\- ]+/g, "_").replace(/\s+/g, " ").trim().slice(0, 80) || "resume";
@@ -86,20 +69,20 @@ function readFields(fd: FormData): Partial<ApplicationPayload> {
 export async function POST(req: Request) {
   if (!sameOrigin(req)) return json({ ok: false, code: "origin" }, 403);
 
-  // Refuse an oversized body before reading it (the file limit plus room for the other fields).
-  const declared = Number(req.headers.get("content-length") || 0);
-  if (declared > RESUME_MAX_BYTES + 256 * 1024) return json({ ok: false, code: "too_big", errors: { resume: `The file is over ${prettySize(RESUME_MAX_BYTES)}.` } }, 413);
-
+  // Stop reading an oversized body (the file limit plus room for the other fields).
   let fd: FormData;
   try {
-    fd = await req.formData();
+    const body = await readBody(req, RESUME_MAX_BYTES + 256 * 1024);
+    if (!body) return json({ ok: false, code: "too_big", errors: { resume: `The file is over ${prettySize(RESUME_MAX_BYTES)}.` } }, 413);
+    fd = await new Response(new Uint8Array(body), { headers: { "Content-Type": req.headers.get("content-type") || "" } }).formData();
   } catch {
     return json({ ok: false, code: "bad_form" }, 400);
   }
   const p = clean(readFields(fd));
 
-  // A bot filled the hidden field: look successful, send nothing.
-  if (p.trap) return json({ ok: true });
+  // A bot filled the hidden field, or answered faster than our form ever sends: look successful, send nothing.
+  const speed = fillTime(fd.get("took"));
+  if (p.trap || speed === "fast") return json({ ok: true });
 
   const errors: Record<string, string | undefined> = { ...validate(p) };
 
@@ -113,13 +96,13 @@ export async function POST(req: Request) {
     else {
       ext = resumeExt(file.name);
       bytes = Buffer.from(await file.arrayBuffer());
-      if (!ext || !resumeLooksReal(ext, bytes.subarray(0, 2048))) errors.resume = "That file doesn’t look like a real PDF, DOC or DOCX. Please export it again and retry.";
+      if (!ext || !resumeLooksReal(ext, bytes)) errors.resume = "That file doesn’t look like a real PDF, DOC or DOCX. Please export it again and retry.";
     }
   }
   if (Object.values(errors).some(Boolean) || !bytes || !ext || !(file instanceof File)) return json({ ok: false, code: "invalid", errors }, 422);
 
-  const ip = (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
-  if (limited(ip)) return json({ ok: false, code: "slow_down" }, 429);
+  if (speed === "missing") return json({ ok: false, code: "reload" }, 400);
+  if (!allow(req, phoneDigits(p.phone), p.email)) return json({ ok: false, code: "slow_down" }, 429);
 
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
@@ -187,16 +170,16 @@ export async function POST(req: Request) {
       body: JSON.stringify({
         token: process.env.LEADS_SHEET_TOKEN || "",
         form: `Careers: ${area}`,
-        name: p.name,
-        phone: p.phone,
-        email: p.email,
-        program: p.position || area,
+        name: sheetSafe(p.name),
+        phone: sheetSafe(p.phone),
+        email: sheetSafe(p.email),
+        program: sheetSafe(p.position || area),
         goal: p.experience,
-        message: [p.note, p.link && `Link: ${p.link}`, p.subject && `Teach: ${p.subject}`, p.college && `College: ${p.college} ${p.gradYear}`, p.role && `Role: ${p.role}`, p.tools.length && `Tools: ${p.tools.join(", ")}`, `Resume: ${safeName(file.name)} (emailed)`]
+        message: sheetSafe([p.note, p.link && `Link: ${p.link}`, p.subject && `Teach: ${p.subject}`, p.college && `College: ${p.college} ${p.gradYear}`, p.role && `Role: ${p.role}`, p.tools.length && `Tools: ${p.tools.join(", ")}`, `Resume: ${safeName(file.name)} (emailed)`]
           .filter(Boolean)
-          .join("\n"),
-        page: p.page,
-        campaign: p.campaign,
+          .join("\n")),
+        page: sheetSafe(p.page),
+        campaign: sheetSafe(p.campaign),
       }),
       redirect: "follow",
       signal: AbortSignal.timeout(8_000),

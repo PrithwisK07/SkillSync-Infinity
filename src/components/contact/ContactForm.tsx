@@ -1,5 +1,6 @@
 "use client";
 
+import { fillTime } from "@/lib/shared/fill-time";
 import { track } from "@/lib/track";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent, ReactNode } from "react";
@@ -132,6 +133,10 @@ export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
   const thanks = useRef<HTMLHeadingElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
+  const opened = useRef(0);
+  useEffect(() => {
+    opened.current = performance.now();
+  }, []);
 
   /* links like /contact?type=agency or /contact?program=Data%20Science open the form already pointed the right way */
   useEffect(() => {
@@ -193,10 +198,11 @@ export default function ContactForm() {
     const q = new URLSearchParams(location.search);
     const campaign = ["utm_source", "utm_medium", "utm_campaign"].map(k => q.get(k)).filter(Boolean).join(" / ");
     try {
+      const took = await fillTime(opened.current);
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...v, page: location.pathname, campaign }),
+        body: JSON.stringify({ ...v, page: location.pathname, campaign, took }),
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
@@ -366,7 +372,7 @@ export default function ContactForm() {
       <div className="trap" aria-hidden="true">
         <label>
           Leave this empty
-          <input type="text" name="website_url" tabIndex={-1} autoComplete="off" value={v.trap} onChange={e => set("trap", e.target.value)} />
+          <input type="text" name="ssi_ref" tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore="true" data-bwignore value={v.trap} onChange={e => set("trap", e.target.value)} />
         </label>
       </div>
 

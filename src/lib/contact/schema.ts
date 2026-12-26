@@ -43,6 +43,8 @@ export interface ContactPayload {
 export type FieldErrors = Partial<Record<keyof ContactPayload, string>>;
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+/* a web address where a name should be: "B.Com" and "Dr." are fine */
+const LINK = /:\/\/|www\.|[<>]|[a-z0-9-]{3,}\.(com|net|org|info|biz|io|co|in|ru|xyz|top|site|online|shop|link|click)\b/i;
 
 /** Digits only, dropping a leading +91 / 91 / 0 so "+91 98673 94303" and "098673 94303" compare the same. */
 export function phoneDigits(raw: string): string {
@@ -60,6 +62,7 @@ export function validate(p: Partial<ContactPayload>): FieldErrors {
   const name = (p.name || "").trim();
   if (name.length < 2) e.name = "Please tell us your name.";
   else if (name.length > 80) e.name = "That name is too long.";
+  else if (LINK.test(name)) e.name = "Please enter just your name, without a link.";
 
   const digits = phoneDigits(p.phone || "");
   if (!digits) e.phone = "Add the number we can call or WhatsApp.";
@@ -88,7 +91,8 @@ export function validate(p: Partial<ContactPayload>): FieldErrors {
 
 /** The server's clean copy: only known fields, trimmed, capped. Anything else the browser sent is dropped. */
 export function clean(p: Partial<ContactPayload>): ContactPayload {
-  const s = (v: unknown, n = 200) => (typeof v === "string" ? v.trim().slice(0, n) : "");
+  /* one line unless told otherwise: stray line breaks cannot reach an email header */
+  const s = (v: unknown, n = 200, multi = false) => (typeof v === "string" ? (multi ? v : v.replace(/\s+/g, " ")).trim().slice(0, n) : "");
   const list = (v: unknown, allowed: string[]) => (Array.isArray(v) ? v.filter((x): x is string => typeof x === "string" && allowed.includes(x)) : []);
   const type: EnquiryType = p.type === "agency" || p.type === "other" ? p.type : "course";
   return {
@@ -96,7 +100,7 @@ export function clean(p: Partial<ContactPayload>): ContactPayload {
     name: s(p.name, 80),
     phone: s(p.phone, 24),
     email: s(p.email, 120),
-    message: s(p.message, 2000),
+    message: s(p.message, 2000, true),
     consent: p.consent === true,
     program: s(p.program),
     who: WHO_OPTIONS.includes(s(p.who)) ? s(p.who) : "",
