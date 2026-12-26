@@ -36,13 +36,14 @@ function read(): First | null {
     const f = JSON.parse(localStorage.getItem(KEY) || "null");
     const age = Date.now() - f?.t;
     if (age >= 0 && age < KEEP_MS) return { t: f.t, ref: tidy(f.ref, 80, "()"), utm: tidy(f.utm, 220, "=&"), landing: tidy(f.landing, 100, "/%") };
+    localStorage.removeItem(KEY); // too old, so it does not stay in the browser
   } catch {
     /* storage blocked or unreadable */
   }
   return memory;
 }
 
-/** Called once per page load. Does nothing if the first visit is already known. */
+/** Called once per page load. Deletes a record older than 90 days; does nothing else if the first visit is already known. */
 export function rememberFirstSource() {
   if (window.top !== window || read()) return; // the home page shows other pages in iframes: those are not visits
   let ref = "";
