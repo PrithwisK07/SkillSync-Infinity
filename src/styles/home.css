@@ -504,6 +504,7 @@ html.held{overflow:hidden}
 .ft :is(a,button,input:not([type=checkbox])):focus-visible,.ft-agree input:focus-visible+i{outline:2px solid #17161b;outline-offset:3px}
 .ft-agree button{border:0;border-radius:99px;padding:13px 22px;background:#17161b;color:#fff;font:600 14px var(--sans);cursor:pointer;transition:background .25s,color .25s}
 .ft-agree button:hover{background:#dff562;color:#17161b}
+.ft-note{margin-top:14px!important;font:500 13px/1.5 var(--sans);color:#4b4460}
 .ft-msg{margin-top:12px!important;min-height:1.5em;font:600 13px/1.5 var(--sans);color:#3d22a8}
 .ft-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .ft-col h3{font:500 clamp(18px,1.5vw,24px)/1.25 var(--sans);letter-spacing:-.01em}

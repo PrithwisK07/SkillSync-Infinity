@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { clean, phoneDigits, validate, ENQUIRY_TYPES } from "@/lib/contact/schema";
-import { fillTime, limiter, readBody, sameOrigin, sheetSafe } from "@/lib/shared/form-guard";
+import { deliver } from "@/lib/shared/deliver";
+import { fillTime, limiter, readBody, sameOrigin } from "@/lib/shared/form-guard";
 
 /* The contact form posts here. The browser never sees where leads go.
    Set these in the host's environment (Hostinger: Websites > Environment variables), then redeploy:
@@ -62,55 +63,22 @@ export async function POST(req: Request) {
   ];
   const fields = Object.fromEntries(lines.filter(([, v]) => v));
 
-  const key = process.env.WEB3FORMS_ACCESS_KEY;
-  const sheet = process.env.LEADS_SHEET_URL;
-  if (!key && !sheet) return json({ ok: false, code: "not_configured" }, 503);
-
-  const jobs: Promise<boolean>[] = [];
-  if (key) {
-    jobs.push(
-      fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          access_key: key,
-          subject: `${kind}: ${p.name} (SkillSync website)`,
-          from_name: "SkillSync website",
-          replyto: p.email || undefined,
-          ...fields,
-        }),
-        signal: AbortSignal.timeout(10_000),
-      })
-        .then(async r => r.ok && (await r.json().catch(() => ({}))).success !== false)
-        .catch(() => false),
-    );
-  }
-  if (sheet) {
-    jobs.push(
-      fetch(sheet, {
-        method: "POST",
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify({
-          token: process.env.LEADS_SHEET_TOKEN || "",
-          form: `Contact: ${kind}`,
-          name: sheetSafe(p.name),
-          phone: sheetSafe(p.phone),
-          email: sheetSafe(p.email),
-          program: sheetSafe(p.program || p.services?.join(", ") || p.topic || ""),
-          goal: p.who || p.budget || "",
-          message: sheetSafe([p.message, p.company && `Company: ${p.company}`, p.website && `Site: ${p.website}`, p.callTime && `Call: ${p.callTime}`].filter(Boolean).join("\n")),
-          page: sheetSafe(p.page || ""),
-          campaign: sheetSafe(p.campaign || ""),
-        }),
-        redirect: "follow",
-        signal: AbortSignal.timeout(10_000),
-      })
-        .then(r => r.ok)
-        .catch(() => false),
-    );
-  }
-
-  const results = await Promise.all(jobs);
-  // One working destination is enough: the lead reached the team.
-  return results.some(Boolean) ? json({ ok: true }) : json({ ok: false, code: "send_failed" }, 502);
+  const result = await deliver({
+    subject: `${kind}: ${p.name} (SkillSync website)`,
+    replyTo: p.email,
+    fields,
+    row: {
+      form: `Contact: ${kind}`,
+      name: p.name,
+      phone: p.phone,
+      email: p.email,
+      program: p.program || p.services?.join(", ") || p.topic || "",
+      goal: p.who || p.budget || "",
+      message: [p.message, p.company && `Company: ${p.company}`, p.website && `Site: ${p.website}`, p.callTime && `Call: ${p.callTime}`].filter(Boolean).join("\n"),
+      page: p.page || "",
+      campaign: p.campaign || "",
+    },
+  });
+  if (result === "ok") return json({ ok: true });
+  return json({ ok: false, code: result }, result === "not_configured" ? 503 : 502);
 }

@@ -72,7 +72,7 @@ export function limiter(max: Limits) {
     for (const [k, v] of seen) if (now - v[v.length - 1] >= TEN_MINUTES) seen.delete(k);
 
     const network = `ip:${visitor(req)}`;
-    const person = [`tel:${phone}`, email && `mail:${email.toLowerCase()}`].filter(Boolean);
+    const person = [phone && `tel:${phone}`, email && `mail:${email.toLowerCase()}`].filter(Boolean);
     if (all.length >= max.day || all.filter(t => now - t < TEN_MINUTES).length >= max.total) return false;
     if (recent(network).length >= max.network || person.some(k => recent(k).length >= max.person)) return false;
 

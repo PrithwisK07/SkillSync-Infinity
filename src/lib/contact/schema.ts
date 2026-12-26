@@ -42,9 +42,9 @@ export interface ContactPayload {
 
 export type FieldErrors = Partial<Record<keyof ContactPayload, string>>;
 
-const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+export const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 /* a web address where a name should be: "B.Com" and "Dr." are fine */
-const LINK = /:\/\/|www\.|[<>]|[a-z0-9-]{3,}\.(com|net|org|info|biz|io|co|in|ru|xyz|top|site|online|shop|link|click)\b/i;
+export const LINK = /:\/\/|www\.|[<>]|[a-z0-9-]{3,}\.(com|net|org|info|biz|io|co|in|ru|xyz|top|site|online|shop|link|click)\b/i;
 
 /** Digits only, dropping a leading +91 / 91 / 0 so "+91 98673 94303" and "098673 94303" compare the same. */
 export function phoneDigits(raw: string): string {

@@ -5,6 +5,7 @@ import { COMPANY, CONTACT, CORPORATE_OFFICE } from "@/lib/site";
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent, KeyboardEvent, MouseEvent } from "react";
 import { initFooterWheel } from "@/lib/footer-wheel";
+import { subscribe } from "@/lib/shared/newsletter";
 import { go, linkOf, type PageName } from "@/lib/nav";
 import "@/styles/site-footer.css";
 
@@ -12,6 +13,10 @@ import "@/styles/site-footer.css";
 export default function SiteFooter({ page }: { page: PageName }) {
   const ref = useRef<HTMLElement>(null);
   const [msg, setMsg] = useState("");
+  const opened = useRef(0);
+  useEffect(() => {
+    opened.current = performance.now();
+  }, []);
 
   useEffect(() => (ref.current ? initFooterWheel(ref.current) : undefined), []);
 
@@ -31,10 +36,9 @@ export default function SiteFooter({ page }: { page: PageName }) {
       (e.target as HTMLElement).click();
     }
   };
-  /* nothing to send to yet, so say so rather than pretend */
-  const onSubmit = (e: FormEvent) => {
+  const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setMsg("Sign-up isn\u2019t switched on yet. Email enquiry@skillsyncinfinity.com and we\u2019ll add you.");
+    void subscribe(e.currentTarget, opened.current, setMsg);
   };
 
   return (
@@ -66,6 +70,8 @@ export default function SiteFooter({ page }: { page: PageName }) {
                 required
               />
             </div>
+            {/* hidden from people; bots fill it in and are quietly dropped */}
+            <input type="text" name="ssi_ref" tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore="true" data-bwignore aria-hidden="true" style={{ position: "absolute", left: -9999, width: 1, height: 1, opacity: 0 }} />
             <div className="ft-agree">
               <label>
                 <input type="checkbox" name="agree" required />
@@ -79,6 +85,7 @@ export default function SiteFooter({ page }: { page: PageName }) {
               </label>{" "}
               <button type="submit">Get updates</button>
             </div>
+            <p className="ft-note">By subscribing, you agree to get emails from SkillSync Infinity. You can unsubscribe at any time.</p>
             <p className="ft-msg" role="status">
               {msg}
             </p>

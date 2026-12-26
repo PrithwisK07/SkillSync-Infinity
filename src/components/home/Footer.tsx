@@ -29,6 +29,8 @@ export default function Footer() {
                 required
               />
             </div>
+            {/* hidden from people; bots fill it in and are quietly dropped */}
+            <input type="text" name="ssi_ref" tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore="true" data-bwignore aria-hidden="true" style={{ position: "absolute", left: -9999, width: 1, height: 1, opacity: 0 }} />
             <div className="ft-agree">
               <label>
                 <input type="checkbox" name="agree" required />
@@ -42,6 +44,7 @@ export default function Footer() {
               </label>{" "}
               <button type="submit">Get updates</button>
             </div>
+            <p className="ft-note">By subscribing, you agree to get emails from SkillSync Infinity. You can unsubscribe at any time.</p>
             <p className="ft-msg" role="status" />
           </form>
           <div className="ft-cols">

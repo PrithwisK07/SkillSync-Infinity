@@ -2,6 +2,7 @@
 /* Footer wordmark: per-letter wheel animation. */
 
 import { trackGlobalListeners } from "@/lib/dispose";
+import { subscribe } from "@/lib/shared/newsletter";
 
 export function initFooter(): () => void {
   return trackGlobalListeners(() => {
@@ -43,10 +44,10 @@ export function initFooter(): () => void {
   paint(); ask();
 
   const form = foot.querySelector('#ftNews'), msg = form.querySelector('.ft-msg');
+  const opened = performance.now();
   form.addEventListener('submit', e => {
-    if (form.getAttribute('action')) return;
-    e.preventDefault();                       // nothing to send to yet, so say so rather than pretend
-    msg.textContent = 'Sign-up isn\u2019t switched on yet. Email enquiry@skillsyncinfinity.com and we\u2019ll add you.';
+    e.preventDefault();
+    subscribe(form, opened, text => { msg.textContent = text; });
   });
   });
 }
