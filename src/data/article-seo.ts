@@ -1,5 +1,9 @@
 /* Search titles and descriptions of the articles, one entry per article in journal.ts. */
 export const ARTICLE_SEO: Record<string, { title: string; description: string }> = {
+  "aeo-geo-specialist-career": {
+    title: "AEO & GEO Specialist Career: Skills, Roles & How to Start",
+    description: "What an AEO/GEO specialist does, job titles to search for, the skills you need and a portfolio project to start building experience in AI search this month.",
+  },
   "career-switch-from-it-to-digital-marketing": {
     title: "Career Switch from IT to Digital Marketing: 2026 Guide",
     description: "Why IT skills transfer well to marketing, the roles that suit a technical background, a 90-day switch plan and honest expectations on salary and mindset.",

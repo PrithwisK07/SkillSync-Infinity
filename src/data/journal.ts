@@ -20,6 +20,14 @@ export const POSTS: Post[] = [
     sum: "Classroom and online options compared, with fees and what to check.",
   },
   {
+    title: "AEO & GEO Specialist: The New Marketing Job & How to Become One in India",
+    slug: "aeo-geo-specialist-career",
+    date: "11 Dec 2026",
+    cat: "Careers",
+    min: 5,
+    sum: "What an AEO/GEO specialist does, job titles to search for, the skills you need and a portfolio project to start building experience in AI search this month.",
+  },
+  {
     title: "Moving from IT to Digital Marketing in 2026: A Practical Guide",
     slug: "career-switch-from-it-to-digital-marketing",
     date: "4 Dec 2026",
@@ -377,6 +385,7 @@ export const PHOTOS: Photos = {
     "1521737604893-d14cc237f11d.webp",
     "A small team working around a table with laptops",
   ],
+  "aeo-geo-specialist-career": ["1531482615713-2afd69097998.webp", "Two colleagues reviewing work on a laptop in an office"],
   "career-switch-from-it-to-digital-marketing": ["1488590528505-98d2b5aba04b.webp", "Lines of code on a laptop screen"],
   "how-to-rank-in-google-ai-overviews": [
     "1484480974693-6ca0a78fb36b.webp",

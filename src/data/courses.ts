@@ -38,6 +38,17 @@ export interface FullPage {
   parts: { h: string; p?: string[]; list?: "mods" | "out" }[];
 }
 
+/* Optional: what search engines and visitors see first on a course's own page, when that should be worded differently from
+   the programme name. `title` everywhere else (cards, forms, WhatsApp messages, enquiries) stays the programme name.
+   A module's one-line description is the fourth value of its row in `mods`. */
+export interface SearchLead {
+  title: string;
+  description: string;
+  h1: string;
+  under: string;
+  intro: string;
+}
+
 export const upcomingBatch = (c: Course): Batch | null =>
   c.batch && Date.now() < Date.parse(`${c.batch.start}T00:00:00+05:30`) ? c.batch : null;
 
@@ -106,6 +117,16 @@ const founderPage: FullPage = {
   ],
 };
 
+const residencyLead: SearchLead = {
+  title: "AI Performance Marketing Course: 16 Weeks, Live Online",
+  description:
+    "Run real Meta and Google campaigns in a 16-week live online performance marketing course. 6 live projects, and part of the fee is paid after placement.",
+  h1: "AI Performance Marketing Course",
+  under: "The AI Performance Marketing Residency: 16 weeks live online, ending with 4 weeks on a real business.",
+  intro:
+    "This performance marketing course teaches you to run Meta and Google ads that are judged on leads and sales. Over 16 weeks you complete 6 live projects, use AI for research, copy and creative, and track results in GA4. In the last 4 weeks you run campaigns for a real business. Part of the fee is paid only after you are placed in a qualifying role, if you meet the programme conditions. It is not a job guarantee.",
+};
+
 export const COURSES: Course[] = [
   {
     slug: "digital-marketing-ai",
@@ -113,6 +134,7 @@ export const COURSES: Course[] = [
     cat: "Flagship programmes",
     kind: "program",
     tag: "Run real Meta and Google campaigns with AI for 16 weeks, finishing on a real business.",
+    lead: residencyLead,
     out: [
       "Use AI for research, offers, copy and creative",
       "Run live Meta and Google campaigns",
@@ -122,13 +144,23 @@ export const COURSES: Course[] = [
       "Build a portfolio for performance and digital marketing jobs",
     ],
     mods: [
-      ["Marketing foundations and research", []],
-      ["Offers, landing pages and AI creative", []],
-      ["Meta Ads", []],
-      ["Google Ads", []],
-      ["Tracking, analytics and automation", []],
-      ["Real-business residency and capstone", ["The last 4 weeks run campaigns for a real business"]],
-      ["Placement sprint", []],
+      ["Marketing foundations and research", [], "", "Study customers and competitors with AI tools."],
+      ["Offers, landing pages and AI creative", [], "", "Shape an offer, then write copy and make ads for it."],
+      ["Meta Ads", [], "", "Run live campaigns in Meta Ads Manager."],
+      ["Google Ads", [], "", "Run live campaigns in Google Ads."],
+      [
+        "Tracking, analytics and automation",
+        [],
+        "",
+        "Set up GA4, Tag Manager and Looker Studio, and follow up leads with ManyChat, Zapier and WhatsApp.",
+      ],
+      [
+        "Real-business residency and capstone",
+        ["The last 4 weeks run campaigns for a real business"],
+        "",
+        "Run campaigns for a real business for 4 weeks and present the results.",
+      ],
+      ["Placement sprint", [], "", "Prepare for interviews and an employer demo day."],
     ],
     proj: "6 live projects, a capstone and an employer demo day",
     tools: [
@@ -172,6 +204,16 @@ export const COURSES: Course[] = [
       ],
       ["What if I miss a class?", "Recordings are shared the same day."],
       ["Are instalments available?", "EMI is available. Ask on the counselling call."],
+      ["How long is the course?", "16 weeks, with about 12 hours a week of live classes, labs and project work."],
+      ["Can a beginner join?", "Yes. You need to be comfortable with computers, the internet and social media."],
+      [
+        "Do I run real campaigns?",
+        "Yes. The course has 6 live projects, and the last 4 weeks are spent on a real business.",
+      ],
+      [
+        "What is the difference from AI Digital Marketer?",
+        "AI Digital Marketer is 8 weeks and ₹19,999, and also covers SEO and social media. This course is 16 weeks and goes deeper into paid ads, with a residency and pay after placement.",
+      ],
     ],
     fee: "On enquiry",
     feeShort: "On enquiry",

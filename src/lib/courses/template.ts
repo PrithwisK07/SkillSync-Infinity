@@ -196,7 +196,7 @@ export function detailHtml(c) {
     const rows = c.mods.map((m, i) => {
       const g = group && m[2] !== last ? `<h3 class="grp">${esc(last = m[2])}</h3>` : '';
       const subs = m[1].length;
-      const head = `<span class="n">${num(i)}</span><b>${esc(m[0])}</b>${subs ? `<small>${subs} ${subs === 1 ? 'topic' : 'topics'}</small>` : ''}`;
+      const head = `<span class="n">${num(i)}</span>${m[3] ? `<span class="mod-text"><b>${esc(m[0])}</b> <span>${esc(m[3])}</span></span>` : `<b>${esc(m[0])}</b>`}${subs ? `<small>${subs} ${subs === 1 ? 'topic' : 'topics'}</small>` : ''}`;
       return g + (subs ? `<details class="mod" ${i === 0 ? 'open' : ''}><summary>${head}</summary><ul>${m[1].map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>` : `<div class="mod flat"><summary>${head}</summary></div>`);
     }).join('');
     curriculum = h => `<div class="hrow"><h2>${esc(h)}</h2><button type="button" class="link" id="toggle">Expand all</button></div>${rows}`;
@@ -209,9 +209,9 @@ export function detailHtml(c) {
     <section class="blk faq"><h2>Common questions</h2>${c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
   </div>`;
 
-  const desc = c.page ? c.page.intro : c.kind === 'sprint' || c.kind === 'long' ? `${c.tag} Taught live online by an industry trainer, with a SkillSync Infinity certificate at the end.` : c.tag;
+  const desc = c.lead ? c.lead.intro : c.page ? c.page.intro : c.kind === 'sprint' || c.kind === 'long' ? `${c.tag} Taught live online by an industry trainer, with a SkillSync Infinity certificate at the end.` : c.tag;
   const cover = `<div class="cover">${art(c)}<div class="tags"><span>Live online</span><span>${esc(short(c.cat))}</span><span>Certificate included</span></div></div>`;
-  const lead = `${cover}<div class="lead">${byHtml}<h1>${esc(c.title)}</h1><p class="stand">${esc(desc)}</p></div>`;
+  const lead = `${cover}<div class="lead">${byHtml}<h1>${esc(c.lead ? c.lead.h1 : c.title)}</h1>${c.lead ? `<p class="under">${esc(c.lead.under)}</p>` : ''}<p class="stand">${esc(desc)}</p></div>`;
   const mainFull = main.replace('<div class="main">', '<div class="main">' + lead);
 
   const related = [...C.slice(c.i + 1), ...C.slice(0, c.i)].sort((a, b) => (b.cat === c.cat) - (a.cat === c.cat) || 0).slice(0, 3);

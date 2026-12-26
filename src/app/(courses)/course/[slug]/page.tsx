@@ -16,7 +16,6 @@ export const generateStaticParams = () => COURSES.map(({ slug }) => ({ slug }));
 const bySlug = (slug: string) => COURSES.find((c) => c.slug === slug) ?? notFound();
 
 const TITLES: Record<string, string> = {
-  "digital-marketing-ai": "AI Performance Marketing Residency: 16 Weeks Live",
   "ai-digital-marketer": "AI Digital Marketer: 8-Week Live Online Course",
 };
 const titleOf = (c: Course) => TITLES[c.slug] ?? `${c.title} ${c.kind === "sprint" ? "Weekend Course" : `Course: ${c.hours}, Live Online`}`;
@@ -24,10 +23,11 @@ const titleOf = (c: Course) => TITLES[c.slug] ?? `${c.title} ${c.kind === "sprin
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = bySlug((await params).slug);
   const fee = c.feeNum ? `Fee: ${c.fee.replace(/^From/, "from")}.` : "Fee on enquiry.";
+  const own = c.lead ?? c.page;
   return buildMetadata({
-    title: c.page?.title ?? titleOf(c),
-    absoluteTitle: !!c.page, // long enough without the company name
-    description: c.page?.description ?? `${c.tag} ${c.fmt.startsWith("Live online on weekends") ? "Live online on weekends" : "Live online"}, ${c.hours}. ${fee}`,
+    title: own?.title ?? titleOf(c),
+    absoluteTitle: !!own, // long enough without the company name
+    description: own?.description ?? `${c.tag} ${c.fmt.startsWith("Live online on weekends") ? "Live online on weekends" : "Live online"}, ${c.hours}. ${fee}`,
     path: `/course/${c.slug}`,
     image: "courses.jpg",
     imageAlt: "SkillSync Infinity courses: learn it live, build it for real",

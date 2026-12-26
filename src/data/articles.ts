@@ -82,6 +82,73 @@ Yes. A live online course gives you a trainer and fixed class times without the 
 Usually not. Ask for the written terms, including which jobs and salaries count as a placement.
 `,
 
+  // AEO & GEO Specialist: The New Marketing Job & How to Become One in India
+  "aeo-geo-specialist-career": `
+As people move from searching on Google to asking ChatGPT, Gemini and Perplexity, companies need someone to make sure their brand shows up in those AI answers. That's the job of an **AEO/GEO specialist**, one of the newest roles in marketing. Job titles are still settling and the field is young, which is exactly why it's a good time to get in early. Here's what the role involves, the skills you need and how to start.
+
+## What does an AEO/GEO specialist do?
+
+In short, they help a brand get found, quoted and recommended by AI-powered search and assistants. Day to day, that can include:
+
+- Researching the questions customers ask AI tools about a product or category
+- Restructuring website content so answers are clear and easy to quote
+- Tracking whether, and how, AI tools mention the brand and its competitors
+- Improving the brand's reputation signals: reviews, mentions, consistent business information
+- Working with SEO, content and PR teams on what to publish
+
+Not sure what the acronyms mean? Start with our explainer, [SEO vs AEO vs GEO](/blog/seo-vs-aeo-vs-geo).
+
+## Job titles to search for
+
+Because the field is new, the same work appears under different names:
+
+- AEO Specialist / GEO Specialist
+- AI Search Optimisation Specialist
+- SEO Specialist (AI search)
+- Content and Search Strategist
+- Organic Growth / Search Visibility Manager
+
+Many companies also add AI-search responsibilities to existing SEO and content roles, so read job descriptions, not just titles.
+
+## Skills you need
+
+| Skill | Why it matters | How to learn it |
+| SEO fundamentals | AI answers draw heavily on well-ranked, trusted pages | Keyword research, on-page and technical SEO, Search Console |
+| Answer-first writing | Clear, direct answers get quoted | Practise rewriting pages with question headings and FAQs |
+| AI tool fluency | You need to test how different AI tools respond | Use ChatGPT, Gemini and Perplexity daily and compare answers |
+| Analytics | To show the impact of your work | Google Analytics 4, referral traffic from AI tools, simple tracking sheets |
+| Digital PR and reputation | AI tools trust brands others talk about | Reviews, guest articles, listings and community answers |
+
+## A portfolio project you can do this month
+
+1. **Pick a small business**: a local institute, clinic, café or a friend's D2C brand.
+2. **List 15 questions** its customers would ask an AI tool.
+3. **Run an "AI visibility audit".** Ask ChatGPT, Gemini and Perplexity each question and record whether the business is mentioned, and what is said.
+4. **Fix two pages.** Rewrite them with answer-first sections, question headings and an FAQ.
+5. **Re-check after a few weeks** and document what changed, including search impressions in Search Console.
+
+Written up clearly, this one project shows employers you understand both SEO and AI search, which is rare among freshers.
+
+## Who is this role good for?
+
+- **Freshers** who enjoy writing, research and testing tools
+- **SEO and content professionals** who want to future-proof their skills
+- **Career switchers** from journalism, teaching or research, where explaining things clearly is already a strength
+
+For tactical steps on Google specifically, see our [AI Overviews checklist](/blog/how-to-rank-in-google-ai-overviews).
+
+## Frequently asked questions
+
+? Do I need SEO experience to become a GEO specialist?
+SEO fundamentals are the foundation, so learn them first. You don't need years of SEO experience, but you do need to understand how search and content work.
+
+? Is GEO just a buzzword?
+The name may change, but the shift is real. People increasingly get answers from AI tools, and brands need someone responsible for how they appear there.
+
+? Are there AEO/GEO jobs for freshers in India?
+Dedicated roles are still few, but SEO and content roles increasingly include AI-search tasks. A portfolio project like the audit above helps you stand out for them.
+`,
+
   // Moving from IT to Digital Marketing in 2026: A Practical Guide
   "career-switch-from-it-to-digital-marketing": `
 IT hiring in India has become more selective. Xpheno data showed active tech job openings down about 24% year on year at the start of 2026, with demand concentrated in specialist areas like AI, cloud and cybersecurity. Meanwhile, marketing is hiring for technology-led roles. If you work in IT support, testing, development or operations and you're thinking of switching, your skills transfer better than you might expect. Here's a practical guide.

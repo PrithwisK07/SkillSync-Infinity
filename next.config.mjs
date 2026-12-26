@@ -38,7 +38,6 @@ const nextConfig = {
       to("/about")("/certificates"),
       // Articles of the old blog that were not carried over, with the article nearest to each ("" is the library).
       ...Object.entries({
-        "aeo-geo-specialist-career": "/seo-vs-aeo-vs-geo",
         "ai-marketing-team-for-solo-founders": "/start-a-business-with-ai-india",
         "chatgpt-vs-gemini-vs-perplexity-for-marketers": "/ai-tools-for-digital-marketing",
         "job-ready-skills-for-marketing-freshers": "/digital-marketing-career-roadmap-india",

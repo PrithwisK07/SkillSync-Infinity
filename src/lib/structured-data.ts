@@ -217,7 +217,7 @@ export function coursePage(c: Course) {
     "@type": "Course",
     "@id": courseId(c),
     name: c.title,
-    description: c.page?.intro ?? c.tag,
+    description: c.lead?.intro ?? c.page?.intro ?? c.tag,
     url: absoluteUrl(`/course/${c.slug}`),
     image: absoluteUrl("/og/courses.jpg"),
     inLanguage: "en-IN",
@@ -226,10 +226,10 @@ export function coursePage(c: Course) {
     educationalLevel: c.level,
     coursePrerequisites: c.prereq,
     educationalCredentialAwarded: c.cert,
-    syllabusSections: (c.mods as [string, string[]][]).map(([name, topics]) => ({
+    syllabusSections: (c.mods as [string, string[], string?, string?][]).map(([name, topics, , line]) => ({
       "@type": "Syllabus",
       name,
-      description: topics.length ? topics.join(", ") : undefined,
+      description: line ?? (topics.length ? topics.join(", ") : undefined),
     })),
     offers: courseOffer(c),
     hasCourseInstance: {

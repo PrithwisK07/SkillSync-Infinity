@@ -247,6 +247,7 @@ button{cursor:pointer}
 .mod .n{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--paper);font:600 13px var(--sans)}
 .mod[open] .n{background:var(--purple);color:#fff}
 .mod b{flex:1;font:600 16px/1.3 var(--sans)}
+.mod .mod-text{flex:1}.mod .mod-text b{display:block}.mod .mod-text span{display:block;margin-top:3px;font-size:14.5px;line-height:1.5;color:#4d4a58}
 .mod small{font:600 12px var(--sans);color:var(--mute);white-space:nowrap}
 .mod summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;rotate:45deg;translate:0 -2px;transition:rotate .25s}
 .mod[open] summary::after{rotate:-135deg;translate:0 2px}
@@ -362,6 +363,7 @@ button{cursor:pointer}
 .v-ref .cover{aspect-ratio:16/10}
 .v-ref .lead{padding:26px 0 8px}
 .v-ref .lead h1{font-size:clamp(32px,3.9vw,54px)}
+.v-ref .lead .under{margin-top:14px;font:600 17px/1.5 var(--sans)}
 .v-ref .lead .stand{margin-top:14px;font-size:17px;line-height:1.65;color:#4d4a58}
 .v-ref .lead .by{margin-bottom:14px}
 .v-ref .main .blk:first-of-type{padding-top:30px}
