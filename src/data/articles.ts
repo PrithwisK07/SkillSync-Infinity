@@ -286,7 +286,7 @@ Usually not. Most "placement" programs offer interview preparation, internships 
 
   // Digital Marketing Courses in Lucknow (2026)
   "digital-marketing-courses-in-lucknow": `
-In Lucknow you can learn digital marketing at a classroom institute in areas such as Hazratganj, Indira Nagar and Mahanagar, or in a live online course you join from home. Classroom programs in the city usually run 4 to 6 months, and the fees institutes publish range from about ₹9,500 for a short module to about ₹47,000 for a full program. This guide compares the options we could verify on each institute's own website, explains what to check before you pay, and shows where live online courses fit.
+A digital marketing course in Lucknow costs about ₹9,500 for a short module and about ₹47,000 for a full 4 to 6 month program, going by the fees institutes publish. Live online classes you can join from Lucknow start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks.
 
 ## What are your options for a digital marketing course in Lucknow?
 
@@ -424,7 +424,7 @@ Usually not. Most "placement" programs offer interview preparation and referrals
 
   // Digital Marketing Courses in Jaipur (2026)
   "digital-marketing-courses-in-jaipur": `
-In Jaipur you can learn digital marketing at a classroom institute in areas such as Malviya Nagar, Vaishali Nagar and Gopalpura, or in a live online course you join from home. Classroom programs in the city run from about 2 to 5 months, and the fees institutes publish range from about ₹24,000 to ₹32,000, often as limited offers. This guide compares the options we could verify on each institute's own website, explains what to check before you pay, and shows where live online courses fit.
+The Jaipur institutes in this guide list ₹24,000 for a 2-month digital marketing course and ₹32,000 for 4 months, often as limited offers. Live online classes you can join from Jaipur start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks.
 
 ## What are your options for a digital marketing course in Jaipur?
 
@@ -493,7 +493,7 @@ Usually not. Most "placement" programs offer interview preparation and referrals
 
   // Digital Marketing Courses in Ahmedabad (2026)
   "digital-marketing-courses-in-ahmedabad": `
-In Ahmedabad you can learn digital marketing at a classroom institute in areas such as Shyamal and Navrangpura, or in a live online course you join from home. Full classroom programs in the city usually run about 5 months, and the clearest published fee is ₹45,000 for a 5-month program, with a 1-year program at ₹1,00,000. This guide compares the options we could verify on each institute's own website, explains what to check before you pay, and shows where live online courses fit.
+The clearest published fee for a digital marketing course in Ahmedabad is ₹45,000 for 5 months or ₹1,00,000 for 1 year, both at ASDM. The other two institutes in this guide share fees only when you ask. Live online classes you can join from Ahmedabad start at ₹2,999.
 
 ## What are your options for a digital marketing course in Ahmedabad?
 
@@ -562,7 +562,7 @@ Usually not. Most "placement" programs offer interview preparation and referrals
 
   // Digital Marketing Courses in Indore (2026)
   "digital-marketing-courses-in-indore": `
-In Indore you can learn digital marketing at a classroom institute in areas such as Vijay Nagar, Press Complex and New Palasia, or in a live online course you join from home. Classroom courses in the city run from 45 days to 6 months, and the fees institutes publish range from ₹7,500 for a 45-day certificate to ₹32,000 for a 4-month program. This guide compares the options we could verify on each institute's own website, explains what to check before you pay, and shows where live online courses fit.
+A digital marketing course in Indore costs from ₹7,500 for 45 days to ₹32,000 for a 4-month program with placement support, going by the fees institutes publish. Live online classes you can join from Indore start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks.
 
 ## What are your options for a digital marketing course in Indore?
 
@@ -2392,74 +2392,99 @@ Generalists get the first job; specialists earn more over time. Common paths:
 - Copying AI output without checking facts, tone and brand fit.
 `,
 
-  // How to Use AI for Meta Ads: A Practical Guide
+  // How to use AI for Meta ads: setup, prompts and a weekly plan
   "ai-for-meta-ads-guide": `
-AI hasn't replaced the Meta Ads specialist – but it has changed what a good one spends time on. The best results now come from combining Meta's built-in automation with your own AI-assisted research, creative production and analysis. This guide walks through a practical workflow you can use on your next Facebook and Instagram campaign.
+To use AI for Meta ads, do three things. Connect an assistant such as ChatGPT or Claude to your ad account, or upload an Ads Manager export. Use it to find customer language and write ad angles. Then let Meta's Advantage+ tools handle delivery while you check the numbers. You still decide the offer, the budget and what goes live.
 
-## 1. Use AI for customer research before you write a single ad
+## Can AI run Meta ads for you?
 
-Ads fail most often because the message doesn't match what the customer actually cares about. Before opening Ads Manager, use an AI assistant (ChatGPT, Gemini or Claude) to speed up research:
+Partly. AI can research customers, draft ads, build campaigns and read reports. It cannot know your margins, judge lead quality or take responsibility for your spend. Treat it as a fast assistant whose work you approve.
 
-- Paste in customer reviews, WhatsApp enquiries or comments and ask it to **group the main pains, desires and objections**.
-- Ask for **three distinct audience segments** and what each would need to hear to take action.
-- Ask it to list the objections a sceptical buyer would raise – each objection is a potential ad angle.
+| Job | Who does it best |
+| Grouping reviews and enquiries into themes | ChatGPT, Claude or Gemini |
+| Drafting hooks, copy and Reel scripts | ChatGPT, Claude or Gemini, edited by you |
+| Finding buyers, placements and bids | Meta Advantage+ |
+| Pulling reports and spotting changes | A connected assistant, checked in Ads Manager |
+| Offer, budget, final approval, lead quality | You |
 
-**Prompt example:** "Here are 40 customer reviews for an online spoken-English course. Group them into the top 5 reasons people bought and the top 5 hesitations they had. Quote the exact phrases customers used."
+## How do you connect an AI assistant to Meta Ads Manager?
 
-Exact customer phrases make the strongest hooks. AI is good at finding patterns; you decide which ones are true for your business.
+Meta opened its [Meta ads AI connectors](https://business.meta.com/news/meta-ads-ai-connectors/) as an open beta on 29 April 2026. They let an assistant pull reports, create and edit campaigns, manage catalogues and check tracking signals, with no coding. In Claude, the [steps described by Jon Loomer](https://www.jonloomer.com/meta-ads-ai-connectors-claude/) are:
 
-## 2. Generate more creative angles – then pick with judgement
+1. Open Customize, then Connectors, and choose Add custom connector.
+2. Enter Meta's server address: https://mcp.facebook.com/ads
+3. Click Connect, sign in with Facebook and pick only the business portfolio you need.
+4. In a new chat, switch the connector on and ask for a report first.
 
-On Meta, the creative (image, video and copy) is the biggest lever you control. AI makes it cheap to explore many angles:
+ChatGPT also supports connectors, but the steps differ and can change, so follow its current help page. Because this is a beta, it may not work in every account yet.
 
-- **Hooks:** ask for 20 opening lines across different angles – pain, outcome, curiosity, social proof, objection-handling.
-- **Primary text and headlines:** ask for short, medium and long variations for each angle.
-- **Video scripts:** ask for 15–30 second Reels scripts with a hook in the first two seconds and on-screen text.
-- **Visual concepts:** use image tools to draft concepts, then refine them with a designer or with Canva.
+Stay safe with three habits:
 
-Shortlist the 3–5 angles that are most specific and believable. Generic AI copy ("Unlock your potential today!") performs poorly – specific, customer-language copy performs well.
+- **Start with reports only.** Ask the assistant to read, not change, until you trust it.
+- **Set limits.** Since July 2026, people with full control of a business portfolio can restrict what AI agents may do, such as changing budgets.
+- **Approve before launch.** Jon Loomer reports that new campaigns are created paused. Check this in Ads Manager every time.
 
-## 3. Let Meta's automation do what it does best
+No connector? Export your report from Ads Manager and upload the file. Remove customer names and phone numbers first.
 
-Meta's own AI-driven features (the "Advantage+" family – for example automated audiences, placements and creative enhancements) can find buyers more efficiently than narrow manual targeting in many accounts. A practical approach:
+Meta also has its own assistant inside its business tools. See our [guide to the Meta AI business assistant](/blog/meta-ai-business-assistant-explained).
 
-- **Set up conversion tracking properly first** – the Meta Pixel and Conversions API – so the algorithm optimises for real leads or sales, not clicks.
-- **Start broad** and let creative do the targeting: a clearly specific ad attracts the right people.
-- **Feed it variety:** give each ad set several genuinely different creatives rather than small wording changes.
-- **Review automatic creative edits** before they go live so they stay on-brand.
+## Five prompts to copy
 
-Features and names in Ads Manager change frequently, so always check Meta's current options when you build a campaign.
+1. **Find customer language:** "Here are 40 customer reviews for an online spoken-English course. Group them into the top 5 reasons people bought and the top 5 doubts they had. Quote the exact words customers used."
+2. **Create ad angles:** "Using those reasons and doubts, write 10 opening lines for Instagram Reels in simple Indian English. Give each a different angle: price, time, fear of failing, proof or result. Do not invent results or testimonials."
+3. **Write a Reel script:** "Turn opening line 3 into a 20-second Reel script. Show the problem in the first two seconds, add on-screen text, and end with 'Message us on WhatsApp'."
+4. **Read the results:** "From this report, list ads by cost per lead. Show spend, leads and cost per lead for each. Tell me which have too few leads to judge."
+5. **Plan the next test:** "Suggest three new ads based on the two best ones. Change one thing in each and say what we would learn."
 
-## 4. Test in a structured way
+AI can misread a report or invent a number. Check every figure in Ads Manager before you change a budget.
 
-AI makes it easy to produce lots of ads – which makes disciplined testing more important, not less.
+## What should you leave to Advantage+?
 
-1. Test **one variable at a time**: angle first, then format (static vs Reel), then hook, then offer.
-2. Give each test enough budget and time to collect meaningful data before judging it.
-3. Decide your success metric in advance – usually cost per lead or cost per purchase, not likes or CTR.
-4. Keep a simple test log: what you changed, why, and what happened.
+Advantage+ is Meta's name for tools that automate audiences, placements, budgets and creative changes. A sensible order is:
 
-## 5. Use AI to analyse results faster
+1. Set up the Meta Pixel and Conversions API, so Meta optimises for leads or sales and not only clicks.
+2. Start with a broad audience and let a specific ad attract the right people.
+3. Give the ad set a few clearly different ads, not ten versions of one line.
+4. Review automatic creative edits before they go live.
 
-Export your campaign data from Ads Manager and ask an AI assistant to help interpret it:
+## How much budget does a test need?
 
-- "Which ads have the lowest cost per lead, and what do their hooks have in common?"
-- "Where is performance dropping – cost per click, landing page conversion, or lead quality?"
-- "Suggest three new tests based on this data."
+Meta says an ad set usually leaves the [learning phase](https://www.facebook.com/business/help/112167992830700) after about 50 results in the week after its last significant edit. If a lead costs you ₹200, that is about ₹10,000 a week for one ad set. This is an example, not a benchmark, so use your own cost per lead.
 
-**Always verify:** AI can misread spreadsheets or invent numbers. Check every important conclusion against the actual data in Ads Manager before changing budgets.
+On a smaller budget, run fewer ad sets, or optimise for a step that happens more often, such as a WhatsApp conversation. Big changes to an ad set can restart learning, so batch your edits.
 
-## 6. Don't forget what happens after the click
-
-Many "bad ads" are actually bad follow-up. Make sure the landing page matches the ad's promise, the form is short, and every lead gets a fast response – ideally an automated WhatsApp or email message within minutes. AI tools can help draft these follow-up sequences too.
-
-## A simple weekly routine
+## A weekly plan that does not reset learning
 
 | Day | Task |
-| Monday | Review last week's results; pick winners and losers |
-| Tuesday | Use AI to generate new angles based on the winners |
-| Wednesday | Produce and launch 2–4 new creatives |
-| Thursday–Friday | Check lead quality with sales; refine follow-up messages |
+| Monday | Ask AI for last week's report. Check the main figures in Ads Manager. |
+| Tuesday | Call or message leads. Note which ads bring people who can really buy. |
+| Wednesday | Use AI to draft new angles from the winning ads and real enquiries. |
+| Thursday | Make 2 to 4 new ads and get them approved, but do not launch yet. |
+| Friday | If the ad set has finished learning, launch the new ads together. If not, wait. |
+
+## Do AI-made ads get a label?
+
+Sometimes. Meta says ad images created or significantly edited with generative AI, in its own tools or others, can carry an [AI info label](https://www.meta.com/en-gb/help/artificial-intelligence/355108217670024/). It usually sits in the ad's menu and sometimes beside "Sponsored". Resizing and colour correction do not normally trigger it. Ads on elections, politics or social issues have stricter disclosure rules.
+
+## What happens after the click?
+
+Many weak campaigns are really slow follow-up. Match the landing page to the ad, keep the form short and reply on WhatsApp within minutes. AI can draft the follow-up messages, and a person should answer real questions.
+
+## Frequently asked questions
+
+? Can ChatGPT run Meta ads?
+It can draft ads and, through Meta's connectors, read reports and create or edit campaigns. You should approve anything that spends money.
+
+? Which AI is best for Meta ads?
+Use Meta's Advantage+ for delivery and a general assistant such as ChatGPT, Claude or Gemini for research, copy and analysis. Most small businesses can start without a paid ad tool.
+
+? Is it safe to give AI access to my ad account?
+Meta's connector uses your Facebook sign-in, so you do not share your password. It can still reach whatever your login can reach, so limit its permissions and start with reports.
+
+? Can beginners use AI for Meta ads?
+Yes, but learn how campaigns, tracking and cost per lead work first. Otherwise you cannot tell when the AI is wrong.
+
+Learn it on real campaigns in the [AI Performance Marketing Residency](/course/digital-marketing-ai), or read our [Meta ad copy guide for small businesses](/blog/meta-ad-copy-guide-indian-small-businesses).
 `,
 
   // How to Choose a Digital Marketing Course in India

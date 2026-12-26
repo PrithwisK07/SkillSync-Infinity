@@ -13,24 +13,24 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
     description: "Digital marketing courses in Patna compared: classroom institutes on Boring Road and Ashok Raj Path, live online options, published fees and what to check.",
   },
   "digital-marketing-courses-in-lucknow": {
-    title: "Digital Marketing Courses in Lucknow: Fees & Options (2026)",
-    description: "Digital marketing courses in Lucknow compared: classroom institutes in Hazratganj, Indira Nagar and Mahanagar, live online options, fees and what to check.",
+    title: "Digital Marketing Course in Lucknow: Fees from ₹9,500",
+    description: "Lucknow fees run from ₹9,500 for a short module to ₹47,000 for a full program. See who has a real centre in the city, plus live online classes.",
   },
   "digital-marketing-courses-in-kolkata": {
     title: "Digital Marketing Courses in Kolkata: Fees & Options (2026)",
     description: "Digital marketing courses in Kolkata compared: classroom institutes in Park Street, Salt Lake and Topsia, live online options, fees and what to check.",
   },
   "digital-marketing-courses-in-jaipur": {
-    title: "Digital Marketing Courses in Jaipur: Fees & Options (2026)",
-    description: "Digital marketing courses in Jaipur compared: classroom institutes in Malviya Nagar, Vaishali Nagar and Gopalpura, live online options, fees and what to check.",
+    title: "Digital Marketing Course in Jaipur: Fees & 3 Institutes",
+    description: "Jaipur institutes list ₹24,000 for 2 months and ₹32,000 for 4 months, often as offers. Compare centres, live online classes and what to ask first.",
   },
   "digital-marketing-courses-in-ahmedabad": {
-    title: "Digital Marketing Courses in Ahmedabad: Fees, Options 2026",
-    description: "Digital marketing courses in Ahmedabad compared: classroom institutes in Shyamal and Navrangpura, live online options, published fees and what to check.",
+    title: "Digital Marketing Course in Ahmedabad: Fees Compared",
+    description: "ASDM charges ₹45,000 for 5 months and ₹1,00,000 for 1 year. Compare Ahmedabad institutes, live online classes and what to ask before you pay.",
   },
   "digital-marketing-courses-in-indore": {
-    title: "Digital Marketing Courses in Indore: Fees & Options (2026)",
-    description: "Digital marketing courses in Indore compared: classroom institutes in Vijay Nagar, Press Complex and New Palasia, live online options, fees and what to check.",
+    title: "Digital Marketing Course in Indore: Fees from ₹7,500",
+    description: "Indore fees run from ₹7,500 for 45 days to ₹32,000 for a 4-month placement program. Compare institutes and live online classes.",
   },
   "digital-marketing-courses-in-bangalore": {
     title: "Digital Marketing Courses in Bangalore (2026): Fees Compared",
@@ -133,8 +133,8 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
     description: "A stage-by-stage roadmap to start a digital marketing career in India: what to learn first, projects that get you hired, and how to choose a specialisation.",
   },
   "ai-for-meta-ads-guide": {
-    title: "How to Use AI for Meta Ads (Facebook & Instagram) | Guide",
-    description: "A practical workflow for using ChatGPT and Meta's AI tools to research audiences, write ad angles, test creatives and analyse Facebook and Instagram ads.",
+    title: "How to Use AI for Meta Ads: Setup, Prompts, Weekly Plan",
+    description: "Connect ChatGPT or Claude to Meta ads, copy five prompts, and follow a weekly plan that does not reset Meta's learning phase. With rupee examples.",
   },
   "how-to-choose-digital-marketing-course": {
     title: "How to Choose a Digital Marketing Course in India: Checklist",
@@ -145,6 +145,11 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
 /* Articles whose text changed after they were published, with the date of the last change. Shown on the page and
    used as the "last modified" date for search engines, so only move it when the text really changes. */
 export const UPDATED: Record<string, string> = {
+  "digital-marketing-courses-in-lucknow": "26 Dec 2026",
+  "digital-marketing-courses-in-indore": "26 Dec 2026",
+  "digital-marketing-courses-in-ahmedabad": "26 Dec 2026",
+  "digital-marketing-courses-in-jaipur": "26 Dec 2026",
+  "ai-for-meta-ads-guide": "26 Dec 2026",
   "pay-after-placement-digital-marketing-courses-india": "24 Dec 2026",
   "performance-marketing-course-in-india": "24 Dec 2026",
   "weekend-online-courses-with-certificate-india": "24 Dec 2026",

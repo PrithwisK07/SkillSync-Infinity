@@ -276,7 +276,7 @@ export const POSTS: Post[] = [
     sum: "A stage-by-stage path, starter projects and choosing a specialisation.",
   },
   {
-    title: "How to Use AI for Meta Ads: A Practical Guide",
+    title: "How to use AI for Meta ads: setup, prompts and a weekly plan",
     slug: "ai-for-meta-ads-guide",
     date: "18 Oct 2026",
     cat: "Performance marketing",
