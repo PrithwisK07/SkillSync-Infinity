@@ -1,6 +1,7 @@
 "use client";
 
 import { fillTime } from "@/lib/shared/fill-time";
+import { visitSource } from "@/lib/first-source";
 import { track } from "@/lib/track";
 import { privateWhatsApp } from "@/lib/whatsapp";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -196,14 +197,12 @@ export default function ContactForm() {
       return;
     }
     setStatus("sending");
-    const q = new URLSearchParams(location.search);
-    const campaign = ["utm_source", "utm_medium", "utm_campaign"].map(k => q.get(k)).filter(Boolean).join(" / ");
     try {
       const took = await fillTime(opened.current);
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...v, page: location.pathname, campaign, took }),
+        body: JSON.stringify({ ...v, page: location.pathname, source: visitSource(), took }),
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {

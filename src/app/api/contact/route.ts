@@ -62,6 +62,7 @@ export async function POST(req: Request) {
     ["Message", p.message],
     ["Page", p.page],
     ["Campaign", p.campaign],
+    ["Came from", p.source],
   ];
   const fields = Object.fromEntries(lines.filter((l): l is [string, string] => Boolean(l[1])));
 
@@ -78,7 +79,7 @@ export async function POST(req: Request) {
       goal: p.who || p.budget || "",
       message: [p.type !== "course" && `About: ${kind}`, p.message, p.company && `Company: ${p.company}`, p.website && `Site: ${p.website}`, p.callTime && `Call: ${p.callTime}`].filter(Boolean).join("\n"),
       page: p.page || "",
-      campaign: p.campaign || "",
+      campaign: p.source || p.campaign || "",
     },
   });
   if (result === "ok") return json({ ok: true });

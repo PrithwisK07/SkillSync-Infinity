@@ -38,6 +38,8 @@ export interface ContactPayload {
   /* where the visitor came from */
   page?: string;
   campaign?: string;
+  /* how the visitor found the site: lib/first-source.ts */
+  source?: string;
 }
 
 export type FieldErrors = Partial<Record<keyof ContactPayload, string>>;
@@ -113,5 +115,6 @@ export function clean(p: Partial<ContactPayload>): ContactPayload {
     trap: s(p.trap, 50),
     page: s(p.page, 120),
     campaign: s(p.campaign, 200),
+    source: /^(utm_|first: )/.test(s(p.source)) ? s(p.source, 700) : "",
   };
 }

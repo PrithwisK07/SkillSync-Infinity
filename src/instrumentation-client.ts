@@ -1,5 +1,9 @@
-/* Runs on every page before it becomes interactive (a Next.js file convention). Counts clicks on WhatsApp and phone links. */
+/* Runs on every page before it becomes interactive (a Next.js file convention). Notes how the visitor first found the site,
+   and counts clicks on WhatsApp and phone links. */
+import { rememberFirstSource } from "@/lib/first-source";
 import { track } from "@/lib/track";
+
+rememberFirstSource();
 
 /* Where on the page a link sits; the first match wins. */
 const PLACES: [selector: string, place: string][] = [

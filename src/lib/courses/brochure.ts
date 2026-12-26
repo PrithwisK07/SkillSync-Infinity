@@ -1,6 +1,7 @@
 /* The "Download brochure" popup: asks for name, number, email and who the person is, sends it to the team
    through the same /api/contact route as the contact form, then hands over the brochure (or says it is on its way). */
 import { fillTime } from "@/lib/shared/fill-time";
+import { visitSource } from "@/lib/first-source";
 import { track } from "@/lib/track";
 import { validate, WHO_OPTIONS, type ContactPayload } from "@/lib/contact/schema";
 
@@ -89,6 +90,7 @@ export function openBrochure(o: Opts) {
       trap: val("ssi_ref"),
       page: location.pathname + location.hash,
       campaign: "brochure-popup",
+      source: visitSource(),
     };
     const errs: Record<string, string> = { ...(validate(payload) as Record<string, string>) };
     if (!payload.email) errs.email = "Add the email we should send the brochure to.";
