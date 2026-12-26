@@ -199,7 +199,7 @@ export function detailHtml(c) {
       const head = `<span class="n">${num(i)}</span>${m[3] ? `<span class="mod-text"><b>${esc(m[0])}</b> <span>${esc(m[3])}</span></span>` : `<b>${esc(m[0])}</b>`}${subs ? `<small>${subs} ${subs === 1 ? 'topic' : 'topics'}</small>` : ''}`;
       return g + (subs ? `<details class="mod" ${i === 0 ? 'open' : ''}><summary>${head}</summary><ul>${m[1].map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>` : `<div class="mod flat"><summary>${head}</summary></div>`);
     }).join('');
-    curriculum = h => `<div class="hrow"><h2>${esc(h)}</h2><button type="button" class="link" id="toggle">Expand all</button></div>${rows}`;
+    curriculum = h => `<div class="hrow"><h2>${esc(h)}</h2>${c.mods.some(m => m[1].length) ? '<button type="button" class="link" id="toggle">Expand all</button>' : ''}</div>${rows}`;
   }
   const main = `<div class="main">
     ${c.placeholder ? '<p class="notice">Layout preview: some details on this page are placeholders.</p>' : ''}

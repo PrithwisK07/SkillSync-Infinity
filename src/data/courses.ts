@@ -120,7 +120,7 @@ const founderPage: FullPage = {
 const residencyLead: SearchLead = {
   title: "AI Performance Marketing Course: 16 Weeks, Live Online",
   description:
-    "Run real Meta and Google campaigns in a 16-week live online performance marketing course. 6 live projects, and part of the fee is paid after placement.",
+    "Run real Meta and Google campaigns in a 16-week live online performance marketing course. 6 live projects; part of the fee due after placement, conditions apply.",
   h1: "AI Performance Marketing Course",
   under: "The AI Performance Marketing Residency: 16 weeks live online, ending with 4 weeks on a real business.",
   intro:
@@ -156,7 +156,7 @@ export const COURSES: Course[] = [
       ],
       [
         "Real-business residency and capstone",
-        ["The last 4 weeks run campaigns for a real business"],
+        [],
         "",
         "Run campaigns for a real business for 4 weeks and present the results.",
       ],
@@ -212,7 +212,7 @@ export const COURSES: Course[] = [
       ],
       [
         "What is the difference from AI Digital Marketer?",
-        "AI Digital Marketer is 8 weeks and ₹19,999, and also covers SEO and social media. This course is 16 weeks and goes deeper into paid ads, with a residency and pay after placement.",
+        "AI Digital Marketer is 8 weeks and ₹19,999, and also covers SEO and social media. This course is 16 weeks and goes deeper into paid ads, with a residency and pay after placement if you meet the programme conditions.",
       ],
     ],
     fee: "On enquiry",
