@@ -8,7 +8,7 @@ import { fillTime, limiter, readBody, sameOrigin } from "@/lib/shared/form-guard
      SMTP_USER, SMTP_PASS  email each enquiry from our own mailbox (all SMTP settings: lib/shared/mail.ts)
      LEADS_TO              optional: where those emails go. Default: the enquiry address in src/lib/site.ts
      WEB3FORMS_ACCESS_KEY  optional extra: also email through web3forms.com (from a server it needs their paid plan)
-     LEADS_SHEET_URL       optional extra: the Google Apps Script web app that appends a row to the leads sheet
+     LEADS_SHEET_URL       optional extra: the Google Apps Script web app that appends a row to the leads sheet (docs/leads-sheet.gs)
      LEADS_SHEET_TOKEN     optional: the token that script expects
    With none of these set, the form says it could not send and offers WhatsApp and email instead. */
 export const runtime = "nodejs";

@@ -1,7 +1,8 @@
 /* Sends one form message to the team: an email from our mailbox, plus Web3Forms and the leads sheet where set.
    The settings are described in app/api/contact/route.ts and lib/shared/mail.ts. */
-import { sheetSafe } from "@/lib/shared/form-guard";
+import { after } from "next/server";
 import { mailReady, sendMail } from "@/lib/shared/mail";
+import { addRow, sheetReady, type SheetRow } from "@/lib/shared/sheet";
 import { CONTACT } from "@/lib/site";
 
 interface Message {
@@ -11,13 +12,13 @@ interface Message {
   /** the lines of the email */
   fields: Record<string, string>;
   /** the columns of the leads sheet */
-  row: Record<"form" | "name" | "phone" | "email" | "program" | "goal" | "message" | "page" | "campaign", string>;
+  row: SheetRow;
 }
 
 /** "ok" once at least one destination has accepted it: one is enough for the team to have it. */
 export async function deliver(m: Message): Promise<"ok" | "not_configured" | "send_failed"> {
   const key = process.env.WEB3FORMS_ACCESS_KEY;
-  const sheet = process.env.LEADS_SHEET_URL;
+  const sheet = sheetReady();
   const mail = mailReady();
   if (!mail && !key && !sheet) return "not_configured";
 
@@ -51,19 +52,12 @@ export async function deliver(m: Message): Promise<"ok" | "not_configured" | "se
         .catch(e => failed("web3forms", e?.name)),
     );
   }
-  if (sheet) {
-    const row = Object.fromEntries(Object.entries(m.row).map(([k, v]) => [k, sheetSafe(v)]));
-    jobs.push(
-      fetch(sheet, {
-        method: "POST",
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify({ token: process.env.LEADS_SHEET_TOKEN || "", ...row }),
-        redirect: "follow",
-        signal: AbortSignal.timeout(10_000),
-      })
-        .then(r => r.ok || failed("sheet", r.status))
-        .catch(e => failed("sheet", e?.name)),
-    );
+  const sent = (await Promise.all(jobs)).some(Boolean);
+  if (!sheet) return sent ? "ok" : "send_failed";
+  // The team already has it: add the row once the visitor has been answered, so a slow sheet never keeps them waiting.
+  if (sent) {
+    after(() => addRow(m.row));
+    return "ok";
   }
-  return (await Promise.all(jobs)).some(Boolean) ? "ok" : "send_failed";
+  return (await addRow(m.row)) ? "ok" : "send_failed";
 }

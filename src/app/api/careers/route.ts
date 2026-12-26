@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 import {
   RESUME_MAX_BYTES,
   areaLabel,
@@ -11,8 +11,9 @@ import {
   validate,
   type ApplicationPayload,
 } from "@/lib/careers/schema";
-import { fillTime, limiter, readBody, sameOrigin, sheetSafe } from "@/lib/shared/form-guard";
+import { fillTime, limiter, readBody, sameOrigin } from "@/lib/shared/form-guard";
 import { mailReady, sendMail } from "@/lib/shared/mail";
+import { addRow, sheetReady } from "@/lib/shared/sheet";
 import { CONTACT } from "@/lib/site";
 
 /* The careers form posts here (multipart: the answers plus the resume file). The applicant's details and CV
@@ -134,29 +135,23 @@ export async function POST(req: Request) {
   });
   if (!mailed) return json({ ok: false, code: "send_failed" }, 502);
 
-  // Optional: keep a row in the leads sheet too. The email above is what counts, so a failure here is ignored.
-  const sheet = process.env.LEADS_SHEET_URL;
-  if (sheet) {
-    await fetch(sheet, {
-      method: "POST",
-      headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify({
-        token: process.env.LEADS_SHEET_TOKEN || "",
+  // Optional: a row in the leads sheet too, added after the answer. The email above is what counts, so a failure is only logged.
+  if (sheetReady()) {
+    after(() =>
+      addRow({
         form: `Careers: ${area}`,
-        name: sheetSafe(p.name),
-        phone: sheetSafe(p.phone),
-        email: sheetSafe(p.email),
-        program: sheetSafe(p.position || area),
+        name: p.name,
+        phone: p.phone,
+        email: p.email,
+        program: p.position || area,
         goal: p.experience,
-        message: sheetSafe([p.note, p.link && `Link: ${p.link}`, p.subject && `Teach: ${p.subject}`, p.college && `College: ${p.college} ${p.gradYear}`, p.role && `Role: ${p.role}`, p.tools.length && `Tools: ${p.tools.join(", ")}`, `Resume: ${safeName(file.name)} (emailed)`]
+        message: [p.note, p.link && `Link: ${p.link}`, p.subject && `Teach: ${p.subject}`, p.college && `College: ${p.college} ${p.gradYear}`, p.role && `Role: ${p.role}`, p.tools.length && `Tools: ${p.tools.join(", ")}`, `Resume: ${safeName(file.name)} (emailed)`]
           .filter(Boolean)
-          .join("\n")),
-        page: sheetSafe(p.page),
-        campaign: sheetSafe(p.campaign),
+          .join("\n"),
+        page: p.page,
+        campaign: p.campaign,
       }),
-      redirect: "follow",
-      signal: AbortSignal.timeout(8_000),
-    }).catch(() => undefined);
+    );
   }
 
   return json({ ok: true });
