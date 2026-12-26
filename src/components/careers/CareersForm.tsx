@@ -2,6 +2,7 @@
 
 import { fillTime } from "@/lib/shared/fill-time";
 import { track } from "@/lib/track";
+import { privateWhatsApp } from "@/lib/whatsapp";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent, ReactNode } from "react";
 import {
@@ -259,7 +260,8 @@ export default function CareersForm() {
       fd.append("took", String(await fillTime(opened.current)));
       const { status: code, data } = await post(fd, setProgress);
       if (code >= 200 && code < 300 && data.ok) {
-        setStatus("done"); track("job_application", { form: "careers" });
+        setStatus("done");
+        if (!v.trap) track("job_application", { form: "careers" }); // the server answers "ok" to a bot too
         requestAnimationFrame(() => {
           thanks.current?.focus({ preventScroll: true });
           thanks.current?.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" });
@@ -506,7 +508,7 @@ export default function CareersForm() {
               <a className="pill-link" href={mailto()}>
                 Email {CONTACT.careersEmail}
               </a>
-              <a className="pill-link" href={`https://wa.me/919867394303?text=${encodeURIComponent(`Hi SkillSync, I'd like to apply (${v.position || areaLabel(v.area)}). My name is ${v.name || "(name)"}.`)}`} target="_blank" rel="noopener">
+              <a className="pill-link" {...privateWhatsApp(`Hi SkillSync, I'd like to apply (${v.position || areaLabel(v.area)}). My name is ${v.name || "(name)"}.`)}>
                 WhatsApp us
               </a>
             </div>

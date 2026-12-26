@@ -1,5 +1,6 @@
 /* The browser half of the newsletter box. Both footers (home, and every other page) use it. */
 import { fillTime } from "@/lib/shared/fill-time";
+import { track } from "@/lib/track";
 
 const FAILED = "We couldn\u2019t save that just now. Try again, or email enquiry@skillsyncinfinity.com and we\u2019ll add you.";
 
@@ -27,6 +28,7 @@ export async function subscribe(form: HTMLFormElement, opened: number, say: (msg
     });
     const data = await res.json().catch(() => ({}));
     if (res.ok && data.ok) {
+      if (!d.get("ssi_ref")) track("sign_up", { form: "newsletter" }); // the server answers "ok" to a bot too
       form.reset();
       say("Thank you. You\u2019re signed up for the SkillSync Infinity newsletter.");
     } else if (res.status === 422 && data.error) say(data.error);

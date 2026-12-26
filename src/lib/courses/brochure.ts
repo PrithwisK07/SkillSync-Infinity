@@ -108,11 +108,11 @@ export function openBrochure(o: Opts) {
       const took = await fillTime(opened);
       const r = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...payload, took }) });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok || j.ok === false) {
+      if (!r.ok || !j.ok) {
         if (j.errors) { Object.entries(j.errors as Record<string, string>).forEach(([k, v]) => say(k, v)); throw new Error("fix"); }
         throw new Error(j.code || "failed");
       }
-      track("generate_lead", { form: "brochure" });
+      if (!payload.trap) track("generate_lead", { form: "brochure" }); // the server answers "ok" to a bot too
       form.hidden = true;
       done.hidden = false;
       const note = done.querySelector<HTMLElement>(".bro-ok")!;

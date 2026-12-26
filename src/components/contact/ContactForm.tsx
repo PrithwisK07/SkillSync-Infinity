@@ -2,6 +2,7 @@
 
 import { fillTime } from "@/lib/shared/fill-time";
 import { track } from "@/lib/track";
+import { privateWhatsApp } from "@/lib/whatsapp";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent, ReactNode } from "react";
 import {
@@ -207,7 +208,7 @@ export default function ContactForm() {
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
         setStatus("done");
-        track("generate_lead", { form: "contact" });
+        if (!v.trap) track("generate_lead", { form: "contact" }); // the server answers "ok" to a bot too
         requestAnimationFrame(() => {
           thanks.current?.focus({ preventScroll: true });
           thanks.current?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
@@ -245,7 +246,7 @@ export default function ContactForm() {
           {" "}within one working day. For a faster answer during business hours, message us on WhatsApp.
         </p>
         <div className="acts">
-          <a className="btn solid" href={`https://wa.me/919867394303?text=${encodeURIComponent(whatsappText(v))}`} target="_blank" rel="noopener">
+          <a className="btn solid" {...privateWhatsApp(whatsappText(v))}>
             Message us on WhatsApp
           </a>
           <button className="btn" type="button" onClick={reset}>
@@ -422,7 +423,7 @@ export default function ContactForm() {
                 : "Your answers are still here. You can try again, or reach us directly."}
             </p>
             <div className="acts">
-              <a className="pill-link" href={`https://wa.me/919867394303?text=${encodeURIComponent(whatsappText(v))}`} target="_blank" rel="noopener">
+              <a className="pill-link" {...privateWhatsApp(whatsappText(v))}>
                 WhatsApp us this
               </a>
               <a className="pill-link" href={`mailto:${CONTACT.email}?subject=${encodeURIComponent("Enquiry from the website")}&body=${encodeURIComponent(whatsappText(v))}`}>
