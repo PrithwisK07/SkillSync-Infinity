@@ -964,7 +964,22 @@ Executive interviews test whether you can run tasks and explain basic metrics. M
 
   // Digital Marketing Salary in India (2026)
   "digital-marketing-salary-in-india": `
-A digital marketing executive in India typically earns ₹3.3–3.7 lakh a year with up to 5 years of experience, and freshers start at about ₹2.5–2.8 lakh, according to AmbitionBox data from over 48,000 salaries (updated 2 December 2026). Managers earn far more: AmbitionBox shows ₹10.9–12.1 lakh for digital marketing managers and ₹14.1–15.6 lakh for performance marketing managers. This guide breaks salaries down by role, experience, city and industry, and explains how to move up faster.
+A digital marketing fresher in India earns about ₹21,000 to ₹23,000 a month, and a digital marketing executive with up to 5 years of experience earns about ₹27,500 to ₹31,000. Managers typically earn about ₹91,000 to ₹1 lakh a month. These are AmbitionBox yearly figures, checked on 27 December 2026 and divided by 12, before tax and deductions. Your take-home pay will be lower.
+
+## What do different digital marketing roles pay?
+
+| Role | Per month, before tax | Per year | Experience covered |
+| [SEO executive](https://www.ambitionbox.com/profile/seo-executive-salary) | ₹22,000 to ₹24,000 | ₹2.6 to 2.9 lakh | 0 to 4 years |
+| [Digital marketing executive](https://www.ambitionbox.com/profile/digital-marketing-executive-salary) | ₹27,500 to ₹31,000 | ₹3.3 to 3.7 lakh | 0 to 5 years |
+| [Social media executive](https://www.ambitionbox.com/profile/social-media-executive-salary) | ₹28,000 to ₹32,000 | ₹3.4 to 3.8 lakh | 0 to 5 years |
+| [Content writer](https://www.ambitionbox.com/profile/content-writer-salary) | ₹32,500 to ₹36,000 | ₹3.9 to 4.3 lakh | 0 to 7 years |
+| [Digital marketing specialist](https://www.ambitionbox.com/profile/digital-marketing-specialist-salary) | ₹56,000 to ₹62,000 | ₹6.7 to 7.4 lakh | 1 to 8 years |
+| [Digital marketing manager](https://www.ambitionbox.com/profile/digital-marketing-manager-salary) | ₹91,000 to ₹1,00,000 | ₹10.9 to 12 lakh | 2 to 12 years |
+| [Performance marketing manager](https://www.ambitionbox.com/profile/performance-marketing-manager-salary) | ₹1,18,000 to ₹1,31,000 | ₹14.2 to 15.7 lakh | 2 to 10 years |
+
+Source: AmbitionBox, checked 27 December 2026. Pay for performance marketing managers is the highest here, although AmbitionBox shows its average fell 4% over two years.
+
+Payscale, which uses smaller samples, shows lower averages for some roles: a digital marketing specialist averages ₹4,01,506 base pay (231 profiles, August 2026), an SEO specialist ₹3,55,812 (109 profiles, November 2026), a social media manager ₹3,60,882 (210 profiles, November 2026) and a digital marketing manager ₹7,29,875 (266 profiles, August 2026). Different sites define roles differently, so treat any single figure as a guide, not a promise.
 
 ## What is the salary of a digital marketing fresher in India?
 
@@ -974,43 +989,30 @@ Your first salary depends heavily on what you can show: freshers who have run re
 
 ## How does digital marketing salary grow with experience?
 
-| Experience | Digital marketing executive (typical range) | Based on |
-| 0–1 year | ₹2.5–2.8 lakh a year | 6,800 salaries |
-| 1–3 years | ₹2.9–3.2 lakh a year | 26,800 salaries |
-| 3–6 years | ₹3.8–4.2 lakh a year | 14,900 salaries |
+| Experience | Executive, per month | Manager, per month |
+| 0 to 1 year | ₹21,000 to ₹23,000 | Not listed |
+| 1 to 3 years | ₹24,000 to ₹27,000 | ₹47,500 to ₹52,500 |
+| 3 to 6 years | ₹32,000 to ₹35,000 | ₹57,000 to ₹62,500 |
+| 6 to 9 years | Not listed | ₹78,000 to ₹86,000 |
 
-Source: AmbitionBox, Digital Marketing Executive, updated 2 December 2026. AmbitionBox also reports 9% growth in the average salary for this role over the last two years.
+Source: AmbitionBox, checked 27 December 2026 (yearly figures divided by 12). AmbitionBox also reports 9% growth in the average salary for digital marketing executives over the last two years.
 
 The bigger jumps come from changing role rather than staying an executive: moving into management or a specialist track such as performance marketing.
-
-## What do different digital marketing roles pay?
-
-| Role | Typical salary (AmbitionBox) | Experience covered | Based on |
-| SEO executive | ₹2.6–2.9 lakh | 0–4 years | 21,000 salaries |
-| Digital marketing executive | ₹3.3–3.7 lakh | 0–5 years | 48,300 salaries |
-| Social media executive | ₹3.4–3.8 lakh | 0–5 years | 9,500 salaries |
-| Content writer | ₹3.9–4.3 lakh | 0–7 years | 29,200 salaries |
-| Digital marketing manager | ₹10.9–12.1 lakh | 2–12 years | 26,500 salaries |
-| Performance marketing manager | ₹14.1–15.6 lakh | 2–10 years | 3,000 salaries |
-
-Source: AmbitionBox role pages, updated between 29 November and 2 December 2026. Figures are annual.
-
-Payscale, which uses smaller samples, shows lower averages for some roles: a digital marketing specialist averages ₹4,01,506 base pay (231 profiles, August 2026), an SEO specialist ₹3,55,812 (109 profiles, November 2026), a social media manager ₹3,60,882 (210 profiles, November 2026) and a digital marketing manager ₹7,29,875 (266 profiles, August 2026). Different sites define roles differently, so treat any single figure as a guide, not a promise.
 
 ## Which cities pay digital marketers the most?
 
 | City | Digital marketing executive (typical range) | Based on |
-| Bengaluru | ₹3.7–4.0 lakh | 5,500 salaries |
-| Mumbai | ₹3.6–4.0 lakh | 3,600 salaries |
+| Bengaluru | ₹3.6–4.0 lakh | 5,500 salaries |
+| Mumbai | ₹3.6–3.9 lakh | 3,600 salaries |
 | New Delhi | ₹3.3–3.7 lakh | 6,900 salaries |
-| Hyderabad | ₹3.3–3.7 lakh | 4,700 salaries |
-| Pune | ₹3.2–3.6 lakh | 4,500 salaries |
+| Hyderabad | ₹3.3–3.6 lakh | 4,700 salaries |
+| Pune | ₹3.2–3.5 lakh | 4,600 salaries |
 
-Source: AmbitionBox, updated 2 December 2026. Remote roles let marketers in smaller cities apply to companies in these metros; see our city guides for [Lucknow](/blog/digital-marketing-courses-in-lucknow), [Jaipur](/blog/digital-marketing-courses-in-jaipur), [Indore](/blog/digital-marketing-courses-in-indore) and others.
+Source: AmbitionBox, checked 27 December 2026. Remote roles let marketers in smaller cities apply to companies in these metros; see our city guides for [Lucknow](/blog/digital-marketing-courses-in-lucknow), [Jaipur](/blog/digital-marketing-courses-in-jaipur), [Indore](/blog/digital-marketing-courses-in-indore) and others.
 
 ## Which industries pay digital marketers more?
 
-For digital marketing executives, AmbitionBox shows the highest typical ranges in management consulting (₹4–4.5 lakh) and internet companies (₹4–4.4 lakh), followed by IT services and consulting (₹3.4–3.7 lakh), marketing and advertising agencies (₹3.2–3.6 lakh) and education and training (₹3.1–3.4 lakh). Agencies often pay less at the start but give fast, varied experience across many clients.
+For digital marketing executives, AmbitionBox shows the highest typical ranges in management consulting (₹4–4.4 lakh) and internet companies (₹3.9–4.3 lakh), followed by IT services and consulting (₹3.4–3.7 lakh), marketing and advertising agencies (₹3.2–3.6 lakh) and education and training (₹3.1–3.4 lakh). Agencies often pay less at the start but give fast, varied experience across many clients.
 
 ## How can you earn more in digital marketing?
 
@@ -1025,13 +1027,13 @@ If you are preparing for interviews, see our [digital marketing interview questi
 ## Frequently asked questions
 
 ? What is the starting salary in digital marketing in India?
-About ₹2.5–2.8 lakh a year for a digital marketing executive with less than a year of experience, according to AmbitionBox (about 6,800 salaries, updated 2 December 2026).
+About ₹21,000 to ₹23,000 a month (₹2.5–2.8 lakh a year) before tax for a digital marketing executive with less than a year of experience, according to AmbitionBox (checked 27 December 2026).
 
 ? What is the monthly salary of a digital marketing executive?
-The typical annual range of ₹3.3–3.7 lakh works out to roughly ₹27,500–31,000 a month before tax and deductions. In-hand pay is lower after PF and tax.
+About ₹27,500 to ₹31,000 a month before tax and deductions, based on a typical range of ₹3.3–3.7 lakh a year. In-hand pay is lower after PF and tax.
 
 ? Which digital marketing job pays the most?
-Among the roles above, performance marketing managers earn the most, at ₹14.1–15.6 lakh a year on AmbitionBox, followed by digital marketing managers at ₹10.9–12.1 lakh.
+Among the roles above, performance marketing managers earn the most, at ₹14.2–15.7 lakh a year on AmbitionBox, followed by digital marketing managers at ₹10.9–12 lakh.
 
 ? Is digital marketing a good career in India in 2026?
 It can be, especially if you build measurable skills such as performance marketing and analytics. Starting pay is modest, but salaries rise quickly once you can show results and move into specialist or manager roles.

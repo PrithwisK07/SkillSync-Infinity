@@ -53,8 +53,8 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
     description: "45 digital marketing interview questions with model answers for freshers, executives, analysts and managers, covering SEO, ads, GA4 and real scenarios.",
   },
   "digital-marketing-salary-in-india": {
-    title: "Digital Marketing Salary in India 2026: By Role and City",
-    description: "Digital marketing salaries in India for 2026 from AmbitionBox and Payscale: freshers, executives and managers by role, experience, city and industry.",
+    title: "Digital Marketing Salary in India: Per Month, by Role",
+    description: "Freshers earn about ₹21,000 to ₹23,000 a month and managers about ₹91,000 to ₹1 lakh, before tax. See pay by role, experience and city.",
   },
   "performance-marketing-course-in-india": {
     title: "Performance Marketing Course in India: How to Choose (2026)",
