@@ -329,11 +329,11 @@ export const COURSES: Course[] = [
       ["Is it online or offline?", "Live online, joinable from anywhere in India."],
       [
         "Is placement included?",
-        "Resume and LinkedIn review are included. Placement support is part of the separate 4-month Residency, and placement is not guaranteed.",
+        "Resume and LinkedIn review are included. Placement support is part of the separate 16-week Residency, and placement is not guaranteed.",
       ],
       [
         "How is it different from the Residency?",
-        "The Residency is a 4-month performance marketing programme with 1-on-1 mentoring, a real business project and part of the fee paid after placement.",
+        "The Residency is a 16-week performance marketing programme with 1-on-1 mentoring, a real business project and part of the fee paid after placement.",
       ],
     ],
     fee: "₹19,999",

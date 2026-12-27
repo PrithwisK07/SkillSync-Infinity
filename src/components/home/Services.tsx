@@ -411,7 +411,7 @@ export default function Services() {
         <div className="svc-rows">
           <article className="svc-row">
             <div className="l">
-              <small>4-month live residency</small>
+              <small>16-week live residency</small>
               <h3>AI Performance Marketing Residency</h3>
               <i>01</i>
             </div>

@@ -239,7 +239,7 @@ Fees and batch details change often, and several of these pages show offers. Con
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 | Digital Vidya CDMM (Certified Digital Marketing Master) | Online | 4–6 months (both figures appear on its page) | Rs. 65,000 |
 
@@ -308,7 +308,7 @@ Fees and batch details change often, and some pages show offers. Read the refund
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 
 SkillSync Infinity teaches 100% live online and has no Patna centre. We list our own programs here as one option among several; compare them on the same questions as everyone else.
@@ -377,7 +377,7 @@ Fees and batch details change often, and some pages show offers or conflicting f
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 
 SkillSync Infinity teaches 100% live online and has no Lucknow centre. We list our own programs here as one option among several; compare them on the same questions as everyone else.
@@ -446,7 +446,7 @@ Because most Kolkata institutes do not publish fees, ask for the total fee, what
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 
 SkillSync Infinity teaches 100% live online and has no Kolkata centre. We list our own programs here as one option among several; compare them on the same questions as everyone else.
@@ -515,7 +515,7 @@ Offer prices in Jaipur rarely show an end date. Ask what the fee will be on the 
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 
 SkillSync Infinity teaches 100% live online and has no Jaipur centre. We list our own programs here as one option among several; compare them on the same questions as everyone else.
@@ -584,7 +584,7 @@ Fees and batch details change often. Confirm the current fee, what it includes a
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 
 SkillSync Infinity teaches 100% live online and has no Ahmedabad centre. We list our own programs here as one option among several; compare them on the same questions as everyone else.
@@ -653,7 +653,7 @@ If a course promises a "guaranteed job", ask for the conditions in writing: what
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 
 SkillSync Infinity teaches 100% live online and has no Indore centre. We list our own programs here as one option among several; compare them on the same questions as everyone else.
@@ -722,7 +722,7 @@ Fees and batch details change often, and short-lived offers are common. Confirm 
 
 | Option | Format | Duration | Fee (as published) |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | Live online classes in batches of at most 15, 4 portfolio projects | 8 weeks | ₹19,999, EMI available |
-| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 4 months | Part of the fee is paid only after placement |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | Live online, real Meta and Google campaigns, 4-week residency on a real business | 16 weeks | Part of the fee is paid only after placement |
 | [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | Live online on weekends | 17–34 hours | From ₹2,999 |
 
 SkillSync Infinity teaches 100% live online and has no Chennai centre. We list our own programs here as one option among several; compare them on the same questions as everyone else.
@@ -2024,7 +2024,7 @@ Our guide on [how to choose a digital marketing course in India](/blog/how-to-ch
 ## How SkillSync Infinity uses both formats
 
 - **[AI Digital Marketer](/course/ai-digital-marketer)** (8 weeks, live online) is taught in small batches of at most 15 learners, with mentors reviewing your projects.
-- **[AI Performance Marketing Residency](/course/digital-marketing-ai)** (4 months) combines live batch classes with 1-on-1 mentoring reviews.
+- **[AI Performance Marketing Residency](/course/digital-marketing-ai)** (16 weeks) combines live batch classes with 1-on-1 mentoring reviews.
 - **[Entrepreneurship & AI Accelerator](/course/entrepreneurship-ai)** (15 weeks) is a 1-on-1 mentorship program for founders and business owners, built around your own business.
 
 ## Frequently asked questions
