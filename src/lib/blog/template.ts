@@ -56,7 +56,7 @@ export const card = (p, cls = '', full = false) => `<a class="post ${cls}" href=
 export const PROGRAMMES = {
   'Careers': ['AI Digital Marketer', 'ai-digital-marketer', [['Duration', '8 weeks'], ['Format', 'Live online classes with real projects'], ['Fee', '₹19,999, EMI available']]],
   'AI tools': ['AI Digital Marketer', 'ai-digital-marketer', [['Duration', '8 weeks'], ['Format', 'Live online classes with real projects'], ['Fee', '₹19,999, EMI available']]],
-  'Performance marketing': ['AI Performance Marketing Residency', 'digital-marketing-ai', [['Duration', '4 months'], ['Format', '100% live online'], ['Fee', 'On enquiry']]],
+  'Performance marketing': ['AI Performance Marketing Residency', 'digital-marketing-ai', [['Duration', '16 weeks'], ['Format', '100% live online'], ['Fee', 'On enquiry']]],
   'Entrepreneurship': ['Entrepreneurship & AI Accelerator', 'entrepreneurship-ai', [['Duration', '15 weeks'], ['Format', '1-on-1 mentorship'], ['Fee', '₹62,000']]]
 };
 
