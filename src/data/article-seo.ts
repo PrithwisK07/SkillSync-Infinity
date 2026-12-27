@@ -50,7 +50,7 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
   },
   "digital-marketing-interview-questions": {
     title: "Digital Marketing Interview Questions and Answers (2026)",
-    description: "30 digital marketing interview questions with model answers on SEO, Google Ads, Meta Ads, social media, GA4 and scenarios, plus how freshers should prepare.",
+    description: "45 digital marketing interview questions with model answers for freshers, executives, analysts and managers, covering SEO, ads, GA4 and real scenarios.",
   },
   "digital-marketing-salary-in-india": {
     title: "Digital Marketing Salary in India 2026: By Role and City",
@@ -149,6 +149,8 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
 /* Articles whose text changed after they were published, with the date of the last change. Shown on the page and
    used as the "last modified" date for search engines, so only move it when the text really changes. */
 export const UPDATED: Record<string, string> = {
+  "digital-marketing-interview-questions": "27 Dec 2026",
+  "digital-marketing-salary-in-india": "27 Dec 2026",
   "digital-marketing-courses-in-lucknow": "26 Dec 2026",
   "digital-marketing-courses-in-indore": "26 Dec 2026",
   "digital-marketing-courses-in-ahmedabad": "26 Dec 2026",

@@ -845,7 +845,7 @@ AmbitionBox shows a typical range of ₹2.6–2.9 lakh a year for SEO executives
 
   // Digital Marketing Interview Questions and Answers (2026)
   "digital-marketing-interview-questions": `
-Digital marketing interviews in India check whether you understand the basics of each channel, know the key metrics, and can think through a real campaign. Below are 30 common digital marketing interview questions with short model answers, covering fundamentals, SEO, Google Ads, Meta Ads, social media, analytics and scenario questions, plus how to prepare for a fresher interview.
+Digital marketing interviews in India check whether you understand the basics of each channel, know the key metrics, and can think through a real campaign. Below are 45 common digital marketing interview questions with short model answers. The first 30 cover the basics and suit freshers. The last 15 are grouped by role: executive, analyst, manager and programmatic.
 
 ## What do interviewers look for in a digital marketing fresher?
 
@@ -869,7 +869,7 @@ For a full list, see our [SEO interview questions and answers](/blog/seo-intervi
 
 ## Google Ads questions
 
-9. **What are the main Google Ads campaign types?** Search, Display, Video (YouTube), Shopping, Performance Max, Demand Gen and App campaigns.
+9. **What are the main Google Ads campaign types?** Search, Display, Video (YouTube), Shopping, Performance Max, Demand Gen and App campaigns. Google is moving Display campaigns into Demand Gen, so mention that if you are asked about Display.
 10. **What are keyword match types?** Broad match (related searches, widest reach), phrase match (searches that include the meaning of the phrase) and exact match (searches with the same meaning as the keyword).
 11. **What is Quality Score?** A 1–10 rating of how relevant your ads, keywords and landing pages are, based on expected click-through rate, ad relevance and landing page experience. A higher score can lower costs.
 12. **What are negative keywords?** Terms you exclude so your ads don't show for irrelevant searches, such as "free" or "jobs" for a paid course.
@@ -905,6 +905,33 @@ More on ad copy in our [Meta ad copy guide for Indian small businesses](/blog/me
 29. **How do you use AI tools in marketing?** For drafting copy and ideas, research, summarising data and producing creative variations, always checking facts and editing for the brand's voice. Be ready to show an example.
 30. **Why do you want to work in digital marketing?** Give a genuine reason and back it with something you did: a page you grew, an ad you ran or a skill you practised.
 
+## Digital marketing executive interview questions
+
+31. **What does a digital marketing executive do each day?** Runs and checks live campaigns, publishes content, answers or passes on leads, updates reports and fixes small problems such as a broken form. Mention the tools you have used for each task.
+32. **How do you plan a month of social media posts?** Start with the business goal, choose three or four themes, decide the formats, add key dates, then write and schedule. Review results each week and change what is not working.
+33. **How would you report a campaign to your manager?** Lead with the result against the target, then spend, cost per lead and what changed. End with what you will do next. Keep it to one page.
+34. **You manage five tasks and all are urgent. What do you do first?** Fix anything that is wasting money or losing leads, such as a broken landing page. Then work by deadline, and tell your manager early if something will be late.
+
+## Digital marketing analyst interview questions
+
+35. **Which attribution models does GA4 offer?** Mainly data-driven attribution, which shares credit across the channels that led to a conversion, and last click, which gives credit to the final channel. Say which one a report uses before comparing channels.
+36. **Why do Google Ads and GA4 show different conversion numbers?** They can use different attribution models, counting settings and dates. Google Ads usually reports a conversion on the day of the ad click, while GA4 reports it on the day it happened. Consent choices and tracking errors also cause gaps.
+37. **Website traffic fell 30% this week. How do you investigate?** First check that tracking still works. Then split the drop by channel, page, device and location to find where it happened. Compare with the same period earlier, and look for site changes, paused ads or seasonality.
+38. **What is the difference between a metric and a KPI?** A metric is any number you can measure, such as page views. A KPI is a metric tied to a business goal, such as cost per qualified lead.
+39. **How do you know if an A/B test result is reliable?** Decide the sample size and the main metric before you start, run the test for full weeks, and check statistical significance. Do not stop early because one version looks ahead.
+
+## Digital marketing manager interview questions
+
+40. **How would you divide a monthly budget across channels?** Start from the target and the cost per customer the business can afford. Put most of the budget into channels with proven results, keep a small share for tests, and move money as results come in.
+41. **How do you set targets for a marketing team?** Work back from revenue: sales needed, leads needed at the current conversion rate, then traffic and spend. Give each person a number they can influence.
+42. **Leads are high but sales are low. What do you do?** Check lead quality by campaign, speed of follow-up and what the sales team hears on calls. Then change the targeting, the offer or the form questions, and judge campaigns on cost per qualified lead.
+43. **How do you handle a campaign that failed?** Say what you expected, what happened, how quickly you noticed, and what you changed. Use a real example with numbers.
+
+## Programmatic and DV360 interview questions
+
+44. **What is programmatic advertising?** Buying ad space through software, often by real-time auction, instead of agreeing each placement by hand.
+45. **What is DV360, and how is it different from Google Ads?** Display & Video 360 is Google's programmatic buying platform. It buys through ad exchanges and through direct and guaranteed deals with publishers, and is mostly used by larger advertisers and agencies. Google Ads covers Search and Google's own ad network, and is simpler to start with.
+
 ## How should you prepare for a digital marketing interview?
 
 - **Study the company's own marketing.** Look at its website, ads and social pages, and prepare one improvement you would suggest.
@@ -927,6 +954,12 @@ Give a genuine reason and support it with something you did, such as a page you 
 
 ? Which certifications help in digital marketing interviews?
 Free certifications such as Google Ads and Google Analytics show basic knowledge, but interviewers value proof of real work, like a campaign you ran or a portfolio, more than certificates alone.
+
+? What is asked in a digital marketing analyst interview?
+Expect questions on GA4, attribution, UTM tags, A/B testing and how you would investigate a sudden change in traffic or leads. Many employers also give a small data exercise.
+
+? How is a manager interview different from an executive interview?
+Executive interviews test whether you can run tasks and explain basic metrics. Manager interviews test budgets, targets, team decisions and how marketing affects sales.
 `,
 
   // Digital Marketing Salary in India (2026)
@@ -981,7 +1014,7 @@ For digital marketing executives, AmbitionBox shows the highest typical ranges i
 
 ## How can you earn more in digital marketing?
 
-1. **Specialise in a skill tied to revenue.** Performance marketing (running Meta and Google ads against sales and leads) pays the most of the roles above, because results are easy to measure.
+1. **Specialise in a skill tied to revenue.** Performance marketing (running Meta and Google ads against sales and leads) pays the most of the roles above, because results are easy to measure. Our 16-week [AI Performance Marketing course](/course/digital-marketing-ai) covers Meta and Google ads with live projects.
 2. **Show results with numbers.** "Cut cost per lead from ₹180 to ₹95" moves an offer more than a list of tools.
 3. **Learn analytics.** Marketers who can set up tracking in GA4 and read the data are trusted with bigger budgets.
 4. **Use AI tools well.** Producing more tested creative and analysis in less time is now expected in many teams.

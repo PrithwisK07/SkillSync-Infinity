@@ -113,7 +113,7 @@ export const POSTS: Post[] = [
     date: "2 Dec 2026",
     cat: "Careers",
     min: 9,
-    sum: "Thirty questions across SEO, paid ads, social, analytics and scenarios.",
+    sum: "Forty-five questions across SEO, paid ads, social, analytics and job roles.",
   },
   {
     title: "Digital Marketing Salary in India (2026)",
