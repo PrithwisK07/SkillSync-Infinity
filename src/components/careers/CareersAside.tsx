@@ -1,4 +1,5 @@
 import { CONTACT } from "@/lib/site";
+import { DIRECT } from "@/lib/whatsapp";
 import { prettySize, RESUME_MAX_BYTES } from "@/lib/careers/schema";
 
 export default function CareersAside() {
@@ -16,7 +17,7 @@ export default function CareersAside() {
             <a href={`mailto:${CONTACT.careersEmail}?subject=${encodeURIComponent("Application")}`}>{CONTACT.careersEmail}</a>
           </li>
           <li>
-            <a href="https://wa.me/919867394303" target="_blank" rel="noopener">
+            <a {...DIRECT} href="https://wa.me/919867394303" target="_blank" rel="noopener">
               WhatsApp {CONTACT.phone}
             </a>
           </li>

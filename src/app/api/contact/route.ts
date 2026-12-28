@@ -71,7 +71,7 @@ export async function POST(req: Request) {
     replyTo: p.email,
     fields,
     row: {
-      form: p.campaign === "brochure-popup" ? "Brochure download" : "Enquiry", // the two names the sheet uses
+      form: p.campaign === "brochure-popup" ? "Brochure download" : p.campaign === "whatsapp-popup" ? "WhatsApp" : "Enquiry", // the names the sheet uses
       name: p.name,
       phone: p.phone,
       email: p.email,
