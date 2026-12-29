@@ -2,6 +2,7 @@
 /* The HTML of the course cards and of one course's page. Plain strings with no browser code, so the same design is
    drawn in the browser by the /courses engine and on the server by /course/<slug>, /skill-sprints and /pay-after-placement. */
 import { COURSES, COURSE_LINKS, batchNote, longDate, upcomingBatch, type Course } from "@/data/courses";
+import { GOOGLE_REVIEWS_URL, REVIEWS } from "@/data/reviews";
 import { TOOL_ICONS } from "@/data/tool-icons";
 
 const L = COURSE_LINKS;
@@ -185,8 +186,18 @@ function fullParts(c, mods) {
 }
 const learnHtml = c => `<ul class="learn2">${c.out.map(o => `<li>${esc(o)}</li>`).join('')}</ul>`;
 
+/** The Google reviews that data/reviews.ts gives to this page, or nothing if it gives none. */
+export function reviewsHtml(page, heading) {
+  const list = REVIEWS.filter(r => r.page === page);
+  if (!list.length) return '';
+  return `<h2>${esc(heading)}</h2>
+    <div class="revs">${list.map(r => `<figure class="rev"><span class="stars" role="img" aria-label="${r.stars} out of 5 stars">${'★'.repeat(r.stars)}</span><blockquote>${esc(r.text)}</blockquote><figcaption><b>${esc(r.name)}</b><small>${esc(r.source)}</small></figcaption></figure>`).join('')}</div>
+    <a class="revlink" href="${GOOGLE_REVIEWS_URL}" target="_blank" rel="noopener">Read our reviews on Google</a>`;
+}
+
 /** The whole detail view of one course, as HTML. Drawn by /courses#slug in the browser and by /course/<slug> on the server. */
 export function detailHtml(c) {
+  const reviews = reviewsHtml(`/course/${c.slug}`, 'What a learner says');
   const group = c.mods.some(m => m[2]);
 
   const num = i => String(i + 1).padStart(2, '0');
@@ -206,6 +217,7 @@ export function detailHtml(c) {
     ${c.page ? fullParts(c, curriculum) : `<section class="blk"><h2>What you’ll learn</h2>${learnHtml(c)}</section>
     <section class="blk" id="curr">${curriculum('Course contents')}</section>`}
     ${c.roles?.length ? `<section class="blk"><h2>Where it can lead</h2><div class="roles">${c.roles.map(r => `<span>${esc(r)}</span>`).join('')}</div><p class="fine">Roles this course prepares you for. It is not a job guarantee.</p></section>` : ''}
+    ${reviews ? `<section class="blk">${reviews}</section>` : ''}
     <section class="blk faq"><h2>Common questions</h2>${c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
   </div>`;
 

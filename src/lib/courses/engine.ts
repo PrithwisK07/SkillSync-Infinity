@@ -5,7 +5,7 @@
 import { COURSE_LINKS, COURSES_SOON } from "@/data/courses";
 import { trackGlobalListeners } from "@/lib/dispose";
 import { listenForBrochures, wireDetail } from "./detail";
-import { C, CALL_ICON, CATS, TI, WA_ICON, art, ask, callUrl, card, detailHtml, esc, logo, short, wa } from "./template";
+import { C, CALL_ICON, CATS, TI, WA_ICON, art, ask, callUrl, card, detailHtml, reviewsHtml, esc, logo, short, wa } from "./template";
 
 export function initCourses(): () => void {
   return trackGlobalListeners(() => {
@@ -69,6 +69,7 @@ export function initCourses(): () => void {
 
   function library() {
     const progs = C.filter(c => c.kind === 'program');
+    const reviews = reviewsHtml('/courses', 'What learners say about SkillSync Infinity');
     view.innerHTML = `
     <section class="hero">
       <h1>Learn it live.<br><em>Build it for real</em></h1>
@@ -100,6 +101,7 @@ export function initCourses(): () => void {
       <div class="grid" id="grid"></div><p class="empty" id="empty" hidden>No courses match. Try another word, or clear the filters.</p>
       <nav class="pgn" id="pages" aria-label="Pagination" hidden></nav>
     </div></section>
+    ${reviews ? `<section class="reviews"><div class="wrap">${reviews}</div></section>` : ''}
     ${SOON.length ? `<section class="soon"><div class="wrap"><div class="blockhead"><h2>Coming soon</h2><p>Join the waitlist and we will message you early-bird pricing before the batch opens.</p></div>
       <div class="two">${SOON.map(s => `<div class="sc"><div><span class="badge">Waitlist</span><h3>${esc(s.title)}</h3><p>${esc(s.note)}</p></div><a class="pill purple" href="${wa(`Hi SkillSync Infinity, please add me to the waitlist for ${s.title}`)}" target="_blank" rel="noopener">Join the waitlist</a></div>`).join('')}</div></div></section>` : ''}
     <div class="wrap"><section class="cta"><div><h2>Not sure where to <em>start?</em></h2><p>Talk to a founder for 15 minutes. We will look at your goals and tell you honestly which course fits, or whether you need one at all.</p></div>

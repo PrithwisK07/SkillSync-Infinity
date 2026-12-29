@@ -189,6 +189,18 @@ button{cursor:pointer}
 .cc:hover h3{color:var(--purple)}
 .typebar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
 
+/* learners' Google reviews: a row on /courses, one card on a course's page */
+.reviews{padding:0 0 clamp(52px,6vw,88px)}
+.reviews h2{font-size:clamp(32px,3.6vw,50px);margin-bottom:30px}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px}
+.rev{display:flex;flex-direction:column;gap:14px;margin:0;border:1px solid var(--line);border-radius:22px;padding:24px 26px;background:#fff}
+.rev .stars{align-self:flex-start;color:var(--purple);font-size:20px;line-height:1;letter-spacing:3px}
+.rev blockquote{margin:0;font-size:16px;line-height:1.6;color:#3f3d46}
+.rev figcaption{margin-top:auto}
+.rev figcaption b{display:block;font:600 15px/1.4 var(--sans)}
+.rev figcaption small{font:500 13px/1.4 var(--sans);color:var(--mute)}
+.revlink{display:inline-block;margin-top:20px;font-weight:600;color:var(--purple);text-decoration:underline;text-underline-offset:3px}
+
 .soon{padding:0 0 clamp(52px,6vw,88px)}
 .soon .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .sc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;border:1.5px dashed #b3a6e6;border-radius:22px;background:#f7f5ff;padding:26px 28px}
