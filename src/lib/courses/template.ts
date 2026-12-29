@@ -211,7 +211,7 @@ export function detailHtml(c) {
 
   const desc = c.lead ? c.lead.intro : c.page ? c.page.intro : c.kind === 'sprint' || c.kind === 'long' ? `${c.tag} Taught live online by an industry trainer, with a SkillSync Infinity certificate at the end.` : c.tag;
   const cover = `<div class="cover">${art(c)}<div class="tags"><span>Live online</span><span>${esc(short(c.cat))}</span><span>Certificate included</span></div></div>`;
-  const lead = `${cover}<div class="lead">${byHtml}<h1>${esc(c.lead ? c.lead.h1 : c.title)}</h1>${c.lead ? `<p class="under">${esc(c.lead.under)}</p>` : ''}<p class="stand">${esc(desc)}</p></div>`;
+  const lead = `${cover}<div class="lead">${byHtml}<h1>${esc(c.lead ? c.lead.h1 : c.title)}</h1>${c.lead ? `<p class="under">${esc(c.lead.under)}</p>` : ''}<p class="stand">${esc(desc)}</p>${c.seeAlso ? `<p class="fine">${esc(c.seeAlso[0])} <a href="${c.seeAlso[1]}" style="text-decoration:underline">${esc(c.seeAlso[2])}</a>.</p>` : ''}</div>`;
   const mainFull = main.replace('<div class="main">', '<div class="main">' + lead);
 
   const related = [...C.slice(c.i + 1), ...C.slice(0, c.i)].sort((a, b) => (b.cat === c.cat) - (a.cat === c.cat) || 0).slice(0, 3);

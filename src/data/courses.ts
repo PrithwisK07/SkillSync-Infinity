@@ -137,6 +137,66 @@ const digitalMarketerLead: SearchLead = {
     "This AI digital marketing course teaches beginners the main parts of the job: SEO, Meta and Google Ads, social media and analytics. You use AI tools such as ChatGPT, Claude and Canva for research, writing and creative work. Classes are live online in batches of up to 15, for about 2 to 3 hours a week plus project work. You finish with 4 projects reviewed by a mentor, ready to show in interviews.",
 };
 
+const uiUxLead: SearchLead = {
+  title: "UI/UX Design Course Online: Live Weekend Classes",
+  description:
+    "Learn user research, wireframes and Figma prototyping in a live online weekend UI/UX design course. Build a mobile app case study. Fee from ₹2,999.",
+  h1: "UI/UX Design Course Online",
+  under: "The UI/UX Design weekend course: live online, 17 to 34 hours.",
+  intro:
+    "This live online UI/UX design course takes you from user research to a clickable Figma prototype. Classes run on weekends for 17 to 34 hours, and the fee starts from ₹2,999. You finish by designing a mobile app and presenting it as a case study.",
+};
+
+const embeddedLead: SearchLead = {
+  title: "Embedded Systems Course Online: 3 Months, Live",
+  description:
+    "Learn Embedded C, Arduino and ATmega328 in a 3-month live online embedded systems course. Practise in Proteus and TinkerCAD. Fee ₹4,999.",
+  h1: "Embedded Systems Course Online",
+  under: "The Embedded Systems course: 3 months, live online with an industry trainer.",
+  intro:
+    "This 3-month embedded systems course is taught live online and costs ₹4,999. You program Arduino and the ATmega328 in Embedded C, and simulate circuits in Proteus and TinkerCAD. You move from single LEDs to LCDs, seven-segment displays and motors.",
+};
+
+const vlsiLead: SearchLead = {
+  title: "VLSI Course Online: Verilog, Live on Weekends",
+  description:
+    "Learn CMOS basics, digital design, Verilog and timing analysis in a live online weekend VLSI course. Design and verify a circuit. Fee from ₹2,999.",
+  h1: "VLSI Course Online",
+  under: "The VLSI weekend course: live online, 17 to 34 hours.",
+  intro:
+    "This live online VLSI course teaches how chips are designed and checked, from CMOS basics to Verilog. Classes run on weekends for 17 to 34 hours, and the fee starts from ₹2,999. For your project, you design, simulate and verify a digital circuit, such as a traffic light controller.",
+};
+
+const fullStackLead: SearchLead = {
+  title: "Full Stack Developer Course Online: Live Weekends",
+  description:
+    "Build and deploy a web app with React, Node.js, Express and MongoDB in a live online weekend full stack developer course. Fee from ₹2,999.",
+  h1: "Full Stack Developer Course Online",
+  under: "The Full-Stack Web Development weekend course: live online, 17 to 34 hours.",
+  intro:
+    "In this live online full stack developer course, you build a complete web app with React, Node.js, Express and MongoDB. Classes run on weekends for 17 to 34 hours, and the fee starts from ₹2,999. Your project is a working app with login, deployed to the cloud.",
+};
+
+const clinicalLead: SearchLead = {
+  title: "Clinical Research Course Online: Live Weekends",
+  description:
+    "Learn trial phases, ICH-GCP, clinical data and drug safety reporting in a live online weekend clinical research course. Fee from ₹2,999.",
+  h1: "Clinical Research Course Online",
+  under: "The Clinical Trial & Research weekend course: live online, 17 to 34 hours.",
+  intro:
+    "This live online clinical research course explains how trials are planned, run and monitored. It covers ICH-GCP, Indian regulations, clinical data and safety reporting. Classes run on weekends for 17 to 34 hours, and the fee starts from ₹2,999.",
+};
+
+const medicalCodingLead: SearchLead = {
+  title: "Medical Coding Course Online: ICD-10, CPT, HCPCS",
+  description:
+    "Learn ICD-10-CM, CPT and HCPCS coding in a live online weekend medical coding course, with patient chart practice. Fee from ₹2,999.",
+  h1: "Medical Coding Course Online",
+  under: "The Medical Coding weekend course: live online, 17 to 34 hours.",
+  intro:
+    "This live online medical coding course teaches you to turn patient records into ICD-10-CM, CPT and HCPCS codes. Classes run on weekends for 17 to 34 hours, and the fee starts from ₹2,999. You practise on a set of real-style patient charts.",
+};
+
 export const COURSES: Course[] = [
   {
     slug: "digital-marketing-ai",
@@ -506,7 +566,7 @@ export const COURSES: Course[] = [
     ],
     proj: "",
     tools: ["Python", "Anaconda", "Jupyter", "NumPy", "pandas", "Matplotlib", "Seaborn", "SQL", "Power BI", "DAX"],
-    roles: ["Data analyst", "Junior data scientist", "AI / prompt specialist", "Business analyst"],
+    roles: ["Data analyst", "Junior data scientist"],
     who: [
       "Students in CS, IT, maths, statistics and commerce",
       "Working professionals adding AI and data skills",
@@ -537,6 +597,7 @@ export const COURSES: Course[] = [
     cat: "Electronics & engineering",
     kind: "long",
     tag: "Program the small computers built into everyday electronics, working close to the hardware in Embedded C.",
+    lead: embeddedLead,
     out: [
       "Explain microprocessor and microcontroller architecture",
       "Read the ATmega328 memory and register map",
@@ -593,7 +654,7 @@ export const COURSES: Course[] = [
       "LCD",
       "Motors",
     ],
-    roles: ["Embedded engineer", "IoT developer", "VLSI design trainee", "EV / automotive engineer"],
+    roles: ["Embedded engineer", "IoT developer"],
     who: [
       "ECE and EEE students",
       "Mechanical students moving into EV and robotics",
@@ -608,6 +669,9 @@ export const COURSES: Course[] = [
     fmt: "Live online with an industry trainer",
     badge: "3-month course",
     faq: [
+      ["Which microcontroller will I learn?", "The ATmega328, the chip used with Arduino in this course. You use both C functions and direct register commands."],
+      ["Which simulation software is covered?", "Proteus and TinkerCAD."],
+      ["What is taught each month?", "Month 1 covers microcontroller basics and Arduino. Month 2 covers simulation and LED programs. Month 3 covers seven-segment displays, LCDs and motors."],
       ["How is it taught?", "Live online with an industry trainer, over 3 months."],
       ["What does it cost?", "₹4,999 for the full 3-month course."],
       [
@@ -643,7 +707,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build a simple AI model that classifies real data and explain how it decides",
     tools: ["Python", "Jupyter", "NumPy", "scikit-learn", "ChatGPT"],
-    roles: ["Data analyst", "Junior data scientist", "AI / prompt specialist", "Business analyst"],
+    roles: ["AI / prompt specialist"],
     who: [
       "Students in CS, IT, maths, statistics and commerce",
       "Working professionals adding AI and data skills",
@@ -718,7 +782,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build an AI assistant that answers from your documents and automates one real task",
     tools: ["ChatGPT", "Claude", "Gemini", "Python", "LangChain", "Zapier"],
-    roles: ["Data analyst", "Junior data scientist", "AI / prompt specialist", "Business analyst"],
+    roles: ["AI / prompt specialist"],
     who: [
       "Students in CS, IT, maths, statistics and commerce",
       "Working professionals adding AI and data skills",
@@ -778,7 +842,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build a sales performance dashboard and write three recommendations from it",
     tools: ["Excel", "Google Sheets", "SQL", "Power BI"],
-    roles: ["Data analyst", "Junior data scientist", "AI / prompt specialist", "Business analyst"],
+    roles: ["Data analyst"],
     who: [
       "Students in CS, IT, maths, statistics and commerce",
       "Working professionals adding AI and data skills",
@@ -844,7 +908,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Write a requirements document and process map for a real business problem",
     tools: ["Excel", "Jira", "Confluence", "Lucidchart", "Power BI"],
-    roles: ["Data analyst", "Junior data scientist", "AI / prompt specialist", "Business analyst"],
+    roles: ["Business analyst"],
     who: [
       "Students in CS, IT, maths, statistics and commerce",
       "Working professionals adding AI and data skills",
@@ -910,7 +974,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Predict a real-world outcome from a public dataset and present the model",
     tools: ["Python", "pandas", "NumPy", "scikit-learn", "Matplotlib", "Jupyter"],
-    roles: ["Data analyst", "Junior data scientist", "AI / prompt specialist", "Business analyst"],
+    roles: ["Junior data scientist"],
     who: [
       "Students in CS, IT, maths, statistics and commerce",
       "Working professionals adding AI and data skills",
@@ -967,7 +1031,7 @@ export const COURSES: Course[] = [
     ],
     proj: "A command-line app that solves a daily task, such as an expense tracker",
     tools: ["Python", "VS Code", "Jupyter", "Git"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Software developer"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1027,7 +1091,7 @@ export const COURSES: Course[] = [
     ],
     proj: "A library management console app using classes and collections",
     tools: ["Java JDK", "IntelliJ IDEA", "Git"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Software developer"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1087,7 +1151,7 @@ export const COURSES: Course[] = [
     ],
     proj: "A set of interview-style problems across every topic, with an explanation of your approach",
     tools: ["Python", "VS Code", "LeetCode", "HackerRank"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Software developer"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1144,7 +1208,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build and publish a responsive portfolio website",
     tools: ["HTML", "CSS", "JavaScript", "React", "VS Code", "Git"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Web developer"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1185,6 +1249,8 @@ export const COURSES: Course[] = [
     cat: "Programming & cloud",
     kind: "sprint",
     tag: "Build complete web apps with a React front end, a Node.js back end and a database.",
+    lead: fullStackLead,
+    seeAlso: ["New to HTML, CSS and JavaScript? See", "/course/front-end-web-development", "Front-End Web Development"],
     out: [
       "Build a React front end that talks to an API",
       "Create a REST API with Node.js and Express",
@@ -1201,7 +1267,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build and deploy a full-stack app with login, such as a task manager",
     tools: ["React", "Node.js", "Express", "MongoDB", "Git", "Postman"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Web developer", "Software developer"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1217,6 +1283,9 @@ export const COURSES: Course[] = [
     badge: "Weekend sprint",
     note: "Batch dates are confirmed by an advisor",
     faq: [
+      ["Which stack does the course teach?", "React, Node.js, Express and MongoDB, with SQL basics as well."],
+      ["Do I need to know HTML, CSS and JavaScript?", "The course opens with a refresher on all three. To learn them more fully first, see our Front-End Web Development course."],
+      ["What will I build?", "A full-stack app with login, such as a task manager, that you deploy to the cloud."],
       ["How is it taught?", "Live online on weekends with an industry trainer, over 17 to 34 hours."],
       [
         "What does it cost?",
@@ -1258,7 +1327,7 @@ export const COURSES: Course[] = [
     ],
     proj: "A working Android app, such as a notes or expense app, that saves data",
     tools: ["Android Studio", "Kotlin", "Jetpack Compose", "Firebase", "Git"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Software developer"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1315,7 +1384,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Host a website on a cloud platform with storage and a custom domain",
     tools: ["AWS", "Microsoft Azure", "Google Cloud"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Cloud associate"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1372,7 +1441,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Deploy a scalable web app on AWS with a load balancer and a database",
     tools: ["AWS Console", "AWS CLI", "EC2", "S3", "RDS", "Lambda", "CloudWatch"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Cloud associate"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1432,7 +1501,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build a CI/CD pipeline that tests, containerises and deploys an app",
     tools: ["Linux", "Git", "GitHub Actions", "Jenkins", "Docker", "Kubernetes", "Terraform"],
-    roles: ["Software developer", "Web developer", "Cloud associate", "Junior DevOps engineer"],
+    roles: ["Junior DevOps engineer"],
     who: [
       "Students (engineering, BCA, MCA, science)",
       "Freshers building projects for placements",
@@ -1489,7 +1558,7 @@ export const COURSES: Course[] = [
     ],
     proj: "A smart home sensor system with a live dashboard",
     tools: ["Arduino", "ESP32", "Raspberry Pi", "MQTT", "ThingSpeak", "Blynk"],
-    roles: ["Embedded engineer", "IoT developer", "VLSI design trainee", "EV / automotive engineer"],
+    roles: ["IoT developer", "Embedded engineer"],
     who: [
       "ECE and EEE students adding skills beyond the syllabus",
       "Mechanical students moving into EV and robotics",
@@ -1530,6 +1599,7 @@ export const COURSES: Course[] = [
     cat: "Electronics & engineering",
     kind: "sprint",
     tag: "How integrated circuits are designed and verified, from CMOS basics to writing and simulating Verilog.",
+    lead: vlsiLead,
     out: [
       "Explain the VLSI design flow",
       "Design combinational and sequential circuits",
@@ -1546,7 +1616,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Design, simulate and verify a digital circuit, such as a traffic light controller",
     tools: ["Verilog", "Xilinx Vivado", "ModelSim"],
-    roles: ["Embedded engineer", "IoT developer", "VLSI design trainee", "EV / automotive engineer"],
+    roles: ["VLSI design trainee"],
     who: [
       "ECE and EEE students",
       "Mechanical students moving into EV and robotics",
@@ -1562,6 +1632,9 @@ export const COURSES: Course[] = [
     badge: "Weekend sprint",
     note: "Batch dates are confirmed by an advisor",
     faq: [
+      ["Which tools will I use?", "Verilog, Xilinx Vivado and ModelSim."],
+      ["Does it cover front-end or back-end VLSI?", "Most of the course is front-end work: digital design, Verilog, simulation and verification. The first module explains how front-end and back-end differ."],
+      ["Is FPGA included?", "Yes. The last module covers running a design on an FPGA."],
       ["How is it taught?", "Live online on weekends with an industry trainer, over 17 to 34 hours."],
       [
         "What does it cost?",
@@ -1603,7 +1676,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build and program an obstacle-avoiding robot",
     tools: ["Arduino", "Python", "Tinkercad", "ROS (intro)"],
-    roles: ["Embedded engineer", "IoT developer", "VLSI design trainee", "EV / automotive engineer"],
+    roles: ["Embedded engineer"],
     who: [
       "ECE and EEE students",
       "Mechanical students moving into EV and robotics",
@@ -1666,7 +1739,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Model a simple EV powertrain and estimate its range",
     tools: ["MATLAB", "Simulink"],
-    roles: ["Embedded engineer", "IoT developer", "VLSI design trainee", "EV / automotive engineer"],
+    roles: ["EV / automotive engineer"],
     who: [
       "ECE and EEE students",
       "Mechanical students moving into EV and robotics",
@@ -1729,7 +1802,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Research and present a nanotechnology application case study",
     tools: ["Research papers", "Simulation tools"],
-    roles: ["Embedded engineer", "IoT developer", "VLSI design trainee", "EV / automotive engineer"],
+    roles: [],
     who: [
       "ECE and EEE students",
       "Mechanical students moving into EV and robotics",
@@ -1770,6 +1843,7 @@ export const COURSES: Course[] = [
     cat: "Business, management & finance",
     kind: "sprint",
     tag: "How businesses reach and convert customers online.",
+    seeAlso: ["Looking for a longer programme? See", "/course/ai-digital-marketer", "AI Digital Marketer"],
     out: [
       "Plan a digital marketing strategy and funnel",
       "Optimise content for search engines",
@@ -1789,7 +1863,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Plan a complete digital marketing campaign for a real brand",
     tools: ["Meta Ads Manager", "Google Ads", "GA4", "Canva", "ChatGPT", "Mailchimp"],
-    roles: ["Digital marketing executive", "HR executive", "Junior financial analyst", "Project coordinator"],
+    roles: ["Digital marketing executive"],
     who: [
       "BBA, BCom and MBA students",
       "Working professionals moving into management",
@@ -1846,7 +1920,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Design a hiring and onboarding plan for a growing company",
     tools: ["Excel", "HRMS tools", "LinkedIn Recruiter"],
-    roles: ["Digital marketing executive", "HR executive", "Junior financial analyst", "Project coordinator"],
+    roles: ["HR executive"],
     who: [
       "BBA, BCom and MBA students",
       "Working professionals moving into management",
@@ -1903,7 +1977,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Analyse a listed company's financial statements and build a simple model",
     tools: ["Excel", "Tally", "Google Sheets"],
-    roles: ["Digital marketing executive", "HR executive", "Junior financial analyst", "Project coordinator"],
+    roles: ["Junior financial analyst"],
     who: [
       "BBA, BCom and MBA students",
       "Working professionals moving into management",
@@ -1940,7 +2014,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "stock-market",
-    title: "Stock Marketing",
+    title: "Stock Market",
     cat: "Business, management & finance",
     kind: "sprint",
     tag: "How the stock market works, plus the basics of fundamental and technical analysis and risk management.",
@@ -1960,7 +2034,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Research and present a stock analysis using fundamental and technical methods",
     tools: ["TradingView", "Screener", "NSE / BSE data"],
-    roles: ["Digital marketing executive", "HR executive", "Junior financial analyst", "Project coordinator"],
+    roles: ["Junior financial analyst"],
     who: [
       "BBA, BCom and MBA students",
       "Working professionals moving into management",
@@ -2001,6 +2075,7 @@ export const COURSES: Course[] = [
     cat: "Business, management & finance",
     kind: "sprint",
     tag: "Shape an idea into a business: find a real problem, test it, build a business model and pitch it.",
+    seeAlso: ["Looking for a longer programme? See", "/course/entrepreneurship-ai", "Entrepreneurship & AI Accelerator"],
     out: [
       "Find and validate a real customer problem",
       "Build a lean business model and pricing",
@@ -2020,7 +2095,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Build and pitch a startup idea with a validated business model",
     tools: ["Lean Canvas", "Canva", "ChatGPT", "Google Forms", "No-code tools"],
-    roles: ["Digital marketing executive", "HR executive", "Junior financial analyst", "Project coordinator"],
+    roles: [],
     who: [
       "BBA, BCom and MBA students",
       "Working professionals moving into management",
@@ -2077,7 +2152,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Map a real supply chain process and propose improvements",
     tools: ["Excel", "ERP basics"],
-    roles: ["Digital marketing executive", "HR executive", "Junior financial analyst", "Project coordinator"],
+    roles: ["Project coordinator"],
     who: [
       "BBA, BCom and MBA students",
       "Working professionals moving into management",
@@ -2134,7 +2209,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Plan a product launch roadmap with a sprint backlog",
     tools: ["Jira", "Trello", "Notion", "Excel", "Miro"],
-    roles: ["Digital marketing executive", "HR executive", "Junior financial analyst", "Project coordinator"],
+    roles: ["Project coordinator"],
     who: [
       "BBA, BCom and MBA students",
       "Working professionals moving into management",
@@ -2175,6 +2250,7 @@ export const COURSES: Course[] = [
     cat: "Design & creative",
     kind: "sprint",
     tag: "Design digital products that are easy and enjoyable to use, from user research to interactive Figma prototypes.",
+    lead: uiUxLead,
     out: [
       "Research users and turn findings into design decisions",
       "Create user flows and wireframes",
@@ -2191,7 +2267,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Research, design and prototype a mobile app, then present it as a case study",
     tools: ["Figma", "FigJam", "Miro"],
-    roles: ["UI/UX designer", "Graphic designer", "CAD draughtsperson", "Visual / concept designer"],
+    roles: ["UI/UX designer"],
     who: [
       "Students in design, architecture, engineering and arts",
       "Creators who want better content and visuals",
@@ -2207,6 +2283,9 @@ export const COURSES: Course[] = [
     badge: "Weekend sprint",
     note: "Batch dates are confirmed by an advisor",
     faq: [
+      ["Which tools will I use?", "Figma for design and prototypes, with FigJam and Miro."],
+      ["What will I have for my portfolio?", "A mobile app that you research, design and prototype, presented as a case study."],
+      ["Does the course cover UX as well as UI?", "Yes. It covers user research, personas, user flows and usability testing, as well as layout, colour, typography and design systems."],
       ["How is it taught?", "Live online on weekends with an industry trainer, over 17 to 34 hours."],
       [
         "What does it cost?",
@@ -2248,7 +2327,7 @@ export const COURSES: Course[] = [
     ],
     proj: "A brand kit with a logo, guidelines and a social media set",
     tools: ["Adobe Photoshop", "Adobe Illustrator", "Canva", "Figma"],
-    roles: ["UI/UX designer", "Graphic designer", "CAD draughtsperson", "Visual / concept designer"],
+    roles: ["Graphic designer"],
     who: [
       "Students in design, architecture, engineering and arts",
       "Creators who want better content and visuals",
@@ -2305,7 +2384,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Draft a complete floor plan or machine part, ready to print",
     tools: ["AutoCAD"],
-    roles: ["UI/UX designer", "Graphic designer", "CAD draughtsperson", "Visual / concept designer"],
+    roles: ["CAD draughtsperson"],
     who: [
       "Students in design, architecture, engineering and arts",
       "Creators who want better content and visuals",
@@ -2362,7 +2441,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Design and present a concept car with sketches and renders",
     tools: ["Sketchbook", "Adobe Photoshop", "Blender (intro)"],
-    roles: ["UI/UX designer", "Graphic designer", "CAD draughtsperson", "Visual / concept designer"],
+    roles: ["Visual / concept designer"],
     who: [
       "Students in design, architecture, engineering and arts",
       "Creators who want better content and visuals",
@@ -2460,6 +2539,7 @@ export const COURSES: Course[] = [
     cat: "Healthcare & psychology",
     kind: "sprint",
     tag: "Turn patient records into the standard codes used for healthcare billing: ICD-10-CM, CPT and HCPCS.",
+    lead: medicalCodingLead,
     out: [
       "Use medical terminology with confidence",
       "Assign ICD-10-CM diagnosis codes",
@@ -2476,12 +2556,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Code a set of real-style patient charts accurately",
     tools: ["ICD-10-CM", "CPT", "HCPCS", "Encoder tools"],
-    roles: [
-      "Medical coder",
-      "Clinical research associate (trainee)",
-      "Pharmacovigilance associate",
-      "Psychology assistant / HR wellbeing",
-    ],
+    roles: ["Medical coder"],
     who: [
       "Life-science students (BSc, BPharm, nursing, allied health)",
       "Psychology students wanting applied knowledge",
@@ -2497,6 +2572,9 @@ export const COURSES: Course[] = [
     badge: "Weekend sprint",
     note: "Batch dates are confirmed by an advisor",
     faq: [
+      ["Which code sets are covered?", "ICD-10-CM for diagnoses, and CPT and HCPCS Level II for procedures, services and supplies."],
+      ["Does it cover the CPC certification?", "The last module explains certification paths such as CPC. The certificate you receive is from SkillSync Infinity."],
+      ["Is medical terminology taught?", "Yes. The first module covers medical terminology, with an overview of anatomy and physiology."],
       ["How is it taught?", "Live online on weekends with an industry trainer, over 17 to 34 hours."],
       [
         "What does it cost?",
@@ -2522,6 +2600,7 @@ export const COURSES: Course[] = [
     cat: "Healthcare & psychology",
     kind: "sprint",
     tag: "How clinical trials work, from drug development and ethics to trial operations, data and safety reporting.",
+    lead: clinicalLead,
     out: [
       "Explain the phases of clinical trials",
       "Apply ICH-GCP and ethics requirements",
@@ -2538,12 +2617,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Review a trial protocol and outline a study plan",
     tools: ["ICH-GCP guidelines", "CDMS basics", "Excel"],
-    roles: [
-      "Medical coder",
-      "Clinical research associate (trainee)",
-      "Pharmacovigilance associate",
-      "Psychology assistant / HR wellbeing",
-    ],
+    roles: ["Clinical research associate (trainee)", "Pharmacovigilance associate"],
     who: [
       "Life-science students (BSc, BPharm, nursing, allied health)",
       "Psychology students wanting applied knowledge",
@@ -2559,6 +2633,9 @@ export const COURSES: Course[] = [
     badge: "Weekend sprint",
     note: "Batch dates are confirmed by an advisor",
     faq: [
+      ["Does the course cover Indian regulations?", "Yes. It covers CDSCO and Indian regulations, along with ICH-GCP, ethics committees and informed consent."],
+      ["Is pharmacovigilance included?", "Yes. The last module covers adverse events and safety reporting."],
+      ["What is the project?", "You review a trial protocol and outline a study plan."],
       ["How is it taught?", "Live online on weekends with an industry trainer, over 17 to 34 hours."],
       [
         "What does it cost?",
@@ -2603,12 +2680,7 @@ export const COURSES: Course[] = [
     ],
     proj: "Analyse and present an applied psychology case study",
     tools: ["Case studies", "Psychometric tools"],
-    roles: [
-      "Medical coder",
-      "Clinical research associate (trainee)",
-      "Pharmacovigilance associate",
-      "Psychology assistant / HR wellbeing",
-    ],
+    roles: ["Psychology assistant / HR wellbeing"],
     who: [
       "Life-science students (BSc, BPharm, nursing, allied health)",
       "Psychology students wanting applied knowledge",

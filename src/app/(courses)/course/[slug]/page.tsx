@@ -21,10 +21,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = bySlug((await params).slug);
   const fee = c.feeNum ? `Fee: ${c.fee.replace(/^From/, "from")}.` : "Fee on enquiry.";
   const own = c.lead ?? c.page;
+  // Some taglines already say how the course is taught; don't say it twice.
+  const how = c.fmt.startsWith("Live online on weekends") ? "Live online on weekends" : "Live online";
+  const when = /live online/i.test(c.tag) ? c.hours : `${how}, ${c.hours}`;
   return buildMetadata({
     title: own?.title ?? titleOf(c),
     absoluteTitle: !!own, // long enough without the company name
-    description: own?.description ?? `${c.tag} ${c.fmt.startsWith("Live online on weekends") ? "Live online on weekends" : "Live online"}, ${c.hours}. ${fee}`,
+    description: own?.description ?? `${c.tag} ${when}. ${fee}`,
     path: `/course/${c.slug}`,
     image: "courses.jpg",
     imageAlt: "SkillSync Infinity courses: learn it live, build it for real",

@@ -1565,7 +1565,7 @@ SWAYAM and NPTEL run on fixed enrolment windows and exam dates, so check the cur
 | [AI & data](/skill-sprints#ai-data) | Artificial Intelligence, AI (Generative & Agentic), Machine Learning, Data Analysis, Business Analysis | 5 |
 | [Programming & cloud](/skill-sprints#programming-cloud) | Python, Java, DSA with Python, Front-End and Full-Stack Web Development, Android App Development, Cloud Computing, AWS, DevOps | 9 |
 | [Electronics & engineering](/skill-sprints#engineering) | Internet of Things, VLSI, Robotics, Hybrid Electric Vehicle, Nanotechnology | 5 |
-| [Business, management & finance](/skill-sprints#business-finance) | Digital Marketing, Human Resource Management, Finance, Stock Marketing, Startup & Entrepreneurship, Operations & Supply Chain Management, Product & Project Management | 7 |
+| [Business, management & finance](/skill-sprints#business-finance) | Digital Marketing, Human Resource Management, Finance, Stock Market, Startup & Entrepreneurship, Operations & Supply Chain Management, Product & Project Management | 7 |
 | [Design & creative](/skill-sprints#design) | UI/UX Design, Graphic Designing, AutoCAD, Car Design | 4 |
 | [Cyber security](/skill-sprints#cyber-security) | Cyber Security & Ethical Hacking | 1 |
 | [Healthcare & psychology](/skill-sprints#healthcare-psychology) | Medical Coding, Clinical Trial & Research, Psychology | 3 |

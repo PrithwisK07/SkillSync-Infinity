@@ -231,6 +231,36 @@ export default function Footer() {
             </g>
           </svg>
         </div>
+        <nav className="ft-pop" aria-label="Popular courses">
+          <h3>Popular courses</h3>
+          <a href="/course/digital-marketing-ai" target="_top">
+            AI Performance Marketing
+          </a>
+          <a href="/course/ai-digital-marketer" target="_top">
+            AI Digital Marketing
+          </a>
+          <a href="/course/entrepreneurship-ai" target="_top">
+            Entrepreneurship
+          </a>
+          <a href="/course/ui-ux-design" target="_top">
+            UI/UX Design
+          </a>
+          <a href="/course/embedded-systems" target="_top">
+            Embedded Systems
+          </a>
+          <a href="/course/vlsi" target="_top">
+            VLSI
+          </a>
+          <a href="/course/full-stack-web-development" target="_top">
+            Full Stack Developer
+          </a>
+          <a href="/course/clinical-trial-research" target="_top">
+            Clinical Research
+          </a>
+          <a href="/course/medical-coding" target="_top">
+            Medical Coding
+          </a>
+        </nav>
         <div className="ft-bar">
           <div className="ft-tags">
             <a href="/privacy" target="_top">

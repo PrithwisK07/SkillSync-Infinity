@@ -651,3 +651,6 @@ html.locked,html.locked body{overflow:hidden}
   .mq-logo{display:block;flex:none;width:62vw;height:auto;margin-right:9vw}
 }
 @media (prefers-reduced-motion:reduce){.row{animation-duration:45s!important}#laptop .body{animation:none}}
+.ft-pop{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 20px;margin-top:clamp(16px,1.6vw,26px);font:500 clamp(14px,1.05vw,16px)/1.6 var(--sans)}
+.ft-pop h3{font-weight:700}
+.ft-pop a:hover{text-decoration:underline}
