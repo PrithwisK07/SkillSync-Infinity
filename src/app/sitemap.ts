@@ -7,8 +7,9 @@ import { SITE_URL, isoDate } from "@/lib/site";
 type Page = { path: string; priority: number; changeFrequency: "weekly" | "monthly"; lastModified: string };
 
 /* Fixed dates, not the build date: lastModified should only move when the content does.
-   After editing a course, move COURSES_CHANGED. An article's date comes from UPDATED in data/article-seo.ts. */
+   After editing every course, move COURSES_CHANGED; after editing one, give it its own date in COURSE_CHANGED. An article's date comes from UPDATED in data/article-seo.ts. */
 const COURSES_CHANGED = "2026-12-26";
+const COURSE_CHANGED: Record<string, string> = { "ai-digital-marketer": "2026-12-29" };
 
 const pages: Page[] = [
   { path: "/", priority: 1, changeFrequency: "monthly", lastModified: "2026-12-11" },
@@ -25,7 +26,7 @@ const pages: Page[] = [
     path: `/course/${c.slug}`,
     priority: c.kind === "program" ? 0.9 : 0.7,
     changeFrequency: "monthly",
-    lastModified: COURSES_CHANGED,
+    lastModified: COURSE_CHANGED[c.slug] ?? COURSES_CHANGED,
   })),
   ...POSTS.map((p): Page => ({
     path: `/blog/${p.slug}`,

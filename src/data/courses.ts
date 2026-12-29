@@ -127,6 +127,16 @@ const residencyLead: SearchLead = {
     "This performance marketing course teaches you to run Meta and Google ads that are judged on leads and sales. Over 16 weeks you complete 6 live projects, use AI for research, copy and creative, and track results in GA4. In the last 4 weeks you run campaigns for a real business. Part of the fee is paid only after you are placed in a qualifying role, if you meet the programme conditions. It is not a job guarantee.",
 };
 
+const digitalMarketerLead: SearchLead = {
+  title: "AI Digital Marketing Course: 8 Weeks, Live Online, ₹19,999",
+  description:
+    "Learn SEO, Meta and Google Ads, social media and GA4 with AI tools in an 8-week live online course for beginners. 4 projects. Fee ₹19,999, EMI available.",
+  h1: "AI Digital Marketing Course",
+  under: "The AI Digital Marketer programme: 8 weeks live online for beginners, with 4 portfolio projects.",
+  intro:
+    "This AI digital marketing course teaches beginners the main parts of the job: SEO, Meta and Google Ads, social media and analytics. You use AI tools such as ChatGPT, Claude and Canva for research, writing and creative work. Classes are live online in batches of up to 15, for about 2 to 3 hours a week plus project work. You finish with 4 projects reviewed by a mentor, ready to show in interviews.",
+};
+
 export const COURSES: Course[] = [
   {
     slug: "digital-marketing-ai",
@@ -234,6 +244,7 @@ export const COURSES: Course[] = [
     cat: "Flagship programmes",
     kind: "program",
     tag: "AI-powered SEO, Meta and Google Ads, social media automation and analytics, in 8 weeks, with 4 portfolio projects.",
+    lead: digitalMarketerLead,
     out: [
       "Use AI for market, competitor and customer research",
       "Write and optimise SEO content",
@@ -251,6 +262,8 @@ export const COURSES: Course[] = [
           "Prompting",
           "Project 1: competitor and audience research report",
         ],
+        "",
+        "Use AI tools to study a market and its competitors, then write up what you find.",
       ],
       [
         "Weeks 2–3: SEO and the AI content engine",
@@ -261,6 +274,8 @@ export const COURSES: Course[] = [
           "AI-assisted writing",
           "Project 2: SEO content plan and optimised articles",
         ],
+        "",
+        "Find the keywords people search, plan content around them and write optimised articles with AI help.",
       ],
       [
         "Weeks 4–5: Performance marketing",
@@ -271,10 +286,14 @@ export const COURSES: Course[] = [
           "A/B tests",
           "Project 3: full paid campaign plan",
         ],
+        "",
+        "Learn how Meta and Google campaigns are built, make ad creatives with AI and prepare a full campaign plan.",
       ],
       [
         "Week 6: Social media and automation",
         ["Reels strategy in CapCut", "ManyChat DM funnels", "Project 4: 30-day content system"],
+        "",
+        "Plan 30 days of content, edit reels in CapCut and set up automatic replies in ManyChat.",
       ],
       [
         "Weeks 7–8: Analytics and career launch",
@@ -285,6 +304,8 @@ export const COURSES: Course[] = [
           "Resume and LinkedIn review",
           "Final deliverable: analytics dashboard and portfolio",
         ],
+        "",
+        "Track visitors with GA4 and UTM links, build a Looker Studio dashboard and put your portfolio together.",
       ],
     ],
     proj: "4 portfolio projects, each reviewed by a mentor",
@@ -322,6 +343,22 @@ export const COURSES: Course[] = [
     ],
     faq: [
       [
+        "How much does this AI digital marketing course cost?",
+        "₹19,999. You can also pay about ₹6,667 a month for 3 months, directly to SkillSync Infinity, with no interest or processing fee. Fees are non-refundable.",
+      ],
+      [
+        "How long is the course, and how much time does it take each week?",
+        "8 weeks, with about 2 to 3 hours of live classes a week plus project work. Recordings are shared.",
+      ],
+      [
+        "Which AI tools will I use?",
+        "ChatGPT, Claude, Perplexity, Midjourney and Canva Magic Studio, along with marketing tools such as Meta Ads Manager, Google Ads, GA4 and ManyChat.",
+      ],
+      [
+        "Will I run live ad campaigns?",
+        "In this course you learn how campaigns are built and prepare a full campaign plan. To run live Meta and Google campaigns, see the 16-week AI Performance Marketing course.",
+      ],
+      [
         "What does the fee include?",
         "Classes, recordings, mentoring, 4 projects and the certificate, with EMI available.",
       ],
@@ -345,7 +382,7 @@ export const COURSES: Course[] = [
     badge: "Best place to start",
     cert: "SkillSync Infinity certificate with a unique ID",
     feeNum: 19999,
-    batch: { start: "2027-01-15", seatsLeft: 5, asOf: "2026-12-23" },
+    batch: { start: "2027-01-15", seatsLeft: 5, asOf: "2026-12-29" },
   },
   {
     slug: "entrepreneurship-ai",

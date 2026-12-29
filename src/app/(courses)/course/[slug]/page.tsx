@@ -15,10 +15,7 @@ export const generateStaticParams = () => COURSES.map(({ slug }) => ({ slug }));
 
 const bySlug = (slug: string) => COURSES.find((c) => c.slug === slug) ?? notFound();
 
-const TITLES: Record<string, string> = {
-  "ai-digital-marketer": "AI Digital Marketer: 8-Week Live Online Course",
-};
-const titleOf = (c: Course) => TITLES[c.slug] ?? `${c.title} ${c.kind === "sprint" ? "Weekend Course" : `Course: ${c.hours}, Live Online`}`;
+const titleOf = (c: Course) => `${c.title} ${c.kind === "sprint" ? "Weekend Course" : `Course: ${c.hours}, Live Online`}`;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = bySlug((await params).slug);
