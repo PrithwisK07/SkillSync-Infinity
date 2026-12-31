@@ -8,7 +8,7 @@ type Page = { path: string; priority: number; changeFrequency: "weekly" | "month
 
 /* Fixed dates, not the build date: lastModified should only move when the content does.
    After editing every course, move COURSES_CHANGED; after editing one, give it its own date in COURSE_CHANGED. An article's date comes from UPDATED in data/article-seo.ts. */
-const COURSES_CHANGED = "2026-12-30";
+const COURSES_CHANGED = "2026-12-31";
 const COURSE_CHANGED: Record<string, string> = { "ai-digital-marketer": "2026-12-29" };
 
 const pages: Page[] = [
