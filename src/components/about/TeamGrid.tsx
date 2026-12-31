@@ -5,7 +5,7 @@ export default function TeamGrid() {
         <figure className="tm on" tabIndex={0}>
           <img
             src="/about-images/team-rashmi-raj.webp"
-            alt="Rashmi Raj, Founder of SkillSync Infinity"
+            alt="Rashmi Raj, Founder and CEO of SkillSync Infinity"
             width="520"
             height="520"
             loading="lazy"
@@ -13,7 +13,7 @@ export default function TeamGrid() {
           />
           <figcaption>
             <b>Rashmi Raj</b>
-            <span>Founder</span>
+            <span>Founder and CEO</span>
           </figcaption>
         </figure>
         <figure className="tm" tabIndex={0}>

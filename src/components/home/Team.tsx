@@ -23,7 +23,7 @@ export default function Team() {
             <li>
               <button type="button" aria-haspopup="dialog" className="tm-row" data-i="0">
                 <span>Rashmi Raj</span>
-                <span>Founder</span>
+                <span>Founder and CEO</span>
               </button>
             </li>
             <li>
