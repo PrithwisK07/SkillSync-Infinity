@@ -80,7 +80,7 @@ export function initCourses(): () => void {
         <span class="fold-body"><span class="fold-top"><b class="fold-n">0${k + 1}</b><svg class="fold-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
           <span class="fold-txt"><small>${esc(c.badge)} · ${esc(c.hours)}</small><b>${esc(c.title)}</b>${c.slug === 'digital-marketing-ai' ? '<em class="fold-pills"><i>PFP Model Available</i><i>Job Assistance Included</i></em>' : ''}<span>${esc(c.tag)}</span></span></span></span></div>`).join('')}</div>
       <div class="flagnote" aria-hidden="true"><svg viewBox="0 0 80 84" focusable="false"><path class="tail" d="M60 80C72 54 18 54 30 14"/><path class="head" d="M16 28 30 11 43 27"/></svg><p>These are our flagship programmes</p></div>
-      <div class="stripe"><span>Live online</span><span>Industry trainers</span><span>Certificate with a unique ID</span><span>Weekend sprints ₹4,099</span></div>
+      <div class="stripe"><span>Live online</span><span>Industry trainers</span><span>Certificate with a unique ID</span><span>Weekend sprints from ₹4,099</span></div>
       <div class="marq" aria-label="Tools you will use on the courses"><div class="mtrack">${[0, 1].map(k => MARQ.map(t => `<span class="mt"${k ? ' aria-hidden="true"' : ''}>${logo(t)}${esc(t)}</span>`).join('')).join('')}</div></div>
     </section>
     <section class="all" id="all"><div class="wrap">

@@ -2105,7 +2105,7 @@ SWAYAM and NPTEL run on fixed enrolment windows and exam dates, so check the cur
 
 ## How do SkillSync Infinity's Weekend Skill Sprints work?
 
-[Weekend Skill Sprints](/skill-sprints) are short live online courses in 34 skills, taught by industry trainers on weekends. Each Sprint runs for 34 hours, the fee is ₹4,099 per skill, and you receive a SkillSync Infinity certificate with a unique ID that you can add to your resume and LinkedIn.
+[Weekend Skill Sprints](/skill-sprints) are short live online courses in 34 skills, taught by industry trainers on weekends. Each Sprint runs for 34 hours, fees start at ₹4,099 per skill, and you receive a SkillSync Infinity certificate with a unique ID that you can add to your resume and LinkedIn.
 
 - **Live, not recorded:** every session is taught live, with time to ask questions as you go.
 - **Built for weekends:** 100% online, so you can join from anywhere in India around college or work.

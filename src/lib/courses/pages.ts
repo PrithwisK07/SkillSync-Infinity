@@ -11,6 +11,8 @@ const ticks = items => `<ul class="learn2">${items.map(t => `<li>${esc(t)}</li>`
 /* ── weekend skill sprints ── */
 export const SPRINTS = C.filter(c => c.kind === 'sprint');
 const [first] = SPRINTS;
+/** The lowest sprint fee; some topics cost more. */
+export const SPRINT_FEE_FROM = SPRINTS.reduce((a, b) => (b.feeNum < a.feeNum ? b : a)).fee;
 /** The questions every sprint answers in the same words. */
 export const SPRINT_FAQ = first.faq.filter(([q, a]) => SPRINTS.every(c => c.faq.some(f => f[0] === q && f[1] === a)));
 
@@ -23,7 +25,7 @@ export function sprintsHtml() {
       <div class="lead">${byHtml.replace('A course by', 'Courses by')}<h1>Weekend Skill Sprints</h1>
         <p class="stand">${SPRINTS.length} short courses, each on one skill, taught live online on weekends by industry trainers. Pick a skill, build a project with it and finish with a certificate.</p></div>
       <section class="blk"><h2>What every sprint has in common</h2>${ticks([
-        `Fee: ${first.fee.toLowerCase()} per skill`, `Length: ${first.hours}`, `Class mode: ${first.fmt.toLowerCase()}`,
+        `Fee: from ${SPRINT_FEE_FROM} per skill`, `Length: ${first.hours}`, `Class mode: ${first.fmt.toLowerCase()}`,
         first.cert, batchNote(first), first.feeNote].filter(Boolean))}</section>
       <section class="blk"><h2>Choose a topic</h2><div class="roles">${topics.map(t => `<a href="#${t.k}" style="display:inline-flex"><span>${esc(t.n)} (${t.list.length})</span></a>`).join('')}</div></section>
     </div></div>
