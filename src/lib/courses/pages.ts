@@ -1,6 +1,7 @@
 // @ts-nocheck
 /* The HTML of /skill-sprints and /pay-after-placement. What the sprints page and the fee cards say about a course comes
    from data/courses.ts, so a changed fee shows here too. */
+import { batchNote } from "@/data/courses";
 import { C, CATS, art, buyHtml, byHtml, card, courseBySlug, dockHtml, esc, wa } from "./template";
 
 const crumbs = name => `<div class="wrap dcrumbs"><nav aria-label="Breadcrumb"><a href="/courses">Courses</a><span>/</span><b>${esc(name)}</b></nav><a href="/courses">← All courses</a></div>`;
@@ -23,7 +24,7 @@ export function sprintsHtml() {
         <p class="stand">${SPRINTS.length} short courses, each on one skill, taught live online on weekends by industry trainers. Pick a skill, build a project with it and finish with a certificate.</p></div>
       <section class="blk"><h2>What every sprint has in common</h2>${ticks([
         `Fee: ${first.fee.toLowerCase()} per skill`, `Length: ${first.hours}`, `Class mode: ${first.fmt.toLowerCase()}`,
-        first.cert, first.note, first.feeNote])}</section>
+        first.cert, batchNote(first), first.feeNote].filter(Boolean))}</section>
       <section class="blk"><h2>Choose a topic</h2><div class="roles">${topics.map(t => `<a href="#${t.k}" style="display:inline-flex"><span>${esc(t.n)} (${t.list.length})</span></a>`).join('')}</div></section>
     </div></div>
     ${topics.map(t => `<section class="all" id="${t.k}"><div class="wrap"><header style="margin-bottom:30px"><h2>${esc(t.n)}</h2></header><div class="grid">${t.list.map(card).join('')}</div></div></section>`).join('')}
