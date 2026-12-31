@@ -533,6 +533,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "data-science",
+    brochure: "/brochures/skillsync-data-science-brochure.pdf",
     title: "Data Science",
     cat: "AI & data",
     kind: "long",
@@ -595,6 +596,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "embedded-systems",
+    brochure: "/brochures/skillsync-embedded-systems-brochure.pdf",
     title: "Embedded Systems",
     cat: "Electronics & engineering",
     kind: "long",
@@ -692,6 +694,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "artificial-intelligence",
+    brochure: "/brochures/skillsync-artificial-intelligence-brochure.pdf",
     title: "Artificial Intelligence",
     cat: "AI & data",
     kind: "sprint",
@@ -756,6 +759,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "generative-agentic-ai",
+    brochure: "/brochures/skillsync-generative-agentic-ai-brochure.pdf",
     title: "AI (Generative & Agentic)",
     cat: "AI & data",
     kind: "sprint",
@@ -835,6 +839,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "data-analysis",
+    brochure: "/brochures/skillsync-data-analysis-brochure.pdf",
     title: "Data Analysis",
     cat: "AI & data",
     kind: "sprint",
@@ -899,6 +904,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "business-analysis",
+    brochure: "/brochures/skillsync-business-analysis-brochure.pdf",
     title: "Business Analysis",
     cat: "AI & data",
     kind: "sprint",
@@ -969,6 +975,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "machine-learning",
+    brochure: "/brochures/skillsync-machine-learning-brochure.pdf",
     title: "Machine Learning",
     cat: "AI & data",
     kind: "sprint",
@@ -1039,6 +1046,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "python-programming",
+    brochure: "/brochures/skillsync-python-programming-brochure.pdf",
     title: "Programming in Python",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1100,6 +1108,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "java-programming",
+    brochure: "/brochures/skillsync-java-programming-brochure.pdf",
     title: "Programming in Java",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1164,6 +1173,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "dsa-with-python",
+    brochure: "/brochures/skillsync-dsa-with-python-brochure.pdf",
     title: "DSA with Python",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1289,6 +1299,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "full-stack-web-development",
+    brochure: "/brochures/skillsync-full-stack-web-development-brochure.pdf",
     title: "Full-Stack Web Development",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1356,6 +1367,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "android-app-development",
+    brochure: "/brochures/skillsync-android-app-development-brochure.pdf",
     title: "Android App Development",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1417,6 +1429,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "cloud-computing",
+    brochure: "/brochures/skillsync-cloud-computing-brochure.pdf",
     title: "Cloud Computing",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1478,6 +1491,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "aws",
+    brochure: "/brochures/skillsync-aws-brochure.pdf",
     title: "AWS",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1539,6 +1553,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "devops",
+    brochure: "/brochures/skillsync-devops-brochure.pdf",
     title: "DevOps",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1603,6 +1618,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "internet-of-things",
+    brochure: "/brochures/skillsync-internet-of-things-brochure.pdf",
     title: "Internet of Things",
     cat: "Electronics & engineering",
     kind: "sprint",
@@ -1664,6 +1680,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "vlsi",
+    brochure: "/brochures/skillsync-vlsi-brochure.pdf",
     title: "VLSI",
     cat: "Electronics & engineering",
     kind: "sprint",
@@ -1792,6 +1809,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "hybrid-electric-vehicle",
+    brochure: "/brochures/skillsync-hybrid-electric-vehicle-brochure.pdf",
     title: "Hybrid Electric Vehicle",
     cat: "Electronics & engineering",
     kind: "sprint",
@@ -1859,6 +1877,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "nanotechnology",
+    brochure: "/brochures/skillsync-nanotechnology-brochure.pdf",
     title: "Nanotechnology",
     cat: "Electronics & engineering",
     kind: "sprint",
@@ -1926,6 +1945,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "digital-marketing",
+    brochure: "/brochures/skillsync-digital-marketing-brochure.pdf",
     title: "Digital Marketing",
     cat: "Business, management & finance",
     kind: "sprint",
@@ -1991,6 +2011,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "human-resource-management",
+    brochure: "/brochures/skillsync-human-resource-management-brochure.pdf",
     title: "Human Resource Management",
     cat: "Business, management & finance",
     kind: "sprint",
@@ -2052,6 +2073,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "finance",
+    brochure: "/brochures/skillsync-finance-brochure.pdf",
     title: "Finance",
     cat: "Business, management & finance",
     kind: "sprint",
@@ -2113,6 +2135,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "stock-market",
+    brochure: "/brochures/skillsync-stock-market-brochure.pdf",
     title: "Stock Market",
     cat: "Business, management & finance",
     kind: "sprint",
@@ -2239,6 +2262,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "operations-supply-chain",
+    brochure: "/brochures/skillsync-operations-supply-chain-brochure.pdf",
     title: "Operations & Supply Chain Management",
     cat: "Business, management & finance",
     kind: "sprint",
@@ -2300,6 +2324,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "product-project-management",
+    brochure: "/brochures/skillsync-product-project-management-brochure.pdf",
     title: "Product & Project Management",
     cat: "Business, management & finance",
     kind: "sprint",
@@ -2361,6 +2386,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "ui-ux-design",
+    brochure: "/brochures/skillsync-ui-ux-design-brochure.pdf",
     title: "UI/UX Design",
     cat: "Design & creative",
     kind: "sprint",
@@ -2427,6 +2453,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "graphic-designing",
+    brochure: "/brochures/skillsync-graphic-designing-brochure.pdf",
     title: "Graphic Designing",
     cat: "Design & creative",
     kind: "sprint",
@@ -2488,6 +2515,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "autocad",
+    brochure: "/brochures/skillsync-autocad-brochure.pdf",
     title: "AutoCAD",
     cat: "Design & creative",
     kind: "sprint",
@@ -2549,6 +2577,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "car-design",
+    brochure: "/brochures/skillsync-car-design-brochure.pdf",
     title: "Car Design",
     cat: "Design & creative",
     kind: "sprint",
@@ -2610,6 +2639,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "cyber-security-ethical-hacking",
+    brochure: "/brochures/skillsync-cyber-security-ethical-hacking-brochure.pdf",
     title: "Cyber Security & Ethical Hacking",
     cat: "Cyber security",
     kind: "sprint",
@@ -2803,6 +2833,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "psychology",
+    brochure: "/brochures/skillsync-psychology-brochure.pdf",
     title: "Psychology",
     cat: "Healthcare & psychology",
     kind: "sprint",
