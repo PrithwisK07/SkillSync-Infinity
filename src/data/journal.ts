@@ -169,7 +169,7 @@ export const POSTS: Post[] = [
     date: "2 Dec 2026",
     cat: "Careers",
     min: 9,
-    sum: "Thirty SEO questions with model answers, plus interview preparation.",
+    sum: "Forty-five SEO questions with model answers, plus interview preparation.",
   },
   {
     title: "Digital Marketing Interview Questions and Answers (2026)",

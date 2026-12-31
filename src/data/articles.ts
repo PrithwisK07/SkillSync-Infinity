@@ -1320,7 +1320,7 @@ Usually not. Most "placement" programs offer interview preparation and referrals
 
   // SEO Interview Questions and Answers (2026)
   "seo-interview-questions": `
-SEO interviews in India test four things: whether you understand how search engines crawl, index and rank pages; whether you can do on-page and technical work; whether you can measure results in Search Console and GA4; and, increasingly, whether you understand AI search. Below are 30 common SEO interview questions with short model answers, grouped from fresher basics to experienced-level scenarios, plus how to prepare in the week before your interview.
+SEO interviews in India test four things: whether you understand how search engines crawl, index and rank pages; whether you can do on-page and technical work; whether you can measure results in Search Console and GA4; and, increasingly, whether you understand AI search. Below are 45 common SEO interview questions with short model answers. The first 30 run from fresher basics to experienced-level scenarios. The last 15 cover advanced technical SEO, off-page SEO and SEM, and analyst, senior and manager roles.
 
 ## How do SEO interviews work for freshers in India?
 
@@ -1352,7 +1352,7 @@ Most SEO executive interviews have two or three rounds: a screening call, a tech
 16. **What is a canonical tag?** A rel="canonical" link that tells search engines which URL is the preferred version when similar or duplicate pages exist, such as the same page with tracking parameters.
 17. **What is the difference between a 301 and a 302 redirect?** A 301 is permanent and is the right choice when a page has moved for good. A 302 is temporary.
 18. **What are Core Web Vitals?** Google's page-experience metrics: Largest Contentful Paint (loading, good at 2.5 seconds or less), Interaction to Next Paint (responsiveness, good at 200 milliseconds or less) and Cumulative Layout Shift (visual stability, good at 0.1 or less).
-19. **What is structured data?** Code, usually JSON-LD using Schema.org vocabulary, that describes a page's content (for example an article, course, product or FAQ) so search engines understand it and may show rich results.
+19. **What is structured data?** Code, usually JSON-LD using Schema.org vocabulary, that describes a page's content (for example an article, course or product) so search engines understand it and may show rich results. Google stopped showing FAQ rich results in May 2026, so do not give FAQ as an example.
 20. **What is mobile-first indexing?** Google mainly uses the mobile version of a page for indexing and ranking, so the mobile page must have the same important content as desktop.
 21. **A page is not showing in Google. How do you check why?** Inspect the URL in Search Console. Check whether it is indexed, blocked by robots.txt, marked noindex, pointing its canonical elsewhere, returning an error, or simply too new; then fix the cause and request indexing.
 
@@ -1370,6 +1370,36 @@ Most SEO executive interviews have two or three rounds: a screening call, a tech
 28. **How would you build backlinks for a new site?** Through work that earns links: useful guides and original data, digital PR, guest articles on relevant sites, listings in genuine industry directories and partnerships. Never buy links or use link schemes.
 29. **How would you do SEO for a local business?** A complete Google Business Profile, consistent name, address and phone number across listings, reviews, location pages with real local content and local backlinks.
 30. **How do you prioritise an SEO audit with 200 issues?** By impact and effort: first anything that stops indexing or breaks key pages, then high-traffic and high-value pages, then sitewide quick wins, and last the cosmetic issues.
+
+## Advanced technical SEO interview questions
+
+31. **Google chose a different canonical from the one you set. Why?** A canonical tag is a strong signal, not an order. Look for mixed signals: internal links, redirects or the sitemap pointing to another version, or pages that are not close duplicates. Make every signal point to the same URL.
+32. **When does crawl budget matter?** Mostly on very large sites, or sites with 10,000 or more pages that change daily. For a small site, slow indexing is more often about quality or weak internal links. On a large site, reduce duplicate URLs, fix server errors and keep the sitemap current.
+33. **How does Google handle a JavaScript website?** It crawls the page, renders it in a browser, then indexes the result. Put important content and links in the HTML through server-side rendering where possible, because not every bot runs JavaScript. Links should be normal anchor tags with an href.
+34. **Can you block a page in robots.txt and use noindex on it together?** Not reliably. If Google cannot crawl the page, it cannot see the noindex tag, so the URL may still appear in results. Allow crawling until the page has dropped out.
+35. **How would you move a site to a new domain without losing traffic?** List all current URLs, map each to its closest new page, and use permanent redirects. Update internal links, canonicals and the sitemap, use the Change of Address tool in Search Console, and watch errors and traffic for several weeks.
+
+## Off-page SEO and SEM interview questions
+
+36. **How do you judge whether a backlink is good?** Check whether the site is relevant to yours, has real readers and gave the link because the content was useful. One link from a trusted site in your field is worth more than many from unrelated directories.
+37. **When would you use SEO, and when SEM?** Use paid search when you need leads now or want to test which keywords bring sales. Use SEO for demand that lasts, because the traffic does not stop when the budget does. Most teams use ad data to choose SEO topics.
+
+## SEO analyst interview questions
+
+38. **Impressions are rising but clicks are flat. What do you check?** Compare queries, positions and click rate in Search Console. Common causes are new rankings on page two, an AI answer or ads above the result, or a title that does not match the search.
+39. **Why do Search Console clicks and GA4 sessions not match?** They measure different things. Search Console counts clicks on Google results, while GA4 counts visits where its tag loaded. Consent choices, blocked scripts and time zones also cause gaps.
+40. **How do you measure visibility in AI search?** Start with the generative AI performance report in Search Console. Then track visits from assistants such as ChatGPT in GA4, and check a fixed list of questions each month to see whether the brand is named.
+
+## Senior SEO executive interview questions (2 to 5 years)
+
+41. **Tell me about a page you improved.** Give the starting position, what you found, what you changed and the result after a set time. Say what else could have caused the change. Use real numbers only.
+42. **A key page dropped from position 3 to 12. What do you do?** Confirm the drop by query, device and country. Check for technical changes, then compare the pages that now rank above you to see what they answer better. Update the page and note the date.
+
+## SEO manager interview questions
+
+43. **How do you build an SEO plan for the next six months?** Start from the business goal and current data. Fix what blocks indexing, improve pages ranking 5 to 20, then plan new content. Give each item an owner, a date and a measure.
+44. **How do you explain SEO value to a founder?** Talk about leads and sales from organic search, and what the same clicks would cost as ads. Give a range and a time frame, and never promise a first position.
+45. **Developers keep delaying your SEO fixes. What do you do?** Show the pages affected and the traffic at risk, choose the two or three fixes that matter most, and write clear tickets with examples. Agree a date, then report the result.
 
 ## How should you prepare for an SEO interview?
 
@@ -1393,6 +1423,12 @@ Google Search Console and GA4 at minimum, plus a keyword tool such as Google Key
 
 ? What is the salary of an SEO executive in India?
 AmbitionBox shows a typical range of ₹2.6–2.9 lakh a year for SEO executives with 0–4 years of experience, based on about 21,000 salaries (updated 30 November 2026). See our [digital marketing salary guide](/blog/digital-marketing-salary-in-india) for more roles.
+
+? What SEO questions are asked for 2 to 5 years of experience?
+Expect fewer definitions and more scenarios: a ranking drop, a site move, a technical audit, and results you achieved. Interviewers usually ask how you chose what to fix first.
+
+? What is asked in an SEO manager interview?
+Expect questions on planning, budgets, reporting to leadership, working with developers and writers, and how SEO affects leads and sales.
 `,
 
   // Digital Marketing Interview Questions and Answers (2026)

@@ -77,8 +77,8 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
     description: "Digital marketing courses in Chennai compared: classroom institutes in Purasaiwakkam, Anna Nagar and T Nagar, live online options, fees and what to check.",
   },
   "seo-interview-questions": {
-    title: "SEO Interview Questions and Answers for 2026 (Freshers)",
-    description: "30 SEO interview questions with short model answers: basics, on-page, technical SEO, tools and AI search, plus how to prepare for an SEO executive interview.",
+    title: "SEO Interview Questions and Answers 2026: Fresher to Senior",
+    description: "45 SEO interview questions with model answers for freshers, analysts, senior executives and managers, covering technical SEO, links, tools and AI search.",
   },
   "digital-marketing-interview-questions": {
     title: "Digital Marketing Interview Questions and Answers (2026)",
@@ -181,6 +181,7 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
 /* Articles whose text changed after they were published, with the date of the last change. Shown on the page and
    used as the "last modified" date for search engines, so only move it when the text really changes. */
 export const UPDATED: Record<string, string> = {
+  "seo-interview-questions": "31 Dec 2026",
   "digital-marketing-interview-questions": "27 Dec 2026",
   "digital-marketing-salary-in-india": "27 Dec 2026",
   "digital-marketing-courses-in-lucknow": "26 Dec 2026",
