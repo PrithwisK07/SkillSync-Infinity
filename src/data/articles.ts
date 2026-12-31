@@ -13,6 +13,558 @@
    If the text itself contains a backtick, write it as \` */
 export const ARTICLES: Record<string, string> = {
   // Digital Marketing Courses in Bangalore (Bengaluru), 2026
+  "digital-marketing-courses-in-delhi": `
+A full classroom digital marketing course in Delhi costs from ₹35,000 plus GST for 15 weeks to ₹1,25,000 for 4 months, going by the fees institutes publish. Live online classes you can join from Delhi start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in a Delhi classroom?
+
+| Institute | Delhi location | Course and duration | Published fee |
+| [IIADM](https://iiadm.in/) | Sector 7 Dwarka, near Ramphal Chowk | Comprehensive course, 15 weeks; master training, 21 weeks | ₹35,000 and ₹50,000 offline, plus 18% GST (₹41,300 and ₹59,000) |
+| [DSIM](https://www.dsim.in/digital-marketing-course-in-delhi/) | Malviya Nagar, and near Vishwavidyalaya metro | 3 to 5 months, in class or online; weekday and weekend batches | ₹65,000 including taxes |
+| [IIDE](https://iide.co/short-term-digital-marketing-course/) | South Extension II | Short-term course, 4 months, 3 days a week on campus | ₹1,25,000; ask if GST is extra |
+| [DIDM](https://www.didm.in/) | South Moti Bagh, Dwarka, Kalkaji, Pitampura and Preet Vihar | Master course, 500+ practical hours and a 2-month internship | Not shown on the pages we checked |
+| [NSIM](https://nsim.in/) | South Extension I, near the metro | 3 months to 1 year, with weekend and evening classes | Not shown; EMI available |
+
+IIADM also teaches single skills for less: 10 weeks of SEO or performance marketing is ₹22,000, and 10 weeks of social media marketing is ₹12,000, each plus GST.
+
+## Which part of Delhi should you look in?
+
+- **North Campus and Delhi University:** DSIM's Vishwavidyalaya centre is opposite the Hansraj College rear gate, and DIDM lists a Pitampura centre.
+- **South Delhi:** IIDE, NSIM and DSIM's Malviya Nagar centre are here, along with DIDM in Kalkaji and South Moti Bagh.
+- **Dwarka and West Delhi:** IIADM and DIDM have addresses near Ramphal Chowk, close enough to visit both in one trip.
+- **East Delhi and NCR:** DIDM lists centres in Preet Vihar, Noida and Gurugram. IIADM says its other training centres change with each batch, so confirm yours before you enrol.
+
+## Why do Delhi fees differ so much?
+
+The lowest and highest classroom fees above are both for courses of about four months. Part of the gap is tax: IIADM quotes fees before GST, while DSIM includes it. The rest comes down to teaching hours, campus time and batch size, so ask each institute for the number of live hours and divide the full fee by it.
+
+## Which live online courses can you join from Delhi?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [IIADM comprehensive course](https://iiadm.in/) | 15 weeks | The online version of its Dwarka course | ₹28,000 + 18% GST |
+
+SkillSync Infinity teaches 100% live online and has no Delhi centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Delhi | Live online |
+| Travel | Regular trips, so a centre on your metro line matters | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Students and full-time learners near a centre | Working people and anyone across NCR far from a centre |
+
+## What should you check before you pay?
+
+1. **Is GST in the price?** At 18%, it adds ₹6,300 to a ₹35,000 course.
+2. **Which centre will you attend?** Get the address and the trainer's name in writing.
+3. **How many hours are live,** and how many learners share a trainer?
+4. **Will you run real campaigns yourself?** Ask who pays for the ads.
+5. **What does placement support mean in writing?** It is usually help with interviews, not a job guarantee.
+6. **What is the refund policy** if the batch moves or you have to stop?
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Delhi after the course?
+
+Common first roles are digital marketing executive, SEO executive, social media executive and paid ads executive, with agencies, e-commerce brands, education companies and startups across Delhi, Noida and Gurugram. AmbitionBox puts the typical pay for a digital marketing executive in New Delhi at ₹3.3–3.7 lakh a year, based on about 6,900 salaries (checked 27 December 2026). That covers all experience levels, so expect less in a first job. Our [digital marketing salary guide](/blog/digital-marketing-salary-in-india) has pay by role and experience. See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Delhi?
+Full classroom courses we checked run from ₹35,000 plus GST at IIADM to ₹65,000 at DSIM and ₹1,25,000 at IIDE. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing institute is near Delhi University?
+DSIM lists a centre on Malka Ganj Road, near Vishwavidyalaya metro station and opposite the Hansraj College rear gate. DIDM also lists a North Delhi centre in Pitampura.
+
+? How long does a digital marketing course in Delhi take?
+Most full courses take 15 weeks to 5 months. NSIM lists courses of up to a year, and IIADM has a 43-week diploma.
+
+? Do Delhi institutes guarantee a job?
+Treat placement as support unless the contract says otherwise. Ask which jobs and salaries count as a placement, and what happens if you are not placed.
+`,
+  "digital-marketing-courses-in-mumbai": `
+A 4-month classroom digital marketing course in Mumbai costs ₹45,990 at DMTI Softpro and ₹1,25,000 at IIDE, the two institutes we found that publish a full fee. Live online classes you can join from Mumbai start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in a Mumbai classroom?
+
+| Institute | Mumbai location | Course and duration | Published fee |
+| [DMTI Softpro](https://dmtisoftpro.com/4-month-digital-marketing-course/) | Manmala Tank Road, Dadar/Matunga West; Pearl Plaza, Andheri West | Diploma with AI course, 4 months; classroom, online or hybrid | ₹45,990 including GST; the site also advertises up to ₹16,000 off |
+| [IIDE](https://iide.co/short-term-digital-marketing-course/) | SV Road, near Andheri station, Andheri West | Short-term course, 4 months, 3 days a week on campus | ₹1,25,000; ask if GST is extra |
+| [Digifine](https://digifine.in/advanced-digital-marketing-course-in-mumbai) | Opposite Andheri station (East), and Vashi in Navi Mumbai | Advanced executive course, 200+ hours, about 5 months | Not shown on the pages we checked |
+| [Digital Gurukul](https://digitalgurukul.in/) | Mira Road | AI-based diploma, 3 months; classroom or live online, in Hindi and English | Not shown on the pages we checked |
+
+DMTI also takes enquiries for a Thane centre, but its contact page gives no Thane address. Ask for one before you plan around it.
+
+## Which part of Mumbai should you look in?
+
+- **Andheri:** the widest choice. IIDE and DMTI are on the west side and Digifine is on the east, all close to the station, so you can visit all three in an afternoon.
+- **Dadar and Matunga:** DMTI's centre is about 7 minutes' walk from Matunga West station, by its own directions.
+- **Navi Mumbai:** Digifine lists a centre in Vashi Infotech Park.
+- **Mira Road and beyond:** Digital Gurukul is the option to check first if you live north of Borivali.
+
+## What does the fee difference buy you?
+
+Both published fees are for 4 months, yet one is more than double the other. IIDE's fee covers campus classes three days a week. DMTI's covers its diploma and a separate AI course. Ask both for the number of live hours, the batch size and whether the ad budget is included, then compare the cost per hour. Ask too whether today's discount will still apply next week. If it will, you have time to decide.
+
+## Which live online courses can you join from Mumbai?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+
+SkillSync Infinity teaches 100% live online and has no Mumbai centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Mumbai | Live online |
+| Travel | Local train or metro on every class day | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Students and full-time learners near a centre | Working people, and anyone with a long commute already |
+
+## What should you check before you pay?
+
+1. **How long is the door-to-door trip at class time?** Try it once at peak hour before you enrol.
+2. **What is the final fee in writing,** after any offer and including GST?
+3. **How many hours are live,** and how many learners share a trainer?
+4. **Will you run real campaigns yourself,** or only watch a demonstration?
+5. **What does placement support mean in writing?** It is usually help with interviews, not a job guarantee.
+6. **Can you switch between classroom and online** if your work timings change?
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Mumbai after the course?
+
+Mumbai's advertising agencies, media houses, financial firms and consumer brands hire for social media, content, SEO and paid ads roles. AmbitionBox puts the typical pay for a digital marketing executive in Mumbai at ₹3.6–3.9 lakh a year, based on about 3,600 salaries (checked 27 December 2026). That covers all experience levels, so expect less in a first job. Our [digital marketing salary guide](/blog/digital-marketing-salary-in-india) has pay by role and experience. See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Mumbai?
+DMTI Softpro lists ₹45,990 including GST and IIDE lists ₹1,25,000, both for 4 months. Several other institutes share fees only on request. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing institutes are in Andheri?
+IIDE and DMTI Softpro list addresses in Andheri West, and Digifine lists one opposite the station in Andheri East.
+
+? Can I take a digital marketing course in Mumbai after 12th?
+Yes, many short courses take students straight after 12th. IIDE recommends its short-term course for learners aged 18 to 20. Ask each institute about its entry rules.
+
+? Can I learn digital marketing online from Mumbai?
+Yes. A live online course gives you a trainer and fixed class times without the train journey.
+`,
+  "digital-marketing-courses-in-pune": `
+Digital marketing course fees in Pune start at about ₹22,000 to ₹25,000 for 10 to 12 weeks and go up to ₹80,000 with more modules, going by what institutes publish. Live online classes you can join from Pune start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in a Pune classroom?
+
+| Institute | Pune location | Course and duration | Published fee |
+| [Victorious Digital](https://victoriousdigital.in/) | Princeton Plaza, Deccan Gymkhana | 2.5 months; classroom, online or a mix | ₹22,000 to ₹80,000, depending on modules and certificates |
+| [GrowthAcad](https://growthacad.com/courses/digital-marketing/) | Prabhat Road, near Deccan Gymkhana | 12 weeks; classroom or online | From ₹25,000 |
+| [upGrad centre](https://www.upgrad.com/offline-centres/digital-marketing-course-in-kothrud/) | Kotibhaskar Business Court, Kothrud | 6 months, offline | ₹65,000; scholarships advertised |
+| [Digital Trainee](https://digitaltrainee.com/) | Erandwane, near Nal Stop; also Pimpri-Chinchwad and Hadapsar | About 3 months in class; 7-month programmes also listed | 7-month programmes from ₹6,986 a month; no total shown on the page we checked |
+| [School of Internet Marketing](https://schoolofinternetmarketing.co.in/) | Paud Phata, Karve Road | Classroom training with a 3-month internship | Not shown on the page we checked |
+
+## Which part of Pune should you look in?
+
+- **Deccan, Prabhat Road and Erandwane:** four of the five institutes above are in this one stretch, so book free demo classes at two or three on the same day.
+- **Kothrud:** upGrad's centre is in the Kothrud Industrial Area, and the Karve Road institutes are close by.
+- **Pimpri-Chinchwad and Hadapsar:** Digital Trainee lists classroom batches in both, which saves IT-park workers a trip into the city.
+
+## How do Pune fees compare?
+
+A lower starting price often means fewer modules. Victorious Digital's own range is wide, from ₹22,000 to ₹80,000, so ask exactly what the entry fee leaves out. For monthly plans, multiply the instalment by the number of months: ₹6,986 for 7 months comes to ₹48,902. upGrad advertises scholarships of up to 50%, so ask what you would actually pay before you compare it with the rest.
+
+## Which live online courses can you join from Pune?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+
+SkillSync Infinity teaches 100% live online and has no Pune centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Pune | Live online |
+| Travel | Regular trips, mostly to the Deccan and Kothrud side | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Students and full-time learners near a centre | Working people in Hinjawadi, Kharadi and other areas far from Deccan |
+
+## What should you check before you pay?
+
+1. **Which modules does the starting fee cover?** Ask for the syllabus of the exact batch you are joining.
+2. **What is the total,** including GST and any EMI charges?
+3. **How many hours are live,** and how many learners share a trainer?
+4. **Will you run real campaigns yourself?** Ask who pays for the ads.
+5. **What does "100% placement" mean in writing?** It is usually help with interviews, not a job guarantee.
+6. **Who runs the internship,** and will you work on real client accounts?
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Pune after the course?
+
+Pune's IT companies, software product startups, colleges and manufacturers hire for SEO, content, social media and paid ads roles. AmbitionBox puts the typical pay for a digital marketing executive in Pune at ₹3.2–3.5 lakh a year, based on about 4,600 salaries (checked 27 December 2026). That covers all experience levels, so expect less in a first job. Our [digital marketing salary guide](/blog/digital-marketing-salary-in-india) has pay by role and experience. See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Pune?
+Published fees start at ₹22,000 at Victorious Digital and ₹25,000 at GrowthAcad. upGrad's 6-month course in Kothrud is ₹65,000. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing course is in Kothrud?
+upGrad runs a 6-month offline course at Kotibhaskar Business Court in Kothrud for ₹65,000. Digital Trainee and School of Internet Marketing are nearby, around Nal Stop and Paud Phata.
+
+? How long does a digital marketing course in Pune take?
+Classroom courses here take 2.5 to 6 months. Digital Trainee also lists 7-month programmes.
+
+? Is a Pune course with placement a job guarantee?
+Usually not. Ask for the written terms, including which jobs and salaries count as a placement.
+`,
+  "digital-marketing-courses-in-hyderabad": `
+A classroom digital marketing course in Hyderabad costs from ₹20,000 for 3 months to ₹65,000 for 6 months, going by the two institutes we found that publish a fee. Live online classes you can join from Hyderabad start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in a Hyderabad classroom?
+
+| Institute | Hyderabad location | Course and duration | Published fee |
+| [Digital Floats](https://digitalfloats.com/) | Nagasuri Plaza, opposite Aditya Trade Centre, Ameerpet | 3 months; classroom or online | ₹20,000 |
+| [upGrad centre](https://www.upgrad.com/offline-centres/digital-marketing-course-in-ameerpet/) | Swathi Anukar Building, Kumar Basti, Ameerpet | 6 months, offline | ₹65,000; scholarships advertised |
+| [Digital Medha](https://digitalmedha.com/) | Beside Aditya Trade Centre, Ameerpet | 4.5 months; weekday and weekend classroom batches | Not shown on the page we checked |
+| [Digital Nest](https://www.digitalnest.in/) | Capital Park, Silicon Valley, Madhapur | Certified programme, 5 months and 200+ hours; bootcamp, 2 months and 55+ hours | Not shown on the page we checked |
+
+## Ameerpet or Madhapur: where should you look?
+
+- **Ameerpet:** the city's best-known training area. Digital Floats, Digital Medha and upGrad are all close to Aditya Trade Centre, so you can sit in on several demo classes in one day. Check that the building and batch you visit are the ones you will study in.
+- **Madhapur:** Digital Nest is near the HITEC City offices, which suits people who work there.
+- **KPHB and Kukatpally:** many pages advertise courses here, but we could not confirm a current address and course on an institute's own website. Visit in person before you pay anything.
+
+## How do Hyderabad fees compare?
+
+The ₹65,000 course is twice as long as the ₹20,000 one, but costs more than three times as much. Before you decide, ask both for live teaching hours, batch size and what the internship involves. We also saw older blog posts quoting different fees for the same Hyderabad institutes, so rely only on a figure the institute gives you in writing.
+
+## Which live online courses can you join from Hyderabad?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+
+SkillSync Infinity teaches 100% live online and has no Hyderabad centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Hyderabad | Live online |
+| Travel | Regular trips to Ameerpet or Madhapur | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Full-time learners staying near a centre | Working people, and learners elsewhere in Telangana |
+
+## What should you check before you pay?
+
+1. **Who will teach your batch?** Meet the trainer, not only the counsellor.
+2. **What is the fee in writing,** and does it include GST?
+3. **How many hours are live,** and how many learners share a trainer?
+4. **Will you run real campaigns yourself?** Ask who pays for the ads.
+5. **What happens if you are not placed?** If an institute promises a placement or a refund, read the conditions first.
+6. **Which language is the class in?** Ask if you prefer English, Telugu or Hindi.
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Hyderabad after the course?
+
+Hyderabad's IT companies, startups, hospitals, pharma firms and real estate developers hire for SEO, content, social media and paid ads roles. AmbitionBox puts the typical pay for a digital marketing executive in Hyderabad at ₹3.3–3.6 lakh a year, based on about 4,700 salaries (checked 27 December 2026). That covers all experience levels, so expect less in a first job. Our [digital marketing salary guide](/blog/digital-marketing-salary-in-india) has pay by role and experience. See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Hyderabad?
+Digital Floats lists ₹20,000 for 3 months and upGrad's Ameerpet centre lists ₹65,000 for 6 months. Digital Nest and Digital Medha share fees on request. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing institutes are in Ameerpet?
+Digital Floats, Digital Medha and upGrad all list Ameerpet addresses near Aditya Trade Centre.
+
+? How long does a digital marketing course in Hyderabad take?
+The classroom courses here take 3 to 6 months. Digital Nest also lists a 2-month bootcamp.
+
+? Can I learn digital marketing online from Hyderabad?
+Yes. A live online course gives you a trainer and fixed class times, and you can join from anywhere in Telangana.
+`,
+  "digital-marketing-courses-in-bhopal": `
+Two institutes with a Bhopal address publish their digital marketing fees: Skillfloor lists ₹14,900 plus GST for 1.5 months, and upGrad lists ₹65,000 for a 4-month classroom course. Live online classes you can join from Bhopal start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in Bhopal?
+
+| Institute | Bhopal location | Course and duration | Published fee |
+| [upGrad centre](https://www.upgrad.com/offline-centres/digital-marketing-course-in-bhopal-city/) | Opposite Chetak Bridge, Kasturba Nagar | 4 months, offline, with a guided internship | ₹65,000; scholarships of up to 50% advertised |
+| [TechnoGaze](https://technogaze.in/) | PD Tower, opposite Pragati Petrol Pump, Shivaji Nagar | AI-integrated digital marketing course; duration on request | Shared on request |
+| [Skillfloor](https://skillfloor.com/classroom-training/bhopal-maharana-pratap-nagar-center) | Guru Arcade, Zone I, MP Nagar | 1.5 months; its [Bhopal course page](https://skillfloor.com/digital-marketing-courses-in-bhopal) describes live online classes | ₹14,900 + GST |
+
+This list is short on purpose. Many "digital marketing course in Bhopal" pages belong to institutes in other cities, and some lists still show old addresses. We included only institutes that give a Bhopal address on their own website.
+
+## Is there a classroom course in MP Nagar?
+
+MP Nagar is Bhopal's main coaching area, and Skillfloor lists a training centre there in Zone I. Its Bhopal course page talks mostly about live online classes, though, so ask whether a classroom batch is running before you travel. upGrad's centre near Chetak Bridge and TechnoGaze in Shivaji Nagar are the other two addresses to visit.
+
+## What will you really pay in Bhopal?
+
+Add GST first: at 18%, ₹14,900 becomes ₹17,582. Then ask about scholarships. upGrad advertises up to 50% off its ₹65,000 fee based on merit, so the amount you pay could be anywhere between ₹32,500 and the full price. Ask for your own figure in writing, and compare the number of live hours as well as the months.
+
+## Which live online courses can you join from Bhopal?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+
+SkillSync Infinity teaches 100% live online and has no Bhopal centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Bhopal | Live online |
+| Choice | A handful of centres | Courses from across India |
+| Travel | Regular trips to the centre | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Students living near MP Nagar or Kasturba Nagar | Working people, and learners in Sehore, Vidisha and other nearby towns |
+
+## What should you check before you pay?
+
+1. **Is a classroom batch really running in Bhopal,** and on what date does it start?
+2. **What is the total fee,** with GST and after any scholarship?
+3. **How many hours are live,** and how many learners share a trainer?
+4. **Will you run real campaigns yourself?** Ask who pays for the ads.
+5. **Where is the internship?** Ask whether it is in Bhopal, remote or in another city.
+6. **What does placement support mean in writing?** It is usually help with interviews, not a job guarantee.
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Bhopal after the course?
+
+Local work comes mainly from coaching institutes, colleges, hospitals, real estate firms, shops and small agencies that need social media, local SEO and lead ads. Indore, about 190 km away, has more agencies and IT companies, and our guide to [digital marketing courses in Indore](/blog/digital-marketing-courses-in-indore) covers the institutes there. Remote roles are open to you as well if you can show real campaign results. See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Bhopal?
+Skillfloor lists ₹14,900 plus GST for 1.5 months and upGrad lists ₹65,000 for 4 months, before any scholarship. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which institutes offer offline digital marketing classes in Bhopal?
+upGrad runs a 4-month offline course near Chetak Bridge. TechnoGaze has a campus in Shivaji Nagar, and Skillfloor lists a centre in MP Nagar. Confirm the batch date with each before you visit.
+
+? Can I learn digital marketing online from Bhopal?
+Yes. Live online courses give you a trainer and fixed class times from home, often in the evening or at weekends.
+
+? Is a Bhopal course with placement a job guarantee?
+Usually not. Ask for the written terms, including the city, role and salary that count as a placement.
+`,
+  "digital-marketing-courses-in-surat": `
+ASDM in Vesu is the one Surat classroom we found with full fees online: ₹45,000 for a 5-month digital marketing course and ₹1,00,000 for a 1-year course. Most other Surat institutes share fees only when you call. Live online classes you can join from Surat start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in Surat?
+
+| Institute | Surat location | Course and duration | Published fee |
+| [ASDM](https://www.asdm.co.in/digital-marketing-course-in-surat) | Solaris The Future, VIP Road, Vesu | 5 months (45 modules) or 1 year (84 modules); batches at 8 am and 4 pm | ₹45,000 or ₹1,00,000, no GST added; instalments available |
+| [Meraki Digi Hub](https://merakidigihub.com/digital-marketing-course-in-surat/) | Avadh Arena, VIP Road, Vesu; Laxmi Enclave 2, Gajera Circle, Katargam | 4 months; classroom or live online, weekday and weekend batches | Shared by phone; instalments available |
+| [TOPS Technologies](https://www.tops-int.com/digital-marketing-training-surat) | Jeevandeep Complex, Ring Road, beside Nirmal Hospital | 3 to 4 months; weekday and weekend batches | Shared on request |
+| [Skillfloor](https://skillfloor.com/classroom-training/surat-adajan-center) | Milestone Citadel, opposite Star Bazaar, Adajan | Digital marketing listed at this centre; ask if a classroom batch is running | Not shown on the centre page |
+
+## Which part of Surat should you look in?
+
+- **Vesu:** ASDM and Meraki Digi Hub are both on VIP Road, so you can try a demo class at each on the same day.
+- **Katargam and Varachha:** Meraki's second centre at Gajera Circle is meant for learners in North Surat.
+- **Ring Road:** TOPS is in Sagrampura, a central choice if you travel from several sides of the city.
+- **Adajan:** Skillfloor lists a centre opposite Star Bazaar. Confirm the class format first.
+
+## How do the two ASDM fees compare?
+
+The 5-month course works out to ₹9,000 a month and the 1-year course to about ₹8,333 a month. The longer one adds graphic design, video editing and e-commerce. If you only want marketing skills, the shorter course covers SEO, Google Ads, Meta Ads, social media and analytics. ASDM splits the ₹45,000 into ₹25,000 at admission and ₹20,000 after 30 days, so most of the money is paid early. Read the refund terms before the first payment.
+
+## Which live online courses can you join from Surat?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+
+SkillSync Infinity teaches 100% live online and has no Surat centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Surat | Live online |
+| Travel | Regular trips to Vesu, Katargam or Ring Road | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Students and full-time learners near a centre | People running a shop or family business, and learners in Navsari, Bardoli and nearby towns |
+
+## What should you check before you pay?
+
+1. **What is the full fee?** If it is shared only by phone, ask for it on WhatsApp or email too.
+2. **Will you work on a Surat business?** A textile, jewellery or food brand makes a strong first portfolio project.
+3. **How many hours are live,** and how many learners share a trainer?
+4. **Will you run real ads yourself?** Ask who pays for them.
+5. **Which language is the class in?** Ask if you prefer Gujarati, Hindi or English.
+6. **What does placement support mean in writing?** It is usually help with interviews, not a job guarantee.
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Surat after the course?
+
+Surat is known for textiles and diamonds, and many of its sellers now look for buyers on Instagram, WhatsApp, Google and online marketplaces. That makes product photos, catalogue ads, marketplace listings and WhatsApp campaigns useful skills here. You can work for a brand or an agency, freelance for local traders or use the skills in your own business. If you can also travel to Ahmedabad, see our guide to [digital marketing courses in Ahmedabad](/blog/digital-marketing-courses-in-ahmedabad). See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Surat?
+ASDM lists ₹45,000 for 5 months and ₹1,00,000 for 1 year, with no GST added. Meraki Digi Hub and TOPS share fees on request. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing institutes are in Vesu?
+ASDM and Meraki Digi Hub both list classrooms on VIP Road in Vesu.
+
+? Is there a digital marketing course near Varachha or Katargam?
+Meraki Digi Hub lists a Katargam centre at Gajera Circle for learners in North Surat.
+
+? Can I learn digital marketing online from Surat?
+Yes. Live online classes in the evening or at weekends can fit around a job or a family business.
+`,
+  "digital-marketing-courses-in-chandigarh": `
+A classroom digital marketing course in Chandigarh costs ₹14,999 for a 45-day crash course and ₹24,999 for a 4-month course at Morph Academy, the clearest published fees we found. All four institutes below are in Sector 34A. Live online classes you can join from Chandigarh start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in Chandigarh?
+
+| Institute | Chandigarh location | Course and duration | Published fee |
+| [Morph Academy](https://www.morphacademy.com/digital-marketing-course-in-chandigarh/) | SCO 64-65, Sector 34A | Crash course, 45 days (60 hours); master diploma, 4 months plus a 2-month internship | ₹14,999 and ₹24,999 |
+| [Webliquids](https://webliquids.com/) | SCO 114-115, Sector 34A | 4, 7 or 11 months, 2 hours a day | Not shown on its course list; its [second site](https://webliquids.in/) shows digital marketing at ₹39,999 |
+| [CIIM](https://www.ciim.in/advanced-digital-marketing-certification-course/) | SCO 54-55, Sector 34A | Advanced certification, 4 months, 2 hours a day, 5 days a week; classroom or online | Shared on request |
+| [Netmax Technologies](https://netmaxtech.com/digital-marketing-course-in-chandigarh/) | SCO 112, Sector 34A | 3 to 5 months, 1.5 hours a day; morning, evening and weekend batches | Shared on request; 2-day free demo |
+
+## Why visit Sector 34A before you decide?
+
+All four institutes are in the same sector, so you can compare them in person on one day. Take the same five questions to each: total fee, live hours, batch size, who pays for ads and the refund rule. Netmax offers a 2-day free demo, which is a fair way to judge the teaching. If you live in Mohali, Panchkula or Zirakpur, time the journey at the hour your batch would start.
+
+## How do the hours compare?
+
+Daily class length tells you more than the number of months. CIIM's 2 hours a day, 5 days a week for 4 months comes to roughly 170 hours. Netmax's 1.5 hours a day adds up to less over the same period. Morph's crash course is 60 hours for ₹14,999, or about ₹250 an hour, and covers only SEO and Google Ads. Ask each institute for its total live hours, then divide the fee by it.
+
+## Which live online courses can you join from Chandigarh?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+
+SkillSync Infinity teaches 100% live online and has no Chandigarh centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Chandigarh | Live online |
+| Travel | To Sector 34A, up to 5 days a week | None |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | Students and full-time learners in the Tricity | Working people, and learners elsewhere in Punjab, Haryana and Himachal |
+
+## What should you check before you pay?
+
+1. **What does a "placement guarantee" promise?** Some Chandigarh institutes advertise one. Read the written terms: the salary, the role, the time limit and what you get if it fails.
+2. **Is the scholarship real money off?** Ask for the fee with and without it.
+3. **Will the batch finish on time?** Ask past learners whether timings or trainers changed midway.
+4. **How many learners share a trainer?**
+5. **Will you run real campaigns yourself?** Ask who pays for the ads.
+6. **What is the refund policy,** and how many days do you have to use it?
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Chandigarh after the course?
+
+Employers include IT and web agencies in Chandigarh and Mohali, immigration and study-abroad consultants, coaching institutes, hospitals and real estate firms. Many need SEO, lead ads and social media work, and some agencies serve clients abroad, where clear written English helps. See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Chandigarh?
+Morph Academy lists ₹14,999 for a 45-day crash course and ₹24,999 for a 4-month diploma. CIIM and Netmax share fees on request. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing institutes are in Sector 34, Chandigarh?
+CIIM, Morph Academy, Netmax Technologies and Webliquids all list addresses in Sector 34A.
+
+? How long does a digital marketing course in Chandigarh take?
+Most take 3 to 5 months. Morph Academy has a 45-day crash course, and Webliquids lists programmes of 7 and 11 months.
+
+? Can I join from Mohali or Panchkula?
+Yes. The Sector 34A institutes are within reach of both, or you can take a live online course and skip the travel.
+`,
+  "digital-marketing-courses-in-coimbatore": `
+A classroom digital marketing course in Coimbatore costs from ₹25,000 for 3 months to ₹65,000 for 6 months, going by the fees three local institutes publish. Live online classes you can join from Coimbatore start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+
+## Which institutes teach digital marketing in a Coimbatore classroom?
+
+| Institute | Coimbatore location | Course and duration | Published fee |
+| [Digital Vishnu Academy](https://www.digitalvishnu.in/) | Kirubainagar, Vaiyampalayam, near Kovilpalayam | 3 months, 120 hours, at most 5 students a batch; classroom, weekend or online, in Tamil and English | ₹25,000; with AI, ₹30,000 |
+| [Appin Technology](https://appincoimbatore.com/digital-marketing-course-in-coimbatore/) | Sengupta Street, Ram Nagar | 12 weeks (120 hours, 2 hours a day) or 16 weeks (768 hours, 8 hours a day, with a 1-month internship) | ₹29,899 or ₹59,899 |
+| [upGrad centre](https://www.upgrad.com/offline-centres/digital-marketing-course-in-coimbatore-city/) | Baba Towers, Vivekananda Road, Ram Nagar | 6 months, offline | ₹65,000; scholarships of up to 50% advertised |
+
+## Which course gives you the most hours for the fee?
+
+Coimbatore is one of the few cities where institutes publish their hours, so you can compare directly.
+
+| Course | Hours | Fee | Cost per hour |
+| Digital Vishnu, standard | 120 | ₹25,000 | About ₹208 |
+| Appin, 2 hours a day | 120 | ₹29,899 | About ₹249 |
+| Appin, 8 hours a day | 768, including the internship | ₹59,899 | About ₹78 |
+
+A low hourly cost is not the whole story. The 768 hours include practice and a 1-month internship, and need full days for 16 weeks. A batch of 5 gives you more of the trainer's time. Pick the format you can attend every day.
+
+## Which part of Coimbatore should you look in?
+
+- **Ram Nagar and Gandhipuram:** Appin and upGrad are both in Ram Nagar, close to Gandhipuram, so you can visit them together.
+- **Saravanampatti and Kovilpalayam:** Digital Vishnu Academy is on this side of the city, and says it draws students from Saravanampatti and Thudiyalur.
+- **Peelamedu and Hopes:** we did not find a centre here that lists its own course, fee and address. Ram Nagar or a live online class is the practical choice.
+
+## Which live online courses can you join from Coimbatore?
+
+| Course | Duration | What is included | Published fee |
+| [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
+| [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [Skillfloor](https://skillfloor.com/digital-marketing-course-in-gandhipuram-coimbatore) | 1.5 months | Live online classes, assignments and live projects | ₹14,900 + GST |
+
+SkillSync Infinity teaches 100% live online and has no Coimbatore centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
+
+## Classroom or live online: which suits you?
+
+|  | Classroom in Coimbatore | Live online |
+| Travel | Regular trips to Ram Nagar or Kovilpalayam | None |
+| Language | Tamil and English at some institutes | Ask each course |
+| Doubts | Face to face | Live in class |
+| Missed class | Depends on the institute | Recordings are often available |
+| Best for | College students and full-time learners | Working people, and learners in Tiruppur, Pollachi and Erode |
+
+## What should you check before you pay?
+
+1. **Which language will your batch use?** Sit in on one class to be sure.
+2. **What is the total fee,** including GST and certificates?
+3. **How many of the hours are taught,** and how many are practice or internship?
+4. **Will you run real campaigns yourself?** Ask who pays for the ads.
+5. **Is the internship with a real client,** and will you get work you can show?
+6. **What does placement support mean in writing?** It is usually help with interviews, not a job guarantee.
+
+Read [how to choose a digital marketing course in India](/blog/how-to-choose-digital-marketing-course) for the full checklist.
+
+## What jobs can you get in Coimbatore after the course?
+
+Coimbatore's textile mills, pump and engineering companies, colleges, hospitals and IT firms need websites that rank, leads from ads and steady social media. Appin puts a typical starting salary at ₹2 to ₹4 lakh a year for entry-level roles in the city. That is an institute's own estimate, so check it against live job listings. For more institutes in the state, see our guide to [digital marketing courses in Chennai](/blog/digital-marketing-courses-in-chennai). See our list of [entry-level digital marketing jobs for freshers](/blog/entry-level-digital-marketing-jobs-freshers) for what each role involves.
+
+## Frequently asked questions
+
+? What is the fee for a digital marketing course in Coimbatore?
+Digital Vishnu Academy lists ₹25,000, Appin Technology ₹29,899 or ₹59,899, and upGrad ₹65,000. Live online, SkillSync Infinity's 8-week AI Digital Marketer course is ₹19,999.
+
+? Which digital marketing institutes are near Gandhipuram?
+Appin Technology and upGrad both list addresses in Ram Nagar, next to Gandhipuram.
+
+? Is there a digital marketing course in Tamil in Coimbatore?
+Digital Vishnu Academy says it teaches in Tamil and English, in batches of up to 5 students.
+
+? Can I get an internship with a Coimbatore course?
+Appin's 16-week course includes a 1-month internship. Ask any institute who the client is and what you will work on.
+`,
   "digital-marketing-courses-in-bangalore": `
 In Bengaluru you can learn digital marketing in a classroom in areas such as Rajajinagar, Indiranagar, Malleshwaram, JP Nagar and HSR Layout, or in a live online course from home. Published classroom fees run from ₹19,500 to ₹54,999, and several well-known institutes share fees only on request. This guide compares what each institute states on its own website, checked on 24 December 2026.
 

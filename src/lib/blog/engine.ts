@@ -75,7 +75,7 @@ export function initBlog(): () => void {
       <p class="sub">Practical reading on careers, AI tools, performance marketing and building a business.</p>
       <button class="pill" type="button" id="start">Start reading</button>
       <p class="note">${POSTS.length} articles from the SkillSync Infinity blog</p>
-      <div class="folds">${[POSTS[0], POSTS[15], POSTS[17]].map((p, k) => `<a class="fold f${k + 1}" href="/blog/${p.slug}" data-hash="${p.slug}"><span class="fold-in"><span class="fold-art">${art(p, 'eager')}</span>
+      <div class="folds">${[POSTS[0], ...['how-to-rank-in-google-ai-overviews', 'whatsapp-automation-for-d2c-brands'].map(s => POSTS.find(q => q.slug === s))].map((p, k) => `<a class="fold f${k + 1}" href="/blog/${p.slug}" data-hash="${p.slug}"><span class="fold-in"><span class="fold-art">${art(p, 'eager')}</span>
         <span class="fold-body"><span class="fold-top"><b class="fold-n">0${k + 1}</b><svg class="fold-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
           <span class="fold-txt"><small>${p.cat} · ${p.min} min read</small><b>${esc(p.title)}</b><span>${esc(p.sum)}</span></span></span></span></a>`).join('')}</div>
     </section>

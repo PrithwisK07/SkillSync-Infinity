@@ -36,6 +36,38 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
     title: "Digital Marketing Course in Indore: Fees from ₹7,500",
     description: "Indore fees run from ₹7,500 for 45 days to ₹32,000 for a 4-month placement program. Compare institutes and live online classes.",
   },
+  "digital-marketing-courses-in-delhi": {
+    title: "Digital Marketing Course in Delhi: Fees & 5 Institutes",
+    description: "Delhi classroom fees run from ₹35,000 plus GST to ₹1,25,000. Compare five institutes in Dwarka, Malviya Nagar and South Extension, and live online classes.",
+  },
+  "digital-marketing-courses-in-mumbai": {
+    title: "Digital Marketing Course in Mumbai: Fees Compared",
+    description: "DMTI lists ₹45,990 and IIDE ₹1,25,000 for 4 months. Compare Mumbai institutes in Andheri, Dadar and Mira Road, plus live online classes from ₹2,999.",
+  },
+  "digital-marketing-courses-in-pune": {
+    title: "Digital Marketing Course in Pune: Fees from ₹22,000",
+    description: "Pune fees start around ₹22,000 to ₹25,000 and reach ₹80,000. Compare five institutes near Deccan, Karve Road and Kothrud, plus live online classes.",
+  },
+  "digital-marketing-courses-in-hyderabad": {
+    title: "Digital Marketing Course in Hyderabad: Fees from ₹20,000",
+    description: "Digital Floats lists ₹20,000 for 3 months and upGrad ₹65,000 for 6. Compare Hyderabad institutes in Ameerpet and Madhapur, plus live online classes.",
+  },
+  "digital-marketing-courses-in-bhopal": {
+    title: "Digital Marketing Course in Bhopal: Fees & Institutes",
+    description: "upGrad lists ₹65,000 for 4 months in Bhopal and Skillfloor ₹14,900 plus GST. Compare centres in MP Nagar and Kasturba Nagar, and live online classes.",
+  },
+  "digital-marketing-courses-in-surat": {
+    title: "Digital Marketing Course in Surat: Fees & 4 Institutes",
+    description: "ASDM Surat charges ₹45,000 for 5 months and ₹1,00,000 for 1 year. Compare institutes in Vesu, Katargam, Adajan and Ring Road, plus live online classes.",
+  },
+  "digital-marketing-courses-in-chandigarh": {
+    title: "Digital Marketing Course in Chandigarh: Fees from ₹14,999",
+    description: "Sector 34A has four digital marketing institutes. Morph lists ₹14,999 for 45 days and ₹24,999 for 4 months. Compare them with live online classes.",
+  },
+  "digital-marketing-courses-in-coimbatore": {
+    title: "Digital Marketing Course in Coimbatore: Fees from ₹25,000",
+    description: "Coimbatore classroom fees run from ₹25,000 for 3 months to ₹65,000 for 6. Compare three institutes with real local centres, plus live online classes.",
+  },
   "digital-marketing-courses-in-bangalore": {
     title: "Digital Marketing Courses in Bangalore (2026): Fees Compared",
     description: "Compare digital marketing courses in Bangalore (Bengaluru): classroom and live online options, published fees, durations and what to check before you pay.",
