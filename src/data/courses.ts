@@ -730,6 +730,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -748,6 +749,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in CS, IT, maths, statistics and commerce; Working professionals adding AI and data skills; Career switchers trying data before a longer programme.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -805,6 +809,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -823,6 +828,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in CS, IT, maths, statistics and commerce; Working professionals adding AI and data skills; Career switchers trying data before a longer programme.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -865,6 +873,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -883,6 +892,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in CS, IT, maths, statistics and commerce; Working professionals adding AI and data skills; Career switchers trying data before a longer programme.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -931,6 +943,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -949,6 +962,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in CS, IT, maths, statistics and commerce; Working professionals adding AI and data skills; Career switchers trying data before a longer programme.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -997,6 +1013,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1015,6 +1032,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in CS, IT, maths, statistics and commerce; Working professionals adding AI and data skills; Career switchers trying data before a longer programme.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1054,6 +1074,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1072,6 +1093,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1114,6 +1138,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1132,6 +1157,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1174,6 +1202,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1192,6 +1221,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1231,6 +1263,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1249,6 +1282,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1355,6 +1391,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1373,6 +1410,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1412,6 +1452,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1430,6 +1471,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1469,6 +1513,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1487,6 +1532,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1529,6 +1577,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1547,6 +1596,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students (engineering, BCA, MCA, science); Freshers building projects for placements; Professionals moving into tech or upskilling for cloud.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1586,6 +1638,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1604,6 +1657,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "ECE and EEE students adding skills beyond the syllabus; Mechanical students moving into EV and robotics; Professionals upskilling into emerging technologies.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1710,6 +1766,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1728,6 +1785,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "ECE and EEE students; Mechanical students moving into EV and robotics; Working professionals upskilling.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1773,6 +1833,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1791,6 +1852,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "ECE and EEE students; Mechanical students moving into EV and robotics; Working professionals upskilling.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1836,6 +1900,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1854,6 +1919,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "ECE and EEE students; Mechanical students moving into EV and robotics; Working professionals upskilling.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1897,6 +1965,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1915,6 +1984,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "BBA, BCom and MBA students; Working professionals moving into management; Founders running their own business.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -1954,6 +2026,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -1972,6 +2045,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "BBA, BCom and MBA students; Working professionals moving into management; Founders running their own business.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2011,6 +2087,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2029,6 +2106,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "BBA, BCom and MBA students; Working professionals moving into management; Founders running their own business.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2068,6 +2148,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2086,6 +2167,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "BBA, BCom and MBA students; Working professionals moving into management; Founders running their own business.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2129,6 +2213,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2147,6 +2232,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "BBA, BCom and MBA students; Working professionals moving into management; Founders running their own business.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2186,6 +2274,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2204,6 +2293,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "BBA, BCom and MBA students; Working professionals moving into management; Founders running their own business.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2243,6 +2335,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2261,6 +2354,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "BBA, BCom and MBA students; Working professionals moving into management; Founders running their own business.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2366,6 +2462,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2384,6 +2481,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in design, architecture, engineering and arts; Creators who want better content and visuals; Freelancers offering design services.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2423,6 +2523,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2441,6 +2542,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in design, architecture, engineering and arts; Creators who want better content and visuals; Freelancers offering design services.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2480,6 +2584,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2498,6 +2603,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Students in design, architecture, engineering and arts; Creators who want better content and visuals; Freelancers offering design services.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2537,6 +2645,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2555,6 +2664,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "CS and IT students starting a security career; IT professionals adding security skills; Career switchers.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
   {
@@ -2729,6 +2841,7 @@ export const COURSES: Course[] = [
     fmt: "Live online on weekends",
     badge: "Weekend sprint",
     batch: { start: "2027-01-16" },
+    facts: ["Live classes, with recordings", "Beginner friendly", "Trainers with 4 to 5 years of work experience"],
     faq: [
       ["How is it taught?", "Live online on weekends with an industry trainer, for 34 hours."],
       [
@@ -2747,6 +2860,9 @@ export const COURSES: Course[] = [
         "Who is it for?",
         "Life-science students (BSc, BPharm, nursing, allied health); Psychology students wanting applied knowledge; Healthcare staff moving into coding or research roles.",
       ],
+      ["Who teaches the course?", "Trainers are working professionals with 4 to 5 years of experience."],
+      ["Are classes recorded?", "Classes are live, and recordings are also provided."],
+      ["Is it right for beginners?", "Yes. It is beginner friendly."],
     ],
   },
 ];
