@@ -202,6 +202,7 @@ const medicalCodingLead: SearchLead = {
 export const COURSES: Course[] = [
   {
     slug: "digital-marketing-ai",
+    brochure: "/brochures/skillsync-digital-marketing-ai-brochure.pdf",
     title: "AI Performance Marketing Residency",
     cat: "Flagship programmes",
     kind: "program",
@@ -302,6 +303,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "ai-digital-marketer",
+    brochure: "/brochures/skillsync-ai-digital-marketer-brochure.pdf",
     title: "AI Digital Marketer",
     cat: "Flagship programmes",
     kind: "program",
@@ -448,6 +450,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "entrepreneurship-ai",
+    brochure: "/brochures/skillsync-entrepreneurship-ai-brochure.pdf",
     title: "Entrepreneurship & AI Accelerator",
     cat: "Flagship programmes",
     kind: "program",
@@ -1238,6 +1241,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "front-end-web-development",
+    brochure: "/brochures/skillsync-front-end-web-development-brochure.pdf",
     title: "Front-End Web Development",
     cat: "Programming & cloud",
     kind: "sprint",
@@ -1748,6 +1752,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "robotics",
+    brochure: "/brochures/skillsync-robotics-brochure.pdf",
     title: "Robotics",
     cat: "Electronics & engineering",
     kind: "sprint",
@@ -2197,6 +2202,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "startup-entrepreneurship",
+    brochure: "/brochures/skillsync-startup-entrepreneurship-brochure.pdf",
     title: "Startup & Entrepreneurship",
     cat: "Business, management & finance",
     kind: "sprint",
@@ -2701,6 +2707,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "medical-coding",
+    brochure: "/brochures/skillsync-medical-coding-brochure.pdf",
     title: "Medical Coding",
     cat: "Healthcare & psychology",
     kind: "sprint",
@@ -2767,6 +2774,7 @@ export const COURSES: Course[] = [
   },
   {
     slug: "clinical-trial-research",
+    brochure: "/brochures/skillsync-clinical-trial-research-brochure.pdf",
     title: "Clinical Trial & Research",
     cat: "Healthcare & psychology",
     kind: "sprint",
