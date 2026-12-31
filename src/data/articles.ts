@@ -14,7 +14,7 @@
 export const ARTICLES: Record<string, string> = {
   // Digital Marketing Courses in Bangalore (Bengaluru), 2026
   "digital-marketing-courses-in-delhi": `
-A full classroom digital marketing course in Delhi costs from ₹35,000 plus GST for 15 weeks to ₹1,25,000 for 4 months, going by the fees institutes publish. Live online classes you can join from Delhi start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+A full classroom digital marketing course in Delhi costs from ₹35,000 plus GST for 15 weeks to ₹1,25,000 for 4 months, going by the fees institutes publish. Live online classes you can join from Delhi start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in a Delhi classroom?
 
@@ -43,7 +43,7 @@ The lowest and highest classroom fees above are both for courses of about four m
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 | [IIADM comprehensive course](https://iiadm.in/) | 15 weeks | The online version of its Dwarka course | ₹28,000 + 18% GST |
 
 SkillSync Infinity teaches 100% live online and has no Delhi centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
@@ -86,7 +86,7 @@ Most full courses take 15 weeks to 5 months. NSIM lists courses of up to a year,
 Treat placement as support unless the contract says otherwise. Ask which jobs and salaries count as a placement, and what happens if you are not placed.
 `,
   "digital-marketing-courses-in-mumbai": `
-A 4-month classroom digital marketing course in Mumbai costs ₹45,990 at DMTI Softpro and ₹1,25,000 at IIDE, the two institutes we found that publish a full fee. Live online classes you can join from Mumbai start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+A 4-month classroom digital marketing course in Mumbai costs ₹45,990 at DMTI Softpro and ₹1,25,000 at IIDE, the two institutes we found that publish a full fee. Live online classes you can join from Mumbai start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in a Mumbai classroom?
 
@@ -114,7 +114,7 @@ Both published fees are for 4 months, yet one is more than double the other. IID
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 
 SkillSync Infinity teaches 100% live online and has no Mumbai centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
 
@@ -156,7 +156,7 @@ Yes, many short courses take students straight after 12th. IIDE recommends its s
 Yes. A live online course gives you a trainer and fixed class times without the train journey.
 `,
   "digital-marketing-courses-in-pune": `
-Digital marketing course fees in Pune start at about ₹22,000 to ₹25,000 for 10 to 12 weeks and go up to ₹80,000 with more modules, going by what institutes publish. Live online classes you can join from Pune start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+Digital marketing course fees in Pune start at about ₹22,000 to ₹25,000 for 10 to 12 weeks and go up to ₹80,000 with more modules, going by what institutes publish. Live online classes you can join from Pune start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in a Pune classroom?
 
@@ -182,7 +182,7 @@ A lower starting price often means fewer modules. Victorious Digital's own range
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 
 SkillSync Infinity teaches 100% live online and has no Pune centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
 
@@ -224,7 +224,7 @@ Classroom courses here take 2.5 to 6 months. Digital Trainee also lists 7-month 
 Usually not. Ask for the written terms, including which jobs and salaries count as a placement.
 `,
   "digital-marketing-courses-in-hyderabad": `
-A classroom digital marketing course in Hyderabad costs from ₹20,000 for 3 months to ₹65,000 for 6 months, going by the two institutes we found that publish a fee. Live online classes you can join from Hyderabad start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+A classroom digital marketing course in Hyderabad costs from ₹20,000 for 3 months to ₹65,000 for 6 months, going by the two institutes we found that publish a fee. Live online classes you can join from Hyderabad start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in a Hyderabad classroom?
 
@@ -249,7 +249,7 @@ The ₹65,000 course is twice as long as the ₹20,000 one, but costs more than 
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 
 SkillSync Infinity teaches 100% live online and has no Hyderabad centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
 
@@ -291,7 +291,7 @@ The classroom courses here take 3 to 6 months. Digital Nest also lists a 2-month
 Yes. A live online course gives you a trainer and fixed class times, and you can join from anywhere in Telangana.
 `,
   "digital-marketing-courses-in-bhopal": `
-Two institutes with a Bhopal address publish their digital marketing fees: Skillfloor lists ₹14,900 plus GST for 1.5 months, and upGrad lists ₹65,000 for a 4-month classroom course. Live online classes you can join from Bhopal start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+Two institutes with a Bhopal address publish their digital marketing fees: Skillfloor lists ₹14,900 plus GST for 1.5 months, and upGrad lists ₹65,000 for a 4-month classroom course. Live online classes you can join from Bhopal start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in Bhopal?
 
@@ -315,7 +315,7 @@ Add GST first: at 18%, ₹14,900 becomes ₹17,582. Then ask about scholarships.
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 
 SkillSync Infinity teaches 100% live online and has no Bhopal centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
 
@@ -358,7 +358,7 @@ Yes. Live online courses give you a trainer and fixed class times from home, oft
 Usually not. Ask for the written terms, including the city, role and salary that count as a placement.
 `,
   "digital-marketing-courses-in-surat": `
-ASDM in Vesu is the one Surat classroom we found with full fees online: ₹45,000 for a 5-month digital marketing course and ₹1,00,000 for a 1-year course. Most other Surat institutes share fees only when you call. Live online classes you can join from Surat start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+ASDM in Vesu is the one Surat classroom we found with full fees online: ₹45,000 for a 5-month digital marketing course and ₹1,00,000 for a 1-year course. Most other Surat institutes share fees only when you call. Live online classes you can join from Surat start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in Surat?
 
@@ -384,7 +384,7 @@ The 5-month course works out to ₹9,000 a month and the 1-year course to about 
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 
 SkillSync Infinity teaches 100% live online and has no Surat centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
 
@@ -426,7 +426,7 @@ Meraki Digi Hub lists a Katargam centre at Gajera Circle for learners in North S
 Yes. Live online classes in the evening or at weekends can fit around a job or a family business.
 `,
   "digital-marketing-courses-in-chandigarh": `
-A classroom digital marketing course in Chandigarh costs ₹14,999 for a 45-day crash course and ₹24,999 for a 4-month course at Morph Academy, the clearest published fees we found. All four institutes below are in Sector 34A. Live online classes you can join from Chandigarh start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+A classroom digital marketing course in Chandigarh costs ₹14,999 for a 45-day crash course and ₹24,999 for a 4-month course at Morph Academy, the clearest published fees we found. All four institutes below are in Sector 34A. Live online classes you can join from Chandigarh start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in Chandigarh?
 
@@ -449,7 +449,7 @@ Daily class length tells you more than the number of months. CIIM's 2 hours a da
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 
 SkillSync Infinity teaches 100% live online and has no Chandigarh centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.
 
@@ -491,7 +491,7 @@ Most take 3 to 5 months. Morph Academy has a 45-day crash course, and Webliquids
 Yes. The Sector 34A institutes are within reach of both, or you can take a live online course and skip the travel.
 `,
   "digital-marketing-courses-in-coimbatore": `
-A classroom digital marketing course in Coimbatore costs from ₹25,000 for 3 months to ₹65,000 for 6 months, going by the fees three local institutes publish. Live online classes you can join from Coimbatore start at ₹2,999 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
+A classroom digital marketing course in Coimbatore costs from ₹25,000 for 3 months to ₹65,000 for 6 months, going by the fees three local institutes publish. Live online classes you can join from Coimbatore start at ₹4,099 for a weekend course and ₹19,999 for 8 weeks. We checked each institute's own website on 31 December 2026.
 
 ## Which institutes teach digital marketing in a Coimbatore classroom?
 
@@ -522,7 +522,7 @@ A low hourly cost is not the whole story. The 768 hours include practice and a 1
 | Course | Duration | What is included | Published fee |
 | [SkillSync Infinity AI Digital Marketer](/course/ai-digital-marketer) | 8 weeks | Batches of up to 15, 4 portfolio projects reviewed by a mentor | ₹19,999, or about ₹6,667 a month for 3 months |
 | [SkillSync Infinity AI Performance Marketing Residency](/course/digital-marketing-ai) | 16 weeks | Real Meta and Google campaigns, last 4 weeks on a real business | On enquiry; [part is paid after placement](/pay-after-placement), if you meet the conditions |
-| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 17–34 hours | Live classes on weekends | From ₹2,999 |
+| [SkillSync Infinity Digital Marketing Weekend Skill Sprint](/course/digital-marketing) | 34 hours | Live classes on weekends | ₹4,099 |
 | [Skillfloor](https://skillfloor.com/digital-marketing-course-in-gandhipuram-coimbatore) | 1.5 months | Live online classes, assignments and live projects | ₹14,900 + GST |
 
 SkillSync Infinity teaches 100% live online and has no Coimbatore centre. We list our own programmes as one option among several, so compare them on the same questions as everyone else.

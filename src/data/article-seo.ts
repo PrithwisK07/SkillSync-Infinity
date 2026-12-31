@@ -42,7 +42,7 @@ export const ARTICLE_SEO: Record<string, { title: string; description: string }>
   },
   "digital-marketing-courses-in-mumbai": {
     title: "Digital Marketing Course in Mumbai: Fees Compared",
-    description: "DMTI lists ₹45,990 and IIDE ₹1,25,000 for 4 months. Compare Mumbai institutes in Andheri, Dadar and Mira Road, plus live online classes from ₹2,999.",
+    description: "DMTI lists ₹45,990 and IIDE ₹1,25,000 for 4 months. Compare Mumbai institutes in Andheri, Dadar and Mira Road, plus live online classes from ₹4,099.",
   },
   "digital-marketing-courses-in-pune": {
     title: "Digital Marketing Course in Pune: Fees from ₹22,000",
