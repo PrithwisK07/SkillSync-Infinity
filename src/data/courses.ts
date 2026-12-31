@@ -298,7 +298,7 @@ export const COURSES: Course[] = [
     cert: "SkillSync Infinity certificate with a unique ID",
     feeNum: null,
     note: "Next batch to be announced.",
-    batch: { start: "2027-01-15", seatsLeft: 7, asOf: "2026-12-23" },
+    batch: { start: "2027-01-15", seatsLeft: 5, asOf: "2026-12-31" },
   },
   {
     slug: "ai-digital-marketer",
